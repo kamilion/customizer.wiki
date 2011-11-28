@@ -1,3 +1,7 @@
-Welcome to the Customizer wiki!
+## Welcome to the Customizer wiki!
 
-For more information about Customizer visit the [Home](http://u-customizer.sourceforge.net/) page, the [Forum] (https://sourceforge.net/apps/phpbb/u-customizer/) or the project [summary] (https://sourceforge.net/projects/u-customizer/) at sourceforge.net
+For time being, you can visit the following pages:
+
+* [Homepage](http://u-customizer.sourceforge.net/)
+* [Forum] (https://sourceforge.net/apps/phpbb/u-customizer/)
+* [Project summary] (https://sourceforge.net/projects/u-customizer/) at sourceforge.net
