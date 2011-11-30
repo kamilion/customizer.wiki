@@ -2,6 +2,5 @@
 
 For time being, you can visit the following pages:
 
-* [Homepage](http://u-customizer.sourceforge.net/)
-* [Forum] (https://sourceforge.net/apps/phpbb/u-customizer/)
-* [Project summary] (https://sourceforge.net/projects/u-customizer/) at sourceforge.net
+* [Install] (https://github.com/fluxer/Customizer/wiki/Install)
+* [Changes Log](https://github.com/fluxer/Customizer/wiki/Changes-log)
