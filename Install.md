@@ -1,4 +1,4 @@
-To install Customizer use this script. 
+To install Customizer download the install script from [here](https://github.com/fluxer/Customizer/downloads). 
 
 **Customizer Installer v0.1**
 
