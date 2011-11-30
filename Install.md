@@ -19,11 +19,11 @@ Usage:
     1. Download the script to random folder
     2. Make it executable:
 
-    `chmod +x install.sh`
+      chmod +x install.sh
 
     3. Run it as root:
 
-    `su -c 'install.sh -i'`
+      su -c 'install.sh -i'
 
 
     That's it!
