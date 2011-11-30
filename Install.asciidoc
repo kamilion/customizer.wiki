@@ -1,6 +1,6 @@
 To install Customizer use this script. 
 
-Customizer Installer v0.1
+**Customizer Installer v0.1**
 
 Feature:
 
@@ -13,3 +13,17 @@ Feature:
         - Debian
         - Ubuntu
         - Linux Mint
+
+Usage:
+    
+    1. Download the script to random folder
+    2. Make it executable:
+
+    `chmod +x install.sh`
+
+    3. Run it as root:
+
+    `su -c 'install.sh -i'`
+
+
+    That's it!
