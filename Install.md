@@ -1,6 +1,6 @@
 To install Customizer download the install script from [here](https://github.com/fluxer/Customizer/downloads). 
 
-**Customizer Installer v0.1**
+**Customizer Installer v0.2**
 
 Feature:
 
@@ -13,6 +13,7 @@ Feature:
         - Debian
         - Ubuntu
         - Linux Mint
+        - Arch Linux
 
 Usage:
     
