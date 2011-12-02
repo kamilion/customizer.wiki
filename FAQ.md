@@ -8,7 +8,7 @@ No. The structure of Debian and Ubuntu Live ISO images are different (although t
 ### Which releases of Ubuntu are supported by Customizer?
 Karmic Koala, Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or, any releases which are supported by Ubuntu community at present. Anything older than Lucid (10.04) are not supported.
 ### Where can I find ISO images which I can customize?
-You can find a small list under "Links" section (<https://github.com/fluxer/Customizer/wiki/Links>).
+You can find a small list under ["Links" section] (https://github.com/fluxer/Customizer/wiki/Links).
 ### Can I customize 64-bit (amd64/x86_64) ISO images from 32-bit (i386/x86) host OS?
 No and yes. If you are using 32-bit host and trying to customize 64-bit ISO image, the script which extracts the ISO image will prevent you from doing so. But if you modify the scripts and remove the part which checks the system architecture, you can remove this restriction.
 ### Can I compile and install my own Kernel/s into the filesystem?
@@ -16,7 +16,7 @@ Yes. You must compile your kernel and build DEB package for it. Run Customizer, 
 ### What are the passwords for the live user and root?
 Blank, none, zero, nada, niets. There is no password and you shouldn't be asked for root password when invoking “sudo” for whatever reason.
 ### I want my ISO to be very minimalistic, can you tell me some tips & tricks?
-You can find some advice in “Tips” section (<https://github.com/fluxer/Customizer/wiki/Tips>).
+You can find some advice in [“Tips” section] (https://github.com/fluxer/Customizer/wiki/Tips).
 ### I can't install my LiveCD to my HDD, how to make it installable?
 Install Ubiquity. When you boot your LiveCD, Ubiquity creates a launcher on Desktop and another launcher under System > Administration menu. To install Ubiquity, follow the instruction below.
 
