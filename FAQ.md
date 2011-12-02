@@ -1,7 +1,7 @@
 ## Frequently Asked Questions
 ### What Customizer can (or cannot) do?
 It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, replace boot splash image and text color, install standalone DEB and packages from repository.
-### How can I install Cutomizer?
+### How can I install Customizer?
 From 3.0.7, Customizer can be installed by script. Follow [this instruction] (https://github.com/fluxer/Customizer/wiki/Install). Ubuntu users can choose to install via PPA, but most likely outdated.
 ## Further Asked Questions
 ### What ISO images are supported by Customizer?
