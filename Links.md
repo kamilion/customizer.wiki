@@ -17,4 +17,4 @@
 * Joli OS <http://www.jolicloud.com/download/jolicloud-iso>
 * Joli OS Torrent <http://www.jolicloud.com/download/jolicloud-iso-torrent>
 
-Feel free to send me links to your remixes to my email (xakepa10@gmail.com) with additional information about them. Remixes which includes only changes in appearance (wallpaper and theme) doesn't count and will be ignored.
+Feel free to send me links to your remixes to clearkimura @ gmail.com with additional information about them. Remixes which includes only changes in appearance (wallpaper and theme) doesn't count and will be ignored.
