@@ -1,0 +1,32 @@
+## Frequently Asked Questions (FAQ)
+### What Customizer can (or cannot) do?
+It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, replace boot splash image and text color, install standalone DEB and packages from repository.
+### What ISO images are supported by Customizer?
+Any regular Ubuntu, Kubuntu, Lubuntu, Xubuntu and other Ubuntu based ISO images. The smallest Ubuntu ISO image available is Ubuntu-Mini-Remix which you can start building your remix. Mini LiveCD and alternative ISO images are not supported.
+### Ubuntu is based on Debian, can I customize Debian Live ISO images with Customizer?
+No. The structure of Debian and Ubuntu Live ISO images are different (although they use squashed filesystem) which is why Customizer cannot handle it. If you want to build your own Debian based Live CDs then look into live-build project.
+### Which releases of Ubuntu are supported by Customizer?
+Karmic Koala, Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or, any releases which are supported by Ubuntu community at present. Anything older than Lucid (10.04) are not supported.
+### Where can I find ISO images which I can customize?
+You can find a small list under "Links" section.
+### Can I customize 64-bit (amd64/x86_64) ISO images from 32-bit (i386/x86) host OS?
+No and yes. If you are using 32-bit host and trying to customize 64-bit ISO image, the script which extracts the ISO image will prevent you from doing so. But if you modify the scripts and remove the part which checks the system architecture, you can remove this restriction.
+### Can I compile and install my own Kernel/s into the filesystem?
+Yes. You must compile your kernel and build DEB package for it. Run Customizer, click "Install DEB" and select the deb package. Also, you can choose to purge unused kernels and keep only one kernel. If you are trying for first time, check this guide for compiling Kernel under/for Ubuntu.
+### What are the passwords for the live user and root?
+Blank, none, zero, nada, niets. There is no password and you shouldn't be asked for root password when invoking “sudo” for whatever reason.
+### I want my ISO to be very minimalistic, can you tell me some tips & tricks?
+You can find some advice in “Tips” section.
+### I can't install my LiveCD to my HDD, how to make it installable?
+Install Ubiquity. When you boot your LiveCD, Ubiquity creates a launcher on Desktop and another launcher under System > Administration menu. To install Ubiquity, follow the instruction below.
+For GNOME environment, install the GTK frontend*:
+    apt-get install ubiquity and ubiquity-frontend-gtk
+For KDE environment, install KDE frontend:
+    apt-get install ubiquity ubiquity-frontend-kde
+*GTK frontend is also preferred for other environments (LXDE, XFCE, Fluxbox, Openbox, etc)
+### Can I build multiple ISO images to put them on 2/3/more CDs?
+No. The squashed filesystem must be on a single CD/DVD with 4GB ISO image size limit. There are known workarounds, but Customizer cannot build multiple ISO images at present.
+### Can I translate Customizer to my foreign language?
+Yes. Since I want a stable release and GUI isn't changing much, translations are welcomed. Send me an e-mail to xakepa10@gmail.com for translation request.
+### I'm facing issue, where/how can I get support from the developers?
+There is topic describing known issues and fixes, which you may take a look at before asking for support. To report a bug, open new topic in the forum under the Support section and describe your problem with details. If you are posting for first time, please read the Forum guidelines.
