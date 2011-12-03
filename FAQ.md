@@ -2,22 +2,22 @@
 ### What Customizer can (or cannot) do?
 It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, replace boot splash image and text color, install standalone DEB and packages from repository.
 ### How can I install Customizer?
-From 3.0.7, Customizer can be installed by script. Follow [this instruction] (https://github.com/fluxer/Customizer/wiki/Install). Ubuntu users can choose to install via PPA, but most likely outdated.
+From 3.0.7, Customizer can be installed by script. Follow [this instruction] (https://github.com/fluxer/Customizer/wiki/Install). Ubuntu users can choose to install via PPA, but it is most likely outdated.
 ## Further Asked Questions
 ### What ISO images are supported by Customizer?
 Any regular Ubuntu, Kubuntu, Lubuntu, Xubuntu and other Ubuntu based ISO images. The smallest Ubuntu ISO image available is Ubuntu-Mini-Remix which you can start building your remix. Mini LiveCD and alternative ISO images are not supported.
 ### Ubuntu is based on Debian, can I customize Debian Live ISO images with Customizer?
 No. The structure of Debian and Ubuntu Live ISO images are different (although they use squashed filesystem) which is why Customizer cannot handle it. If you want to build your own Debian based Live CDs then look into [live-build] (http://live.debian.net/) project. Also, [Debian Wiki] (http://wiki.debian.org/LiveCD) has some clues for generating LiveCD.
 ### Which releases of Ubuntu are supported by Customizer?
-Karmic Koala, Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or, any releases which are supported by Ubuntu community at present. Anything older than Lucid (10.04) are not supported.
+Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or any releases which are supported by Ubuntu community at present. Anything older than Lucid (10.04) are not supported.
 ### Where can I find ISO images which I can customize?
 You can find a small list under ["Links" section] (https://github.com/fluxer/Customizer/wiki/Links).
 ### Can I customize 64-bit (amd64/x86_64) ISO images from 32-bit (i386/x86) host OS?
-No and yes. If you are using 32-bit host and trying to customize 64-bit ISO image, the script which extracts the ISO image will prevent you from doing so. But if you modify the scripts and remove the part which checks the system architecture, you can remove this restriction.
+No and yes. If you are using 32-bit host and trying to customize 64-bit ISO image, the script which extracts the ISO image will prevent you from doing so. But if you modify the scripts and remove the part which checks the system architecture, you can remove this restriction. Tough, you can't chroot to install packages or anything major.
 ### Can I compile and install my own Kernel/s into the filesystem?
-Yes. You must compile your kernel and build DEB package for it. Run Customizer, click "Install DEB" and select the deb package. Also, you can choose to purge unused kernels and keep only one kernel. If you are trying for first time, check this guide for compiling Kernel under/for Ubuntu.
-### What are the passwords for the live user and root?
-Blank, none, zero, nada, niets. There is no password and you shouldn't be asked for root password when invoking `sudo`. Once you have accessed as chroot, you don't need password at all. As such, command that requires superuser priviledge like `apt-get update` will work without password.
+Yes. You must compile your kernel and build DEB package for it. Run Customizer, click "Install DEB" and select the deb package. Also, you can purge the other kernels ("apt-get purge linux-image* linux-headers*" in the chrooted Terminal) before installing the kernel. If you are trying for first time, check this guide for compiling Kernel under/for Ubuntu.
+### What are the passwords for the user and root for the builded ISO?
+Blank, none, zero, nada, niets. There is no password and you shouldn't be asked for root password when invoking `sudo`. If you can't login when booting the builded ISO then you've done something wrong. Try to use something simple for live user (i.e. "live" without the quotes) with US keyboard layout and rebuild it.
 ### I want my ISO to be very minimalistic, can you tell me some tips & tricks?
 You can find some advice in [“Tips” section] (https://github.com/fluxer/Customizer/wiki/Tips).
 ### I can't install my LiveCD to my HDD, how to make it installable?
