@@ -13,9 +13,9 @@ Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or any releases whic
 ### Where can I find ISO images which I can customize?
 You can find a small list under ["Links" section] (https://github.com/fluxer/Customizer/wiki/Links).
 ### Can I customize 64-bit (amd64/x86_64) ISO images from 32-bit (i386/x86) host OS?
-No and yes. If you are using 32-bit host and trying to customize 64-bit ISO image, the script which extracts the ISO image will prevent you from doing so. But if you modify the scripts and remove the part which checks the system architecture, you can remove this restriction. Tough, you can't chroot to install packages or anything major.
+No and yes. If you are using 32-bit host and trying to customize 64-bit ISO image, the script which extracts the ISO image will prevent you from doing so. But if you modify the scripts and remove the part which checks the system architecture, you can remove this restriction. Though, you can't chroot to install packages or anything major.
 ### Can I compile and install my own Kernel/s into the filesystem?
-Yes. You must compile your kernel and build DEB package for it. Run Customizer, click "Install DEB" and select the deb package. Also, you can purge the other kernels ("apt-get purge linux-image* linux-headers*" in the chrooted Terminal) before installing the kernel. If you are trying for first time, check this guide for compiling Kernel under/for Ubuntu.
+Yes. You must compile your kernel and build DEB package for it. Run Customizer, click "Install DEB" and select the deb package. Also, you can purge the other kernels ("apt-get purge linux-image* linux-headers*" in the chrooted Terminal) before installing the kernel. If you are trying for first time, check [this guide] (https://help.ubuntu.com/community/Kernel/Compile) for compiling Kernel in Ubuntu.
 ### What are the passwords for the user and root for the builded ISO?
 Blank, none, zero, nada, niets. There is no password and you shouldn't be asked for root password when invoking `sudo`. If you can't login when booting the builded ISO then you've done something wrong. Try to use something simple for live user (i.e. "live" without the quotes) with US keyboard layout and rebuild it.
 ### I want my ISO to be very minimalistic, can you tell me some tips & tricks?
