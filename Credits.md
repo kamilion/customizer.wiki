@@ -4,16 +4,16 @@
 
 Ivailo Monev (a.k.a SmiL3y)
 
-<xakepa10@gmail.com>
+`xakepa10@gmail.com`
 
 ### PPA maintainer:
 
 Michał Głowienka (a.k.a. eloaders)
 
-<eloaders@yahoo.com>
+`eloaders@yahoo.com`
 
 ### Documentation helper:
 
 Mubiin K. (a.k.a. clearkimura)
 
-<clearkimura@gmail.com>
+`clearkimura@gmail.com`
