@@ -1,3 +1,18 @@
+## Customizer v3.1.0
+
+     * Fixed issue with the package manager script if nothing was entered
+     * Organazied script for better overview and functionality
+     * Scripts will execute properly if CLI.sh is called from root user
+     * Fixed deleting of boot and windows files
+     * Removed useles cat usage in the function fixing sources.list
+     * Preserving permissions when creating snapshots
+     + Added option to output messages with and without using colors
+     + Added missing credits to clearkimura in Version()
+     + Added copyright in scripts
+     + Added force chroot enter option
+     
+-- SmiL3y <xakepa10@gmail.com>  Fri, 09 Dec 2011 23:27:01 -0400
+
 ## Customizer v3.0.7
 
      * Modifed initctl fix to work with Oneiric and newer releases
