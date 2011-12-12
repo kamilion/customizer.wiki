@@ -1,0 +1,96 @@
+----
+
+**Requirements**
+
+----
+
+
+Hardware:
+
+* Intel Celeron 1.5 GHz or better (recommended)
+* 512 MB RAM or more (recommended)
+* free disck space twice the size of the ISO which shall be remastered
+
+
+
+Operating System:
+
+* UNIX
+* BSD
+
+Dependecies:
+
+* coreutils
+* sed
+* grep
+* rsync
+* squashfs-tools
+* dbus
+* tar
+* xephyr
+* genisoimage
+* qemu
+
+Dependecies for GUI:
+
+* imagemagick
+* gambas2-gui
+* gambas2-form
+* gambas2-runtime
+
+Recommended:
+
+* bzip2
+
+
+----
+
+**Installation using the script (recommended)** 
+
+----
+
+**Customizer Installer v0.2**
+
+Features:
+
+    * The installer it-self is portable Bash script
+    * Cloning directly from Git
+    * Options can be passed with arguments to the script (i.e. -h to see the help message)
+    * Optional install of the development version (trigered by -d argument)
+    * Provides feature to update Customizer from Git (doesn't checks version, yet)
+    * Checks and installs dependecies for Debian, Ubuntu, Linux Mint and Arch Linux
+
+
+1. download the script
+        
+        1.1 with Your favourite web browser from [[here|https://github.com/downloads/fluxer/Customizer/install.sh]]
+       
+        1.2 with wget:
+            {{{wget https://github.com/downloads/fluxer/Customizer/install.sh}}}
+
+2. make the script executable:
+
+   2.1 with file manager:
+
+        rigth click on install.sh -> Properties -> Permissions -> tick “allow this file to run as program”
+
+    2.2 from terminal/tty:
+
+        {{{chmod +x install.sh}}}
+
+3. execute the script:
+
+    {{{./install.sh -i}}}
+
+NOTES:
+ * The install script takes arguments for procedures, use “./install.sh -h” to see the available options
+ * to install the development version you will have to use “./install.sh -d -i”, note that “-d” is before “-i” to tell the script that we want the development version before trying to install
+
+
+    That's it!
+
+----
+
+**Installation via the PPA**
+
+----
