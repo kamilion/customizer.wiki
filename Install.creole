@@ -66,7 +66,8 @@ Features:
         1.1 with Your favourite web browser from [[here|https://github.com/downloads/fluxer/Customizer/install.sh]]
        
         1.2 with wget:
-            {{{wget https://github.com/downloads/fluxer/Customizer/install.sh}}}
+            
+    {{{wget https://github.com/downloads/fluxer/Customizer/install.sh}}}
 
 2. make the script executable:
 
@@ -83,8 +84,8 @@ Features:
     {{{./install.sh -i}}}
 
 NOTES:
- * The install script takes arguments for procedures, use “./install.sh -h” to see the available options
- * to install the development version you will have to use “./install.sh -d -i”, note that “-d” is before “-i” to tell the script that we want the development version before trying to install
+ * The install script takes arguments for procedures, use {{{./install.sh -h}}} to see the available options
+ * to install the development version you will have to use {{{./install.sh -d -i}}}, note that “-d” is before “-i” to tell the script that we want the development version before trying to install
 
 
     That's it!
@@ -112,6 +113,14 @@ To install issue the following in terminal:
 
     {{{apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9A207A89}}}
    
+3. update packages database
+
+    {{{apt-get update}}}
+
+3. install customizer
+
+    {{{apt-get get install customizer}}}
+
 NOTES:
  * you should do that loged in as root or with sudo
  * replace “PPA_LINK” with one of the links provided above and “UBUNTU_RELEASE” with the release of Ubuntu you are running (i.e. lucid)
