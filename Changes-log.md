@@ -1,15 +1,16 @@
 ## Customizer v3.1.0
 
-     * Fixed issue with the package manager script if nothing was entered
      * Organazied script for better overview and functionality
+     * Fixed issue with the package manager script if nothing was entered
      * Scripts will execute properly if CLI.sh is called from root user
      * Fixed deleting of boot and windows files
      * Removed useles cat usage in the function fixing sources.list
      * Preserving permissions when creating snapshots
      + Added option to output messages with and without using colors
+     + Added force chroot enter option
+     + Added check for X-session after executing hook and installing GUI to enable 'Desktop'
      + Added missing credits to clearkimura in Version()
      + Added copyright in scripts
-     + Added force chroot enter option
      
 -- SmiL3y <xakepa10@gmail.com>  Fri, 09 Dec 2011 23:27:01 -0400
 
