@@ -94,3 +94,24 @@ NOTES:
 **Installation via the PPA**
 
 ----
+**The PPAs are only for Ubuntu compatible OSs**
+
+There are two PPAs with stable and development version:
+
+http://ppa.launchpad.net/customizer-dev-team/stable/ubuntu
+
+http://ppa.launchpad.net/customizer-dev-team/devel/ubuntu
+
+To install issue the following in terminal:
+
+1. add it the PPA to your sources.list
+
+    {{{echo "deb PPA_LINK UBUNTU_RELEASE main" > /etc/apt/sources.list.d/customizer.list}}}
+
+2. import the signing key:
+
+    {{{apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 9A207A89}}}
+   
+NOTES:
+ * you should do that loged in as root or with sudo
+ * replace “PPA_LINK” with one of the links provided above and “UBUNTU_RELEASE” with the release of Ubuntu you are running (i.e. lucid)
