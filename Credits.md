@@ -14,6 +14,6 @@ Michał Głowienka (a.k.a. eloaders)
 
 ### Documentation helper:
 
-Mubiin K. (a.k.a. clearkimura)
+Mubiin Kimura (a.k.a. clearkimura)
 
 `clearkimura@gmail.com`
