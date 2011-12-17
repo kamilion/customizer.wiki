@@ -16,13 +16,18 @@ You can install Customizer either using the script or install via PPA.
 
 2. Make the script executable
 
-   * using file manager: right-click on `install.sh`; select "Properties"; in "Permissions" tab, check “Allow this file to run as program”
+   * using file manager: right-click on `install.sh`; select "Properties"; select "Permissions" tab, tick the checkbox “Allow executing file as program”
    * using Terminal: `chmod +x install.sh`
 
 3. Execute the script
 
-   * using file manager: double-click install.sh, on prompt, select "Run"
+   * using file manager: double-click install.sh, on prompt, select "Run in Terminal"
+
+           > This method may not work even you launch file manager as root. Use Terminal instead.
+
    * using Terminal: `./install.sh -i`
+
+           > You should be logged as root (or admin) to execute the script. Else, append `sudo` to command above.
 
 **On script usage**
 
@@ -33,11 +38,13 @@ You can install Customizer either using the script or install via PPA.
 ----
 ### Install via PPA
 
-The PPAs are only for Ubuntu compatible system. Also, you should be logged as root (or admin) to do installation. When using APT commands, you should always append first with `sudo`.
+The PPAs are only for Ubuntu compatible system. You should be logged as root (or admin) to do installation. Else when using APT commands, you should always append the following commands with `sudo`.
 
 **Method 1**
 
 1. Add PPA
+
+      > For end-users, we always recommend to install stable builds
 
     * For stable builds:
 
@@ -46,8 +53,6 @@ The PPAs are only for Ubuntu compatible system. Also, you should be logged as ro
     * For development builds:
 
             add-apt-repository ppa:customizer-dev-team/devel/ubuntu
-
-      > For end-users, we always recommend to install stable builds
 
 2. Update package database
 
