@@ -1,13 +1,30 @@
-## Install
+## Before installation
 
-### Before installation
+You may want to check the requirements for running Customizer as follows.
 
-If you are installing to an old machine, we advise you first to check the [system requirements](https://github.com/fluxer/Customizer/wiki/Requirements).
+**Hardware**
 
-You can install Customizer either using the script or install via PPA.
+* Intel Celeron 1.5 GHz or better is recommended
+* 512 MB RAM or more is recommended
+* free disk space is at least twice the size of ISO file to be remastered
 
-----
-### Using the script (recommended)
+**Operating System**
+
+* UNIX and UNIX-like (Linux, BSD)
+
+     > The install script is able to check and suggest dependencies for Debian, Ubuntu, Linux Mint and Arch Linux.
+
+**Package dependencies**
+
+    coreutils sed grep rsync squashfs-tools dbus tar xephyr genisoimage qemu
+    imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
+
+> `bzip2` is recommended for saving snapshots
+
+To install Customizer, you can either use the script or PPA.
+
+
+## Using the script (recommended)
 
 1. Download the script
 
@@ -35,16 +52,15 @@ You can install Customizer either using the script or install via PPA.
    * To install development version, use `./install.sh -d -i`. Note that “-d” is before “-i”.
    * Download page: https://github.com/fluxer/Customizer/downloads
 
-----
-### Install via PPA
+## Install via PPA
 
-The PPAs are only for Ubuntu compatible system. You should be logged as root (or admin) to do installation. Else when using APT commands, you should always append the following commands with `sudo`.
+The PPAs are only for Ubuntu compatible system. You should be logged as root (or admin) to do installation. Else, you should always append APT commands with `sudo`.
 
 **Method 1**
 
 1. Add PPA
 
-      > For end-users, we always recommend to install stable builds
+      > For end-users, we always recommend stable builds
 
     * For stable builds:
 
