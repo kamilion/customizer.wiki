@@ -1,6 +1,6 @@
 ## Before installation
 
-You may want to check the requirements for running Customizer as follows.
+First, you may want to check the requirements for running Customizer:
 
 **Hardware**
 
@@ -17,7 +17,7 @@ You may want to check the requirements for running Customizer as follows.
 **Package dependencies**
 
     coreutils sed grep rsync squashfs-tools dbus tar xephyr genisoimage qemu
-    imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
+     imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
 
 > `bzip2` is recommended for saving snapshots
 
