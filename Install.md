@@ -19,8 +19,11 @@ First, you may want to check the requirements for running Customizer:
     coreutils sed grep rsync squashfs-tools dbus tar xephyr genisoimage qemu
      imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
 
+> `gambas2-*` packages are found in 'universe' repository
+
 > `bzip2` is recommended for saving snapshots
 
+<br />
 To install Customizer, you can either use the script or PPA.
 
 
@@ -105,3 +108,21 @@ The PPAs are only for Ubuntu compatible system. You should be logged as root (or
    * Launchpad offers help on adding PPA [on this page](https://help.launchpad.net/Packaging/PPA/InstallingSoftware).
    * PPA stable home: https://launchpad.net/~customizer-dev-team/+archive/stable
    * PPA developement home: https://launchpad.net/~customizer-dev-team/+archive/devel
+
+## After installation
+
+**Method 1**
+
+You can launch Customizer from application menu.
+
+* In desktop environments, go to top or bottom panel and run from `Applications > System > Customizer`
+* In window managers, open context menu and run from `System > Administration > Customizer`
+
+**Method 2**
+
+You can launch from Run dialog or Terminal.
+
+* To use Run dialog, press `Alt`+`F2`
+* To use Terminal, press `Ctrl`+`Alt`+`T`
+
+Either way, type `su-to-root -X -c /opt/Customizer/GUI.gambas`
