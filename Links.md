@@ -17,4 +17,4 @@
 * Joli OS <http://www.jolicloud.com/download/jolicloud-iso>
 * Joli OS Torrent <http://www.jolicloud.com/download/jolicloud-iso-torrent>
 
-Do you have links to other supported ISO images? Contact our [Documentation helpers] (https://github.com/fluxer/Customizer/wiki/Credits) to add them in above list.
+Do you have links to other supported ISO images? Send to `clearkimura@gmail.com`.
