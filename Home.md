@@ -3,6 +3,8 @@
 ### Getting started
 If you don't know Customizer, look into [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) first.
 
+A 14-minute screencast video can be [downloaded here](http://dl.dropbox.com/u/54183088/out-4.ogv) [OGV, 104MB], uploaded by smil3y.
+
 User guide is available soon.
 
 ### Changes Log
