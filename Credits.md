@@ -1,5 +1,3 @@
-## Credits
-
 ### Main developer:
 
 Ivailo Monev (a.k.a SmiL3y)
