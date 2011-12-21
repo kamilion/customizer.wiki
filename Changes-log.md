@@ -1,3 +1,12 @@
+## Customizer v3.1.1
+
+     * SysLinux customization fixes
+     + Enabling 'Clean' in GUI if important files are missing to be able to clean
+     + Added apt-helper enable/disable option
+     + Added warning message to chrooted terminal to quit with "exit"
+     
+-- SmiL3y <xakepa10@gmail.com>  Tue, 20 Dec 2011 21:24:58 -0400
+
 ## Customizer v3.1.0
 
      * Organized script for better overview and functionality
