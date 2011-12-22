@@ -23,11 +23,13 @@ First, you may want to check the requirements for running Customizer:
 
 > `bzip2` is recommended for saving snapshots
 
-<br />
+
+## Installation method
 To install Customizer, you can either use the script or PPA.
 
+### Install by script (recommended)
 
-## Using the script (recommended)
+Follow the instructions below to install using script.
 
 1. Download the script
 
@@ -55,9 +57,9 @@ To install Customizer, you can either use the script or PPA.
    * To install development version, use `./install.sh -d -i`. Note that “-d” is before “-i”.
    * Download page: https://github.com/fluxer/Customizer/downloads
 
-## Install via PPA
+### Install via PPA
 
-The PPAs are only for Ubuntu compatible system. You should be logged as root (or admin) to do installation. Else, you should always append APT commands with `sudo`.
+The PPAs are to be used only in Ubuntu compatible system. You should be logged as root (or admin) to do installation. Else, you should always append APT commands with `sudo`.
 
 **Method 1**
 
@@ -111,12 +113,20 @@ The PPAs are only for Ubuntu compatible system. You should be logged as root (or
 
 ## After installation
 
+Customizer is available in graphical and command line interfaces. In either interface, you should be logged as root (or admin) for building your remix. Else, you will be prompt for password.
+
+### Graphical interface
+
+We recommend graphical interface because it has more options than its command line counterpart.
+
 **Method 1**
 
 You can launch Customizer from application menu.
 
 * In desktop environments, go to top or bottom panel and run from `Applications > System > Customizer`
 * In window managers, open context menu and run from `System > Administration > Customizer`
+
+The menu path may vary on respective desktop environment and window manager.
 
 **Method 2**
 
@@ -125,4 +135,12 @@ You can launch from Run dialog or Terminal.
 * To use Run dialog, press `Alt`+`F2`
 * To use Terminal, press `Ctrl`+`Alt`+`T`
 
-Either way, type `su-to-root -X -c /opt/Customizer/GUI.gambas`
+Then, type `su-to-root -X -c /opt/Customizer/GUI.gambas`
+
+### Command line interface
+
+In Terminal, type the following command
+
+    /opt/Customizer/CLI.sh -h
+
+This will display available options when using command line interface.
