@@ -44,7 +44,7 @@ smil3y says,
 
 clearkimura says,
 
-> While working on my first remix, I found that GNOME 2.x actually uses only 62MB at bare. Even with official light themes, it uses only 69MB. Depending on package selection made, GNOME is not as bloated as you find in official releases. Although, XFCE [has been reported](http://kmandla.wordpress.com/2010/12/02/also-not-a-joke-xfce-on-39mb/) able to run as low as 39MB RAM. I still use full desktop environment, but never use its full featured packages.
+> While working on my first remix, I found GNOME 2.x takes 67MB extra disk space and uses 62MB RAM at bare. Depending on package selection made, GNOME is not as bloated as you find in official releases. Although, XFCE [has been reported](http://kmandla.wordpress.com/2010/12/02/also-not-a-joke-xfce-on-39mb/) able to run as low as 39MB RAM. I still use full desktop environment, but never use its full featured packages.
 
 ### 6. Install and run BleachBit
 If you have enabled "universe" repository, we recommend you to install bleachbit.
