@@ -7,6 +7,9 @@ A 14-minute screencast video can be [downloaded here](http://dl.dropbox.com/u/54
 
 User guide is available soon.
 
+### Roadmap
+In late 2010, this project was [registered on Sourceforge.net](http://sourceforge.net/projects/u-customizer/). Since November 2011, documentation is contributed. As December 2011, Customizer development has moved to GitHub, maintained up to version 3.1.1, has been tested thoroughly on Ubuntu 10.04 (Lucid Lynx). Presently maintained for compatibility fixes and documentation purposes. Future release is not known.
+
 ### Changes Log
 Browse [this log] (https://github.com/fluxer/Customizer/wiki/Changes-log) for latest changes made to Customizer and its installer script.
 
