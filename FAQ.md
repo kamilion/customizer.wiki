@@ -2,15 +2,15 @@
 ### What Customizer can (or cannot) do?
 It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can replace boot splash image and text color (but it cannot handle full rebranding).
 ### How can I install Customizer?
-Follow [this instruction](https://github.com/fluxer/Customizer/wiki/Install). From 3.0.7, Customizer can be installed by script. Debian, Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA but it is most likely outdated.
+Follow [this instruction](https://github.com/fluxer/Customizer/wiki/Install). From 3.0.7, Customizer can be installed using script. Debian, Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA but it is most likely outdated.
 ### What ISO images are supported by Customizer?
 Any regular Ubuntu, Kubuntu, Lubuntu, Xubuntu and other Ubuntu based ISO images. The smallest Ubuntu ISO image available is Ubuntu-Mini-Remix, from which you can start building your remix. Mini Live CD and alternative ISO images are not supported.
 ### Where can I find ISO images which I can customize?
-You can find a small list under ["Links" section] (https://github.com/fluxer/Customizer/wiki/Links).
+You can find a small list under ["Links" page](https://github.com/fluxer/Customizer/wiki/Links).
 ### Since Ubuntu is based on Debian, can I customize Debian Live ISO images with Customizer?
 No. Although Debian and Ubuntu use squashed filesystem, the directory structure of their Live CD images are different, which is why Customizer cannot handle it. If you want to build your own Debian based Live CDs then look into [live-build] (http://live.debian.net/) project. Also, [Debian Wiki] (http://wiki.debian.org/LiveCD) has some clues for generating Debian-based Live CD.
 ### Which releases of Ubuntu are supported by Customizer?
-Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or any releases which are supported by Ubuntu community at present. Anything older than Lucid (10.04) are not supported.
+Lucid Lynx, Maverick Meerkat, Natty Narwhal, Oneiric Ocelot or any releases which are supported by Ubuntu community at present. Anything older than Lucid (10.04) is not supported.
 ### I can't install my Live CD to my hard disk, how to make it installable?
 You need a simple Linux installer, Ubiquity. When you boot your Live CD, it creates a launcher on Desktop and another launcher under `System` menu. To install Ubiquity, you must logged as root or administrator. Else, append `sudo` to the commands below.
 
@@ -24,7 +24,7 @@ For KDE environment, install KDE frontend:
 
 Note that GTK frontend is also preferred for LXDE, XFCE, Fluxbox, Openbox, etc.
 ### I want my ISO to be very minimalistic, can you tell me some tips & tricks?
-You can find some advice in ["Tips" section] (https://github.com/fluxer/Customizer/wiki/Tips).
+You can find some advice in ["Tips" page](https://github.com/fluxer/Customizer/wiki/Tips).
 
 ## Further Asked Questions
 ### What are the passwords for the user and root for the builded ISO?
