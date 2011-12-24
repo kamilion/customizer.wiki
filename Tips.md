@@ -53,8 +53,8 @@ If you have enabled "universe" repository, we recommend you to install bleachbit
 
 This program can delete locales, which is similar to localepurge. But bleachbit provides more options to clean your system thoroughly, effectively removing `thumbs.db` files, backup files (`.bak`,`~`), old logs (`.log`) and leftover files from last installation you made. You can select or deselect options provided in this tool. This can recover disk space at least 20MB or more, depends on how much you have messed your system.
 
-### 7. Install only native applications, if possible
-For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which is usually not used by applications in GNOME. Consequently you lose disk space owing to dependencies which GNOME applications will never use. In short, don't install applications which requires dependencies other than your desktop environment needs. Hence, the following advice:
+### 7. Install only native applications
+For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which is usually not used by applications in GNOME. Consequently you lose disk space owing to dependencies which GNOME applications will never use. Hence, the following advice:
 
 * Install only GTK applications in GNOME, Xfce, LXDE environment
 * Install only Qt applications in KDE environment
