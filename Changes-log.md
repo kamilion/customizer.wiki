@@ -1,7 +1,7 @@
 ## Customizer v3.1.1
 
-     * SysLinux customization fixes
      * Skipping initctl and grub-update blocking if chroot is forced to prevent major disasters
+     * SysLinux customization fixes
      + Enabling 'Clean' in GUI if important files are missing to be able to clean
      + Added apt-helper enable/disable option
      + Added warning message to chrooted terminal to quit with "exit"
