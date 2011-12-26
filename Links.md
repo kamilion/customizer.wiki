@@ -1,3 +1,15 @@
+## Links to reviews and mentions
+
+* 17.12.2011 -- Customizer 3.0.7 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html)
+
+* 01.11.2011 -- Customizer is featured in [Ubuntu User magazine issue 11](http://www.ubuntu-user.com/Magazine/Archive/2011/11), reported via [Ubuntu forums](http://ubuntuforums.org/showthread.php?p=11414452#post11414452)
+
+* 15.05.2011 -- Customizer 2.2.0 review by [shiliarr95z](http://shiliarr95z.weebly.com/2/post/2011/05/using-u-customizer-remixing-ubuntu-mini-remix-1104.html)
+
+* 12.07.2011 -- Customizer naming and logo discussion on [hikarilabs forum](http://hikarilabs.forumcommunity.net/?t=42321393&st=150)
+
+Did you mention or review Customizer somewhere? Inform at `clearkimura@gmail.com`.
+
 ## Links to supported ISO images
 
 * Ubuntu-Mini-Remix <http://www.ubuntu-mini-remix.org/download/>
