@@ -12,8 +12,6 @@ First, you may want to check the requirements for running Customizer:
 
 * UNIX and UNIX-like (Linux, BSD)
 
-     > The install script is able to check and suggest dependencies for Debian, Ubuntu, Linux Mint and Arch Linux.
-
 **Core dependencies**
 
     coreutils sed grep rsync squashfs-tools dbus tar xephyr genisoimage qemu
@@ -26,7 +24,7 @@ First, you may want to check the requirements for running Customizer:
 
 
 ## Installation method
-To install Customizer, you can either use the script or PPA.
+To install Customizer, you can either use the script or PPA. The script is able to check and suggest dependencies for Debian, Ubuntu, Linux Mint and Arch Linux. You should be logged as root (or admin) to do the installation. Else, you should always append the commands with `sudo`.
 
 ### Install by script (recommended)
 
@@ -45,28 +43,22 @@ Follow the instructions below to install using script.
 3. Execute the script
 
    * using file manager: double-click install.sh, on prompt, select "Run in Terminal"
-
-           > This method may not work even you launch file manager as root. Use Terminal instead.
-
    * using Terminal: `./install.sh -i`
 
-           > You should be logged as root or admin to execute the script. Else, append `sudo` to command above.
 
 **On script usage**
 
-   * The script takes arguments for procedures. Use `./install.sh -h` to see available options
+   * Use `./install.sh -h` to see available options
    * To install development version, use `./install.sh -d -i`. Note that “-d” is before “-i”.
-   * Download page: https://github.com/fluxer/Customizer/downloads
+   * Script download page: https://github.com/fluxer/Customizer/downloads
 
 ### Install via PPA
 
-The PPAs are to be used only in Ubuntu compatible system. You should be logged as root (or admin) to do installation. Else, you should always append APT commands with `sudo`.
+The PPAs are to be used only in Ubuntu compatible system. Since Ubuntu 9.10 (Karmic), PPA can be added directly to Software Sources via APT command (See Method 1). Stable build is recommended for end-users.
 
 **Method 1**
 
 1. Add PPA
-
-      > For end-users, we always recommend stable builds
 
     * For stable builds:
 
@@ -108,13 +100,13 @@ The PPAs are to be used only in Ubuntu compatible system. You should be logged a
 
 **On PPA usage**
 
-   * Launchpad offers help on adding PPA [on this page](https://help.launchpad.net/Packaging/PPA/InstallingSoftware).
+   * Launchpad offers help for adding PPA [on this page](https://help.launchpad.net/Packaging/PPA/InstallingSoftware).
    * PPA stable home: https://launchpad.net/~customizer-dev-team/+archive/stable
    * PPA developement home: https://launchpad.net/~customizer-dev-team/+archive/devel
 
 ## After installation
 
-Customizer can be run in graphical or command line interface. In either case, you should be logged as root or admin for building your remix. Else, you will be prompt for password.
+Customizer can be run in graphical or command line interface. In either case, you should be logged as root or admin before you can start building a remix. Else, you will be prompt for password.
 
 ### Graphical interface (recommended)
 
@@ -136,12 +128,14 @@ You can launch from Run dialog or Terminal.
 * To use Run dialog, press `Alt`+`F2`
 * To use Terminal, press `Ctrl`+`Alt`+`T`
 
-Then, type `su-to-root -X -c /opt/Customizer/GUI.gambas`
+Then, type the following command and hit return.
+
+    su-to-root -X -c /opt/Customizer/GUI.gambas
 
 ### Command line interface
 
-In Terminal, type the following command
+In Terminal, type the following command and hit return.
 
     /opt/Customizer/CLI.sh -h
 
-This will display available options when using command line interface.
+This will display available options when using command line interface. Except -h, rest of options must run with root or administrator privileges. You should always append `sudo` to `/opt/Customizer/CLI.sh [OPTION]` commands.
