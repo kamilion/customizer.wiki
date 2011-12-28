@@ -14,14 +14,15 @@ First, you may want to check the requirements for running Customizer:
 
      > The install script is able to check and suggest dependencies for Debian, Ubuntu, Linux Mint and Arch Linux.
 
-**Package dependencies**
+**Core dependencies**
 
     coreutils sed grep rsync squashfs-tools dbus tar xephyr genisoimage qemu
-     imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
+
+**Other dependencies (graphical interface and snapshot compression)**
+
+    imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
 
 > `gambas2-*` packages are found in 'universe' repository
-
-> `bzip2` is recommended for saving snapshots
 
 
 ## Installation method
@@ -49,7 +50,7 @@ Follow the instructions below to install using script.
 
    * using Terminal: `./install.sh -i`
 
-           > You should be logged as root (or admin) to execute the script. Else, append `sudo` to command above.
+           > You should be logged as root or admin to execute the script. Else, append `sudo` to command above.
 
 **On script usage**
 
@@ -91,7 +92,7 @@ The PPAs are to be used only in Ubuntu compatible system. You should be logged a
 
        > Replace LINK with `http://ppa.launchpad.net/customizer-dev-team/stable/ubuntu` (stable builds) or `http://ppa.launchpad.net/customizer-dev-team/devel/ubuntu` (development builds)
 
-       > Replace RELEASE with release name of your host machine. For example, Ubuntu 10.04 release name is `lucid`. In Terminal, you can check by this command: ` lsb_release -c`.
+       > Replace RELEASE with release name of your host machine. For example, Ubuntu 10.04 release name is `lucid`. In Terminal, type ` lsb_release -c` to check your release name.
 
 2. Import the signing key:
 
@@ -113,11 +114,11 @@ The PPAs are to be used only in Ubuntu compatible system. You should be logged a
 
 ## After installation
 
-Customizer is available in graphical and command line interfaces. In either interface, you should be logged as root (or admin) for building your remix. Else, you will be prompt for password.
+Customizer can be run in graphical or command line interface. In either case, you should be logged as root or admin for building your remix. Else, you will be prompt for password.
 
-### Graphical interface
+### Graphical interface (recommended)
 
-We recommend graphical interface because it has more options than its command line counterpart.
+The graphical interface has more options than its command line counterpart.
 
 **Method 1**
 
