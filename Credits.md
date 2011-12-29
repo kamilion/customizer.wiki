@@ -1,4 +1,4 @@
-### Main developer:
+### Coding:
 
 Ivailo Monev (a.k.a SmiL3y)
 
@@ -10,7 +10,7 @@ Michał Głowienka (a.k.a. eloaders)
 
 `eloaders@yahoo.com`
 
-### Documentation helper:
+### Documentation:
 
 Mubiin Kimura (a.k.a. clearkimura)
 
