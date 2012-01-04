@@ -1,11 +1,16 @@
 ## Customizer v3.1.1
 
-     * Skipping initctl and grub-update blocking if chroot is forced to prevent major disasters
      * SysLinux customization fixes
+     * Force chroot tooltip fixed
+     * FTweaks border set to fixed 
+     * Messages fixes
+     + Skipping initctl and grub-update blocking if chroot is forced to prevent major disasters
      + Enabling 'Clean' in GUI if important files are missing to be able to clean
      + Added apt-helper enable/disable option
      + Added warning message to chrooted terminal to quit with "exit"
-     
+     + Mounting pseudo filesystems when rebuilding (was missing in v3.1.0 duo to major changes)
+     + Added missing license form icon
+
 -- SmiL3y <xakepa10@gmail.com>  Sat, 24 Dec 2011 00:08:23 -0400
 
 ## Customizer v3.1.0
