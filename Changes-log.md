@@ -52,13 +52,13 @@
 ## Customizer v3.0.6
 
      * Improved snapshots scripts preventing possible issues
-     * User can choose compression format in which the snapshots will be compressed
      * Swapped the live user and hostname GUI fields
      * Fixed Xnest.sh termination
      * Fixed GUI crash when unable to extract ISOs content
      * Improved bash scripts portability
      * Replaced 'uname -m' with 'dpkg --print-architecture' to get the proper arch
      * Some QEMU.sh improvements
+     + User can choose compression format in which the snapshots will be compressed
      + Killing customizer at GUI exit
      + Added check if filesystem is already locked by another script
      + Implemented long arguments handling into CLI.sh
