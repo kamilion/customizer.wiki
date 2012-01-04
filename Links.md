@@ -1,6 +1,6 @@
 ## Links to reviews and mentions
 
-* 01.01.2012 -- Customizer 3.0.1 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html)
+* 01.01.2012 -- Customizer 3.1.1 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html)
 
 * 17.12.2011 -- Customizer 3.0.7 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html)
 
