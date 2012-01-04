@@ -38,6 +38,6 @@ No. The squashed filesystem must be on a single CD or DVD with 4GB ISO image siz
 
 ## Finally Asked Questions
 ### Can I translate Customizer to my foreign language?
-Yes. Since I want a stable release and GUI isn't changing much, translations are welcomed. Send your translation request to `xakepa10@gmail.com` for more details.
+Yes. Since I want a stable release and GUI isn't changing much, translations are welcomed. Open issue with including the translation files (or fork the repository) or send your translation request to `xakepa10@gmail.com`.
 ### I found an issue, how can I get support from the developers?
 To report a bug, create snd submit your issue on [this page] (https://github.com/fluxer/Customizer/issues). The developers will look into submitted issues from time to time. Only issues found in latest version of Customizer are concerned. Therefore, issues in older versions will be ignored.
