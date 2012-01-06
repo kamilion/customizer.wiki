@@ -1,3 +1,18 @@
+## Customizer v3.1.2
+
+     * Default resolution for Xephyr is 800x600
+     * Credits, License and About are now separate GUI forms
+     * Supporting only aptitude and synaptic for package management from now on
+     * No prompt which package manager should be runned (priority is synaptic, aptitude is next)
+     * Removed double check for Xorg when executing package manager
+     + Added option to append (or not) title to terminal (for compability with different Terminal emulators)
+     + Added option to change MOUNT_DIR from GUI (in settings)
+     + Archive enabled only if package manager is installed
+     + Skipping mount of pseudo filesystems if already mounted
+     - Removed the option to delete windows files, obsolent
+
+-- SmiL3y <xakepa10@gmail.com>  Thu, 5 Jan 2012 22:09:03 -0400
+
 ## Customizer v3.1.1
 
      * SysLinux customization fixes
