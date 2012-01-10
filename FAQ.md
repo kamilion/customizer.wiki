@@ -1,10 +1,10 @@
 ## Frequently Asked Questions
 ### What Customizer can (or cannot) do?
-It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can replace boot splash image and text color (but it cannot handle full rebranding).
+It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, change live cd user name, host name and more but it does not full rebranding because it may brake something like apt-extensions.
 ### How can I install Customizer?
 Follow [this instruction](https://github.com/fluxer/Customizer/wiki/Install). From 3.0.7, Customizer can be installed using script. Debian, Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA but it is most likely outdated.
 ### What ISO images are supported by Customizer?
-Any regular Ubuntu, Kubuntu, Lubuntu, Xubuntu and other Ubuntu based ISO images. The smallest Ubuntu ISO image available is Ubuntu-Mini-Remix, from which you can start building your remix. Mini Live CD and alternative ISO images are not supported.
+Any regular Ubuntu, Kubuntu, Lubuntu, Xubuntu and other Ubuntu based ISO images. The smallest Ubuntu ISO image available is Ubuntu-Mini-Remix, from which you can start building your remix. Mini ISOs and Alternative ISO images are not supported.
 ### Where can I find ISO images which I can customize?
 You can find a small list under ["Links" page](https://github.com/fluxer/Customizer/wiki/Links).
 ### Since Ubuntu is based on Debian, can I customize Debian Live ISO images with Customizer?
