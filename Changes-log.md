@@ -1,3 +1,19 @@
+## Customizer v3.2.0
+
+     * QEMU will now handle amd64 machines when emulating the ISO
+     * GUI gathers variables and changes them without 'SHELL' code (should be faster)
+     * Improved file-manager detecting for browsing directories
+     * Split TimeZone selection in 2-textboxes for easier selection
+     * Tar now default compression for snapshots
+     * Syslinux customization preview improved
+     * GUI code cleanup
+     + Existence of configuration file is checked from GUI and created with defaults if needed
+     + Fixinig path to /home directory and display entries after exiting the nested X-session ('Dekstop')
+     + Browsing essential directories available in menu
+     + Editing essential files available in menu
+
+-- SmiL3y <xakepa10@gmail.com>  Mon, 9 Jan 2012 21:08:56 -0400
+
 ## Customizer v3.1.2
 
      * Default resolution for Xephyr is 800x600
