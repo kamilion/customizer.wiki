@@ -8,7 +8,7 @@
      * Syslinux customization preview improved
      * GUI code cleanup
      + Existence of configuration file is checked from GUI and created with defaults if needed
-     + Fixinig path to /home directory and display entries after exiting the nested X-session ('Dekstop')
+     + Fixing path to /home directory and display entries after exiting the nested X-session ('Dekstop')
      + Browsing essential directories available in menu
      + Editing essential files available in menu
 
