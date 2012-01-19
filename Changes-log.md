@@ -13,7 +13,7 @@
      + Added more essential files and directories
      - Motd is not rebrended anymore
      - Titles are no longer appended to the terminal (may be temporary)
-     - Checking for another running instance of the GUI is removed, unreliable (may be temprary)
+     - Checking for another running instance of the GUI is removed, unreliable (may be temporary)
      - Text-editor is no longer set, detected whenever it is needed
 
 -- SmiL3y <xakepa10@gmail.com>  Thu, 19 Jan 2012 01:11:10 UTC
