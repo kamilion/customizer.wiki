@@ -1,20 +1,20 @@
 ## Customizer v3.2.1
 
-     * Using public variables in GUI to abvoid re-reading of files
+     * Using public variables in GUI to avoid re-reading of files
      * Removed double check for X-sessions and package manager on startup
-     * Avoided double loading files when gettings/replacing regexp
+     * Avoided double loading files when getting/replacing regexp
      * Changed input-boxes events to reduce I/O
-     * Terminal emulator is detected instead of using x-terminal-emulator link for better compability
-     * GUI widgets will be disabled if work direcotries doesn't exists on Check.Existense()
-     * Other manor corrections
+     * Terminal emulator is detected instead of using x-terminal-emulator link for better compatibility
+     * GUI widgets will be disabled if work directories doesn't exist on Check.Existense()
+     * Other minor corrections
      + GUI will print debug messages in terminal for tracking events
      + Appending default values in files if match not found (by GUI)
      + Added Grub2 customization (splash and colors)
      + Added more essential files and directories
-     - Motd is not rebrended anymore
+     - Motd is not rebranded anymore
      - Titles are no longer appended to the terminal (may be temporary)
      - Checking for another running instance of the GUI is removed, unreliable (may be temporary)
-     - Text-editor is no longer set, detected whenever it is needed
+     - Text editor is no longer set, detected whenever it is needed
 
 -- SmiL3y <xakepa10@gmail.com>  Thu, 19 Jan 2012 01:11:10 UTC
 
@@ -28,7 +28,7 @@
      * Syslinux customization preview improved
      * GUI code cleanup
      + Existence of configuration file is checked from GUI and created with defaults if needed
-     + Fixing path to /home directory and display entries after exiting the nested X-session ('Dekstop')
+     + Fixing path to /home directory and display entries after exiting the nested X-session ('Desktop')
      + Browsing essential directories available in menu
      + Editing essential files available in menu
 
@@ -39,13 +39,13 @@
      * Default resolution for Xephyr is 800x600
      * Credits, License and About are now separate GUI forms
      * Supporting only aptitude and synaptic for package management from now on
-     * No prompt which package manager should be runned (priority is synaptic, aptitude is next)
+     * No prompt which package manager should be run (priority is synaptic, aptitude is next)
      * Removed double check for Xorg when executing package manager
      + Added option to append (or not) title to terminal (for compability with different Terminal emulators)
      + Added option to change MOUNT_DIR from GUI (in settings)
      + Archive enabled only if package manager is installed
      + Skipping mount of pseudo filesystems if already mounted
-     - Removed the option to delete windows files, obsolent
+     - Removed the option to delete windows files, obsolete
 
 -- SmiL3y <xakepa10@gmail.com>  Thu, 5 Jan 2012 22:09:03 -0400
 
