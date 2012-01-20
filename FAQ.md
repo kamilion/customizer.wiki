@@ -1,6 +1,6 @@
 ## Frequently Asked Questions
 ### What Customizer can (or cannot) do?
-It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, change live cd user name, host name and more but it does not full rebranding because it may brake something like apt-extensions.
+It can build Ubuntu-based remix on top of existing ISO images (but it cannot build remix from scratch i.e. without using supported ISO images). You can choose desktop enviroment of choice, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, Live CD user/host name and more. However, it does not support full rebranding because it may break something, such as apt-extensions.
 ### How can I install Customizer?
 Follow [this instruction](https://github.com/fluxer/Customizer/wiki/Install). From 3.0.7, Customizer can be installed using script. Debian, Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA but it is most likely outdated.
 ### What ISO images are supported by Customizer?
@@ -38,6 +38,6 @@ No. The squashed filesystem must be on a single CD or DVD with 4GB ISO image siz
 
 ## Finally Asked Questions
 ### Can I translate Customizer to my foreign language?
-Yes. Since I want a stable release and GUI isn't changing much, translations are welcomed. Open issue and include the translation files,fork the repository or send them to `xakepa10@gmail.com`.
+Yes. Since I want a stable release and GUI isn't changing much, translations are welcomed. You can either: [1] include the link to translation files and submit as open issue [here](https://github.com/fluxer/Customizer/issues/new), [2] fork the repository or [3] send the translation files itself to `xakepa10@gmail.com`.
 ### I found an issue, how can I get support from the developers?
 To report a bug, create snd submit your issue on [this page] (https://github.com/fluxer/Customizer/issues). The developers will look into submitted issues from time to time. Only issues found in latest version of Customizer are concerned. Therefore, issues in older versions will be ignored.
