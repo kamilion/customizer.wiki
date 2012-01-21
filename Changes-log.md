@@ -3,7 +3,6 @@
      * Using public variables in GUI to avoid re-reading of files
      * Removed double check for X-sessions and package manager on startup
      * Avoided double loading files when getting/replacing regexp
-     * Changed input-boxes events to reduce I/O
      * Terminal emulator is detected instead of using x-terminal-emulator link for better compatibility
      * GUI widgets will be disabled if work directories doesn't exist on Check.Existense()
      * Other minor corrections
