@@ -1,7 +1,5 @@
 ## Links to reviews and mentions
 
-* 2012.01.13 -- Customizer is mentioned with its variant, Ubuntu Builder, review in Japanese by [Sawa](http://linux.ikoinoba.net/?UID=1326382207)
-
 * 2012.01.01 -- Customizer 3.1.1 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html)
 
 * 2011.12.17 -- Customizer 3.0.7 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html)
