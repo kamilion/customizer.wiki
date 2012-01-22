@@ -1,15 +1,16 @@
 ## Links to reviews and mentions
-* 13.01.2012 -- Customizer mentioned besides its variant, Ubuntu Builder, in Japanese by [Sawa](http://linux.ikoinoba.net/?UID=1326382207)
 
-* 01.01.2012 -- Customizer 3.1.1 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html)
+* 2012.01.13 -- Customizer mentioned besides its variant, Ubuntu Builder, in Japanese by [Sawa](http://linux.ikoinoba.net/?UID=1326382207)
 
-* 17.12.2011 -- Customizer 3.0.7 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html)
+* 2012.01.01 -- Customizer 3.1.1 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html)
 
-* 01.11.2011 -- Customizer is featured in [Ubuntu User magazine issue 11](http://www.ubuntu-user.com/Magazine/Archive/2011/11), reported via [Ubuntu forums](http://ubuntuforums.org/showthread.php?p=11414452#post11414452)
+* 2011.12.17 -- Customizer 3.0.7 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html)
 
-* 15.05.2011 -- Customizer 2.2.0 review by [shiliarr95z](http://shiliarr95z.weebly.com/2/post/2011/05/using-u-customizer-remixing-ubuntu-mini-remix-1104.html)
+* 2011.11.01 -- Customizer is featured in [Ubuntu User magazine issue 11](http://www.ubuntu-user.com/Magazine/Archive/2011/11), reported via [Ubuntu forums](http://ubuntuforums.org/showthread.php?p=11414452#post11414452)
 
-* 12.07.2011 -- Customizer naming and logo discussion on [hikarilabs forum](http://hikarilabs.forumcommunity.net/?t=42321393&st=150)
+* 2011.05.15 -- Customizer 2.2.0 review by [shiliarr95z](http://shiliarr95z.weebly.com/2/post/2011/05/using-u-customizer-remixing-ubuntu-mini-remix-1104.html)
+
+* 2011.07.12 -- Customizer naming and logo discussion on [hikarilabs forum](http://hikarilabs.forumcommunity.net/?t=42321393&st=150)
 
 Did you mention or review Customizer somewhere? Inform at `clearkimura@gmail.com`.
 
