@@ -14,6 +14,7 @@
      - Titles are no longer appended to the terminal (may be temporary)
      - Checking for another running instance of the GUI is removed, unreliable (may be temporary)
      - Text editor is no longer set, detected whenever it is needed
+     - Editing sources.list from CLI no longer possible
 
 -- SmiL3y <xakepa10@gmail.com>  Thu, 19 Jan 2012 01:11:10 UTC
 
