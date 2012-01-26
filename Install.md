@@ -18,7 +18,7 @@ First, you may want to check the requirements for running Customizer:
 
 **Other dependencies (graphical interface and snapshot compression)**
 
-    imagemagick gambas2-gui gambas2-form gambas2-runtime bzip2
+    imagemagick gambas2-gui gambas2-form gambas2-runtime gzip bzip2
 
 > `gambas2-*` packages are found in 'universe' repository
 
