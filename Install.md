@@ -24,7 +24,7 @@ First, you may want to check the requirements for running Customizer:
 
 
 ## Installation method
-To install Customizer, you can either use the script or PPA. The script is able to check and suggest dependencies for Debian, Ubuntu, Linux Mint and Arch Linux. You should be logged as root (or admin) to do the installation. Else, you should always append the commands with `sudo`.
+To install Customizer, you can either use the script or PPA. The script is able to check and suggest dependencies for Debian, U/K/X/Lubuntu, Linux Mint and Arch Linux. You should be logged as root (or admin) to do the installation. Else, you should always append the commands with `sudo`.
 
 ### Install by script (recommended)
 
@@ -54,7 +54,7 @@ Follow the instructions below to install using script.
 
 ### Install via PPA
 
-The PPAs are to be used only in Ubuntu compatible system. Since Ubuntu 9.10 (Karmic), PPA can be added directly to Software Sources via APT command (See Method 1). Stable build is recommended for end-users.
+The PPAs are to be used only in U/K/X/Lubuntu compatible system. Since Ubuntu 9.10 (Karmic), PPA can be added directly to Software Sources via APT command (See Method 1). Stable build is recommended for end-users.
 
 **Method 1**
 
