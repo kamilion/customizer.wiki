@@ -12,7 +12,7 @@
      + Added more essential files and directories
      - Motd is not rebranded anymore
      - Titles are no longer appended to the terminal
-     - Checking for another running instance of the GUI is removed, unreliable (may be temporary)
+     - Checking for another running instance of the GUI is removed, unreliable (temporary)
      - Text editor is no longer set, detected whenever it is needed
      - Editing sources.list from CLI no longer possible
 
