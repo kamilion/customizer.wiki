@@ -78,17 +78,6 @@
      + Added missing credits to clearkimura in Version()
      + Added copyright in scripts
      
-### Customizer Installer v0.2
-
-    * The installer itself is portable Bash script
-    * Cloning directly from Git
-    * Options can be passed with arguments to the script (i.e. -h to see the help message)
-    * Optional install of the development version (triggered by -d argument)
-    * Provides feature to update Customizer from Git (doesn't check version, yet)
-    * Checks and installs dependencies for Debian, Ubuntu, Linux Mint and Arch Linux
-
--- SmiL3y <xakepa10@gmail.com>  Fri, 09 Dec 2011 23:27:01 -0400
-
 ## Customizer v3.0.7
 
      * Modified initctl fix to work with Oneiric and newer releases
