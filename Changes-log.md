@@ -1,20 +1,14 @@
 ## Customizer v3.2.2
 
-     * Using public variables in GUI to avoid re-reading of files
-     * Removed double check for X-sessions and package manager on startup
-     * Avoided double loading files when getting/replacing regexp
-     * Terminal emulator is detected instead of using x-terminal-emulator link for better compatibility
-     * GUI widgets will be disabled if work directories doesn't exist on Check.Existense()
-     * Other minor corrections
-     + GUI will print debug messages in terminal for tracking events
-     + Appending default values in files if match not found (by GUI)
-     + Added Grub2 customization (splash and colors)
-     + Added more essential files and directories
-     - Motd is not rebranded anymore
-     - Titles are no longer appended to the terminal
-     - Checking for another running instance of the GUI is removed, unreliable (temporary)
-     - Text editor is no longer set, detected whenever it is needed
-     - Editing sources.list from CLI no longer possible
+     * Updated license year
+     * Event/Debug messages changes/added
+     * Linking /proc/mounts to /etc/mtab so that applications relying on it work as expected
+     * Blocking/unblocking /sbin/initctl and /sbin/update-grub is done outside of chroot as well as the clean-up
+     * Mounting the ISO image in random sub-directory of MOUNT_DIR
+     * Always picking-up the most recent Kernel when rebuilding ISO
+     + Locking GUI via /opt/Customizer/gui_lock to prevent multiple instances
+     + If gfxboot.cfg doesn't exists only splash picture widgets left in SysLinux form
+     + xdg-open is priority when detecting editor/file manager to use the system defaults if possible
 
 -- SmiL3y <xakepa10@gmail.com>  Thu, 2 Feb 2012 03:57:37 UTC
 
