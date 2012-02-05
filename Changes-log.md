@@ -8,7 +8,6 @@
      * Always picking-up the most recent Kernel when rebuilding ISO
      + Locking GUI via /opt/Customizer/gui_lock to prevent multiple instances
      + If gfxboot.cfg doesn't exists only splash picture widgets left in SysLinux form
-     + xdg-open is priority when detecting editor/file manager to use the system defaults if possible
 
 -- SmiL3y <xakepa10@gmail.com>  Thu, 2 Feb 2012 03:57:37 UTC
 
