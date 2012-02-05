@@ -13,7 +13,7 @@ In late 2010, this project was [registered on Sourceforge.net](http://sourceforg
 Future release is not known.
 
 ### Changes Log
-For latest changes made to Customizer and its installer script, browse [this log](https://github.com/fluxer/Customizer/wiki/Changes-log).
+For latest changes made to Customizer, browse [this log](https://github.com/fluxer/Customizer/wiki/Changes-log).
 
 ### Legacy
 Outdated documentation and FAQ can be found under [this forum topic] (http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0). You can always find the latest documentation at GitHub wiki.
