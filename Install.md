@@ -18,7 +18,7 @@ First, you may want to check the requirements for running Customizer:
 
 **Other dependencies (graphical interface and snapshot compression)**
 
-    imagemagick gambas2-gui gambas2-form gambas2-runtime gzip bzip2 xdg-utils qemu-kvm
+    imagemagick gambas2-gui gambas2-form gambas2-runtime gzip bzip2 qemu-kvm
 
 > `gambas2-*` packages are found in 'universe' repository
 
