@@ -34,7 +34,6 @@ Did you mention or review Customizer somewhere? Inform at `clearkimura@gmail.com
 * Ultimate Edition <https://sourceforge.net/projects/ultimateedition/files/>
 * Ubuntu-Saner-Defaults-Remix <https://sourceforge.net/projects/ubuntu-sdr/files/>
 * EasyPease <https://sourceforge.net/projects/ubuntu-eee/files/>
-* Joli OS <http://www.jolicloud.com/download/jolicloud-iso>
-* Joli OS Torrent <http://www.jolicloud.com/download/jolicloud-iso-torrent>
+* Joli OS <http://www.jolicloud.com/jolios/download>
 
 Do you have links to other supported ISO images? Send to `clearkimura@gmail.com`.
