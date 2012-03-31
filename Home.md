@@ -1,7 +1,5 @@
 ## Welcome to the Customizer wiki!
 
-ATTENTION! The git upload manager is broken so I've uploaded the installation script to [mediafire.com](http://www.mediafire.com/?9r4bn88aywqi3g2)
-
 ### Getting started
 If you don't know where to begin, look into [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) first.
 
