@@ -9,6 +9,7 @@
      + Locking GUI via /opt/Customizer/gui_lock to prevent multiple instances
      + If gfxboot.cfg doesn't exists only splash picture widgets left in SysLinux form
      + Added support for MATE applications (caja and pluma)
+     + Added option to choose locales
 
 -- SmiL3y <xakepa10@gmail.com>  Fri, 30 Mar 2012 21:43:37 UTC
 
