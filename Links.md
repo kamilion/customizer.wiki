@@ -26,9 +26,7 @@ Did you mention or review Customizer somewhere? Inform at `clearkimura@gmail.com
 * Ubuntu DVD <http://www.ubuntu.com/download/ubuntu/alternative-download#dvd>
 * Kubuntu <http://www.kubuntu.org/getkubuntu/download>
 * Xubuntu <http://www.xubuntu.org/getubuntu>
-* Lubuntu 11.04 (i386 and amd64) <http://lubuntu.lafibre.info/11.04/>
-* Lubuntu 10.10 (i386 only) <http://lubuntu.lafibre.info/10.10/>
-* Lubuntu 10.04 (i386 only) <http://lubuntu.lafibre.info/10.04/>
+* Lubuntu <http://lubuntu.lafibre.info>
 * Edubuntu <http://cdimage.ubuntu.com/edubuntu/releases/>
 * Linux Mint <http://www.linuxmint.com/mirrors.php>
 * Ultimate Edition <https://sourceforge.net/projects/ultimateedition/files/>
