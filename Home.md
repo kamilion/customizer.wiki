@@ -1,6 +1,11 @@
 ## Welcome to the Customizer wiki!
 
+> A one-page guide is in progress, to promote Customizer usage in three steps.
+
+> Last announced on 2012-05-28.
+
 ### Getting started
+
 If you don't know where to begin, look into [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) first.
 
 A 14-minute screencast video can be [downloaded here](http://dl.dropbox.com/u/54183088/out-4.ogv) [OGV, 104MB], uploaded by smil3y.
