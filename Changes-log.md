@@ -7,6 +7,7 @@
      * Mounting the ISO image in random sub-directory of MOUNT_DIR
      * Always picking-up the most recent Kernel when rebuilding ISO
      * Mounting the ISO image as readonly to supress warnings
+     * Fixed Release Notes URL text box showing strange symbol at the end
      + Locking GUI via /opt/Customizer/gui_lock to prevent multiple instances
      + while chrooted the init scripts (/etc/init.d) are blocked (faked with /bin/true) so upgrading packages related with them shouldn't be a problem
      + If gfxboot.cfg doesn't exists only splash picture widgets left in SysLinux form
@@ -14,7 +15,7 @@
      + Added option to choose locales
      + Showing time and date on scripts execution
 
--- SmiL3y <xakepa10@gmail.com>  Sun, 3 Jan 2012 01:40:44 UTC
+-- SmiL3y <xakepa10@gmail.com>  Mon, 4 Jan 2012 17:50:43 UTC
 
 ## Customizer v3.2.1
 
