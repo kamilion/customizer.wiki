@@ -1,3 +1,11 @@
+## Customizer v3.2.3
+
+     * Tweaks to config file restore function applied to restore variables according to the current defaults
+     * Compression variable is now used to choose SquashFS image compression
+     - Snapshots feature is no more
+
+-- SmiL3y <xakepa10@gmail.com>  Fri, 22 Jun 2012 12:52:45 UTC
+
 ## Customizer v3.2.2
 
      * Updated license year
