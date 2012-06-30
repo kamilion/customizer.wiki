@@ -16,9 +16,9 @@ First, you may want to check the requirements for running Customizer:
 
     coreutils sed grep rsync squashfs-tools dbus tar xephyr genisoimage qemu
 
-**Other dependencies (graphical interface and snapshot compression)**
+**Other dependencies (graphical interface)**
 
-    imagemagick gambas2-gui gambas2-form gambas2-runtime gzip bzip2 qemu-kvm
+    imagemagick gambas2-gui gambas2-form gambas2-runtime qemu-kvm
 
 > `gambas2-*` packages are found in 'universe' repository
 
