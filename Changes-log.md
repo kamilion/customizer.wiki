@@ -3,9 +3,12 @@
      * Tweaked config file restore function to restore variables according to the current defaults
      * Compression variable is now used to choose SquashFS image compression
      * Expanded exclude.list to exclude more junk
+     * Fixed QEMU start on Ubuntu 12.04 (issue #11)
+     * Fixed regression in deb script (issue #9)
+     * Fixed regression in xnest script (issue #7)
      - Snapshots feature is no more
 
--- SmiL3y <xakepa10@gmail.com>  Sat, 30 Jun 2012 17:23:00 UTC
+-- SmiL3y <xakepa10@gmail.com>  Thu, 19 Jul 2012 03:26:23 UTC
 
 ## Customizer v3.2.2
 
