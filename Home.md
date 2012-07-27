@@ -1,8 +1,10 @@
 ## Welcome to the Customizer wiki!
+> Customizer 3.2.3 tested by clearkimura.
 
-> A one-page guide is in progress, to promote Customizer usage in three steps.
+> A one-page guide is suggested to promote Customizer usage in three steps.
+> Progress has been delayed.
 
-> Last announced on 2012-05-28.
+> Last announced on 2012-07-27.
 
 ### Getting started
 
