@@ -2,9 +2,9 @@
 
 > Customizer 3.2.3 tested by clearkimura.
 
-> Quick guide 1, "How to Install Customizer" has been added below.
+> Quick guide 1, How to Install Customizer, has been added below.
 
-> Last announced on 2012-08-18.
+> Last dated 2012-08-18.
 
 ### Getting started
 
@@ -14,7 +14,7 @@ Watch Customizer in action.
 * [HD-720p OGV, 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv), uploaded by smil3y.
 * SD-???p: *to be uploaded
 
-Read our official user guide.
+Read Customizer official user guides.
 * [Full user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) on Google Docs, shared by clearkimura.
 * [Quick guide 1, How to Install Customizer](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit) on Google Docs, shared by clearkimura.
 * Quick guide 2, How to Setup Customizer *planning
