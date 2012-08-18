@@ -16,7 +16,7 @@ But if you want APT to do this always without above command, type the following 
 In Customizer, this option is found under `Extras > Tweaks` menu. To permanently disable the default APT behaviour, you need to untick the option "Install APT recommends/suggested".
 
 ### 2. Purge unnecessary locales
-Some packages provide translation files to support languages other than English. But most users will only use one language at a time on their machine. As such, unused translation files wastes some disk space. To recover this disk space, there is a tool which will purge all locales (translation files) and optional man-pages. To install this tool, type the following in Terminal:
+Some packages provide translation files (locales) to support languages other than English. But most users will only use one language at a time on their machine. There is a tool which will purge unused locales and optional man-pages. To install this tool, type in Terminal:
 
     apt-get install localepurge dialog
 
@@ -44,17 +44,17 @@ smil3y says,
 
 clearkimura says,
 
-> While working on my first remix, I found GNOME 2.x takes less than 67MB disk space and uses 62MB RAM at bare. Depending on package selection made, GNOME is not as bloated as you find in official releases. Although, XFCE [has been reported](http://kmandla.wordpress.com/2010/12/02/also-not-a-joke-xfce-on-39mb/) able to run as low as 39MB RAM. I still use full desktop environment, but never use its full featured packages.
+> While working on my first remix, I found GNOME 2.x takes less than 67MB disk space and 62MB RAM at bare. Depending on package selection made, GNOME is not as bloated as the one in official releases. Although, XFCE [has been reported](http://kmandla.wordpress.com/2010/12/02/also-not-a-joke-xfce-on-39mb/) to use only 39MB RAM.
 
 ### 6. Install and run BleachBit
 If you have enabled "universe" repository, we recommend you to install bleachbit.
 
     apt-get install bleachbit
 
-This program can delete locales, which is similar to localepurge. But bleachbit provides more options to clean your system thoroughly, effectively removing `thumbs.db` files, backup files (`.bak`,`~`), old logs (`.log`) and leftover files from last installation you made. You can select or deselect options provided in this tool. This can recover disk space at least 20MB or more, depends on how much you have messed your system.
+This program can delete locales, which is similar to localepurge. But bleachbit provides more options to clean your system thoroughly, can select or deselect options provided in this tool. This can recover disk space at least 20MB or more.
 
 ### 7. Install only native applications
-For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which is usually not used by applications in GNOME. Consequently you lose disk space owing to dependencies which GNOME applications will never use. Hence, the following advice:
+For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which is usually not used by applications in GNOME. Hence, this also applies to other cases below:
 
 * Install only GTK applications in GNOME, Xfce, LXDE environment
 * Install only Qt applications in KDE environment
@@ -64,7 +64,7 @@ For example, you can install KDE applications in GNOME desktop environment. But 
 Unity has been introduced as the default GUI since Ubuntu 11.04 (Natty Narwhal). If you choose to install Unity as your desktop environment, you will most likely need both GTK and Qt dependencies.
 
 ### 8. Forget about 'eye candy'
-Eye candy is the pleasing feature that displays animations and effects. This includes application switching, workspaces preview, window behaviour and more. Compiz provides these features in official Ubuntu release, in addition to full desktop environment. But eye candy provides extravagant features which are not needed for most features to work. This not only wastes extra disk space, but also increase resource consumption.
+Eye candy is the pleasing feature that displays animations and effects. Notably, `compiz` provides these features in some distribution releases. But these features are extravagant thus, only wastes extra disk space and increase resource consumption.
 
 ### 9. Be wise and selective
 This is the ultimate advice to conclude our tips.
