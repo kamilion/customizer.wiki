@@ -2,7 +2,7 @@
 
 > Customizer 3.2.3 tested by clearkimura.
 
-> Quick guide 1, How to Install Customizer, has been added below.
+> Quick guides have been added below.
 
 > Last dated 2012-08-18.
 
@@ -18,7 +18,7 @@ Read Customizer official user guides.
 * [Full user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) on Google Docs, shared by clearkimura.
 * [Old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) on Sourceforge Forum. Obsolete.
 * [Quick guide 1, How to Install Customizer](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit) on Google Docs, shared by clearkimura.
-* Quick guide 2, How to Setup Customizer ---*planning
+* [Quick guide 2, How to Setup Customizer](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit) on Google Docs, shared by clearkimura.
 * Quick guide 3, How to Use Customizer ---*planning
 
 ### Roadmap
