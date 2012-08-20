@@ -31,4 +31,9 @@ In late 2010, this project was [registered on Sourceforge.net](http://sourceforg
 Future release is not known. You can see the latest changes made to Customizer, under [this log](https://github.com/fluxer/Customizer/wiki/Changes-log).
 
 ### Credits
-Customizer is developed and maintained by [this team](https://github.com/fluxer/Customizer/wiki/Credits).
+
+Coding&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;Ivailo Monev (a.k.a SmiL3y) `xakepa10@gmail.com`
+
+PPA maintainer&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;Michał Głowienka (a.k.a. eloaders) `eloaders@yahoo.com`
+
+Documentation&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;Mubiin Kimura (a.k.a. clearkimura) `clearkimura@gmail.com`
