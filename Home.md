@@ -2,9 +2,9 @@
 
 > Tested Customizer 3.2.3 on Lucid.
 
-> Added screenshots and Quick Guides.
+> Added screencast SD-480p video.
 
-> Last dated 2012-08-19.
+> Last dated 2012-08-20.
 
 ### Getting started
 
@@ -16,7 +16,7 @@ Look at Customizer and its features.
 
 Watch Customizer in action.
 * [First screencast HD-1024p OGV, 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv), uploaded by smil3y.
-* First screencast SD-480p MPG, 65MB  ---*to be uploaded
+* [First screencast SD-480p MPG, 65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg), uploaded by smil3y.
 
 Read Customizer official user guides.
 * [Full user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) on Google Docs, shared by clearkimura.
