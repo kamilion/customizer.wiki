@@ -23,18 +23,7 @@ Read Customizer official user guides.
 * [Quick Guide 2: How to Setup Customizer](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit) on Google Docs, shared by clearkimura.
 * Quick Guide 3: How to Use Customizer ---*planning
 
-### Roadmap
-In late 2010, this project was [registered on Sourceforge.net](http://sourceforge.net/projects/u-customizer/). Since November 2011, documentation is contributed. As December 2011, Customizer development has moved to GitHub, maintained up to version 3.1.1, has been tested thoroughly on Ubuntu 10.04 (Lucid Lynx). Presently maintained for compatibility fixes and documentation. Latest changes made to Customizer is found under [this log](https://github.com/fluxer/Customizer/wiki/Changes-log).
-
-### Credits
-
-Coding&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;Ivailo Monev (a.k.a SmiL3y) `xakepa10@gmail.com`
-
-PPA maintainer&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;Michał Głowienka (a.k.a. eloaders) `eloaders@yahoo.com`
-
-Documentation&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;Mubiin Kimura (a.k.a. clearkimura) `clearkimura@gmail.com`
-
-### Mentions
+### Notable mentions
 
 * 2012.06.08 -- Customizer 3.2.2 review in Indonesian by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html)
 
