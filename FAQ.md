@@ -1,6 +1,6 @@
 ## Frequently Asked Questions
 ### What Customizer can do?
-It can build Ubuntu-based remix on top of existing ISO images. You can choose desktop enviroment of choice, [compile] (https://help.ubuntu.com/community/Kernel/Compile) and include your own kernel and install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, Live CD user/host name and more. See also ["limitations"](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#heading=h.i05sopu9bov1).
+It can build Ubuntu-based remix on top of existing ISO images. You can choose desktop enviroment of choice, [compile] (https://help.ubuntu.com/community/Kernel/Compile) and include your own kernel, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, Live CD user/host name and more. See also ["limitations"](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#heading=h.i05sopu9bov1).
 
 ### How can I install Customizer?
 Follow [this 3-step installation](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit) or [the complete instructions](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#heading=h.swr4mkcbl6eq) in user guide. From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA.
