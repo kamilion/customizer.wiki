@@ -25,7 +25,7 @@ Read Customizer official user guides.
 
 ### Notable mentions
 
-* 2012.07.03 -- Customizer 3.3.0 is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based distribution
+* 2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based distribution
 
 * 2012.06.08 -- Customizer 3.2.2 review in Indonesian by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html)
 
