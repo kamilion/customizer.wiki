@@ -27,4 +27,12 @@ To translate the application, you can either: [1] include the link to translatio
 
 To report missing information on wiki, user guides or other documentations (i.e. reviews and mentions on Customizer found on the Web), you can inform at `clearkimura@gmail.com`.
 
-To report a bug, create and submit your issue on [this page] (https://github.com/fluxer/Customizer/issues). The developers will look into submitted issues from time to time, usually a day or two. Only issues found in latest versions of Customizer are concerned. Therefore, issues in older versions will be ignored.
+To report a bug, create and submit your issue on [this page] (https://github.com/fluxer/Customizer/issues).
+
+>For any submitted issue, users shall provide at least:
+>* what version of system host (where customizer is installed i.e. 10.04, 12.04)?
+>* what version of customizer (i.e. 3.2.1)?
+>* what ISO image (i.e. ubuntu-mini-remix-12.04-amd64)?
+>* description of problem and screenshot, if possible
+
+The developers will look into submitted issues from time to time, usually a day or two. Only issues found in latest versions of Customizer are concerned. Therefore, issues in older versions will be ignored.
