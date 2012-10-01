@@ -6,7 +6,7 @@ It can build Ubuntu-based remix on top of existing ISO images. You can choose de
 Follow [this 3-step installation](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit) or [the complete instructions](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#heading=h.swr4mkcbl6eq) in user guide. From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA.
 
 ### What ISO images are supported by Customizer?
-The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/), from which you can start building your remix. Supported ISO images with their links are listed below.
+The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The only non-Live CD and smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/). Supported ISO images with their links are listed below.
 
 * Ubuntu Mini Remix &nbsp;&nbsp;&nbsp;<http://www.ubuntu-mini-remix.org/download/>
 * Ubuntu &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/ubuntu/download>
