@@ -6,7 +6,7 @@ It can build Ubuntu-based remix on top of existing ISO images. You can choose de
 Follow [this 3-step installation](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit) or [the complete instructions](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#heading=h.swr4mkcbl6eq) in user guide. From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA.
 
 ### What ISO images are supported by Customizer?
-The official Ubuntu and its derivatives ISO images, any releases which has support at present (Lucid or newer). The smallest Ubuntu-based ISO image available is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/), from which you can start building your remix. Debian releases are not supported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD). Below are supported ISO images with links to their download page.
+The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/), from which you can start building your remix. Supported ISO images with their links are listed below.
 
 * Ubuntu Mini Remix &nbsp;&nbsp;&nbsp;<http://www.ubuntu-mini-remix.org/download/>
 * Ubuntu &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/ubuntu/download>
@@ -20,6 +20,10 @@ The official Ubuntu and its derivatives ISO images, any releases which has suppo
 * Ubuntu Saner Defaults Remix &nbsp;&nbsp;&nbsp;<https://sourceforge.net/projects/ubuntu-sdr/files/>
 * EasyPeasy &nbsp;&nbsp;&nbsp;<https://sourceforge.net/projects/ubuntu-eee/files/>
 * Joli OS &nbsp;&nbsp;&nbsp;<http://www.jolicloud.com/jolios/download>
+
+Alternative images are *not* supported. Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
+
+Debian releases are *not* supported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
 
 ### How can I contact the developers to..?
 
