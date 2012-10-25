@@ -24,8 +24,7 @@ Read Customizer official user guides.
 
 ### TODO
 
-* Promotional Guide (for Customizer 3.x)
-* Quick Guide 3: How to Use Customizer
+None for now
 
 ### Notable mentions
 
