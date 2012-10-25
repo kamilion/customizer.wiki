@@ -2,25 +2,26 @@
 
 > Tested Customizer 3.2.3 on Lucid, Precise.
 
-> Last dated 2012-09-17.
+> Uploaded PDF version of user guide.
+
+> Last dated 2012-10-25.
 
 ### Getting started
 
 If you don't know where to begin, look into [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) first.
 
 Look at Customizer and its features.
-* Screenshots of version 3.0.5 on [Sourceforge Project page](http://sourceforge.net/projects/u-customizer/). Outdated.
-* [Screenshots of version 3.2.x](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit) on Google Docs, uploaded by clearkimura.
+* [Screenshots of version 3.0.5](http://sourceforge.net/projects/u-customizer/) -Outdated-
+* [Screenshots of version 3.2.x](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
 
 Watch Customizer in action.
-* [First screencast HD-1024p OGV, 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv), uploaded by smil3y.
-* [First screencast SD-480p MPG, 65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg), uploaded by smil3y, decoded by clearkimura.
+* First screencast [ [HD-1024p](http://dl.dropbox.com/u/54183088/out-4.ogv) | [SD-480p](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg) ]
 
 Read Customizer official user guides.
-* [Full user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) on Google Docs, shared by clearkimura.
-* [Old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) on Sourceforge Forum. Obsolete.
-* [Quick Guide 1: How to Install Customizer](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit) on Google Docs, shared by clearkimura.
-* [Quick Guide 2: How to Setup Customizer](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit) on Google Docs, shared by clearkimura.
+* Full user guide [ [View online](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) | Download PDF from [GitHub](https://github.com/downloads/fluxer/Customizer/customizer-3x-user-guide-20120901.pdf) or [Dropbox](http://dl.dropbox.com/u/54183088/customizer-3x-user-guide-20120901.pdf) ]
+* [Old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) -Obsolete-
+* [Quick Guide 1: How to Install Customizer](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit)
+* [Quick Guide 2: How to Setup Customizer](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit)
 
 ### TODO
 
