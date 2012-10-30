@@ -29,17 +29,23 @@ Alternative images are *not* supported. Live CD contains a compressed image call
 
 Debian releases are *not* supported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
 
+### How can I report a bug or submit an issue?
+
+To report a bug, you should include the following details: what version of system host, 
+what version of customizer, what ISO image, description of problem and screenshot, if possible.
+The developers will look into submitted issues from time to time, usually a day or two.
+Only issues found in latest versions of Customizer are concerned. Issues in older versions will
+be ignored.
+
+Example of issue submission details:
+
+    Ubuntu 12.04, Customizer 3.2.1, ubuntu-mini-remix-12.04-amd64. Using GUI, after select 'Build',
+    cannot create ISO image file, Terminal shows Error 119: No kernel found when compiling image.
+
+Create and submit your issue [here](https://github.com/fluxer/Customizer/issues).
+
 ### How can I contact the developers to..?
 
 To translate the application, you can either: [1] include the link to translation files and submit as open issue [here](https://github.com/fluxer/Customizer/issues/new), [2] fork the repository by clicking [here](https://github.com/fluxer/Customizer/fork) or [3] send the translation files itself to `xakepa10@gmail.com`.
 
 To report missing information on wiki, user guides or other documentations (i.e. reviews and mentions on Customizer found on the Web), you can inform at `clearkimura@gmail.com`.
-
-To report a bug, create and submit your issue on [this page] (https://github.com/fluxer/Customizer/issues), with following details.
-
-* what version of system host (where customizer is installed i.e. 10.04, 12.04)?
-* what version of customizer (i.e. 3.2.1)?
-* what ISO image (i.e. ubuntu-mini-remix-12.04-amd64)?
-* description of problem and screenshot, if possible
-
-The developers will look into submitted issues from time to time, usually a day or two. Only issues found in latest versions of Customizer are concerned. Therefore, issues in older versions will be ignored.
