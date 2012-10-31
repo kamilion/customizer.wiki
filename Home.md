@@ -33,6 +33,8 @@ None for now
 
 * 2012.06.08 -- Customizer 3.2.2 review in Indonesian by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html)
 
+* 2012.04.17 -- Customizer is mentioned in one of [eHow.com](http://www.ehow.com/info_12080100_ubuntu-mini-remix.html) articles, suggested via [askubuntu.com](http://askubuntu.com/questions/141762/customizing-ubuntu-mini-remix).
+
 * 2012.01.01 -- Customizer 3.1.1 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html)
 
 * 2011.12.17 -- Customizer 3.0.7 review in Indonesian by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html)
