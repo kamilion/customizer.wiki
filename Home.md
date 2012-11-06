@@ -1,10 +1,10 @@
 ## Welcome to the Customizer wiki!
 
-> Tested Customizer 3.2.3 on Lucid, Precise.
+> Customizer 3.2.3 has been tested on Lucid, Precise.
 
-> Uploaded PDF version of user guide.
+> Full user guide is now available in PDF (rev. 20121025).
 
-> Last dated 2012-10-31.
+> Last dated 2012-11-06.
 
 ### Getting started
 
@@ -18,14 +18,16 @@ Watch Customizer in action.
 * First screencast [ [HD-1024p](http://dl.dropbox.com/u/54183088/out-4.ogv) | [SD-480p](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg) ]
 
 Read Customizer official user guides.
-* Full user guide [ [View online](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) | Download PDF from [GitHub](https://github.com/downloads/fluxer/Customizer/customizer-3x-user-guide-20121025.pdf) or [Dropbox](http://dl.dropbox.com/u/54183088/customizer-3x-user-guide-20121025.pdf) ]
 * [Quick Guide 1: How to Install Customizer](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit)
 * [Quick Guide 2: How to Setup Customizer](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit)
+* Full user guide [ [View online](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) | Download PDF from [GitHub](https://github.com/downloads/fluxer/Customizer/customizer-3x-user-guide-20121025.pdf) or [Dropbox](http://dl.dropbox.com/u/54183088/customizer-3x-user-guide-20121025.pdf) ]
 * [Old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) -Obsolete-
 
 ### TODO
 
-None for now
+1. To replace Quick Guides series with a single concise guide,
+ with better text flow and selected screenshots. `clearkimura`
+2. To revise and include screenshots in the full user guide. `SmiL3y``clearkimura`
 
 ### Notable mentions
 
