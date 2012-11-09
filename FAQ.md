@@ -1,16 +1,31 @@
 ## Frequently Asked Questions
+
+
 ### What Customizer can do?
 It can build Ubuntu-based remix on top of existing ISO images. You can choose desktop enviroment of choice, [compile] (https://help.ubuntu.com/community/Kernel/Compile) and include your own kernel, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, Live CD user/host name and more.
 
 > See also '4.1 Limitations' in the full user guide
 
+
 ### How can I install Customizer?
-Follow [this 3-step installation](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit). From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. In addition, Ubuntu users can choose to install via PPA.
+From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. You can download and install using script and run Customizer, by running following commands in the Terminal.
+
+    wget https://github.com/downloads/fluxer/Customizer/install.sh
+    chmod +x install.sh
+    sudo ./install.sh -i
+    sudo /opt/Customizer/GUI.gambas
+
+> See also 'Quick Guide 1: How to install Customizer'
+
+Besides the script, Ubuntu users can choose to install via PPA.
 
 > See also '2.2 Installation method' in the full user guide
 
+
 ### What ISO images are supported by Customizer?
-The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The only non-Live CD and smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/). Supported ISO images with their links are listed below.
+The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The only non-Live CD and smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
+
+#### Supported images
 
 * Ubuntu Mini Remix &nbsp;&nbsp;&nbsp;<http://www.ubuntu-mini-remix.org/download/>
 * Ubuntu &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/ubuntu/download>
@@ -25,9 +40,12 @@ The official Ubuntu and its derivatives' Live CD ISO images, of any releases, wh
 * EasyPeasy &nbsp;&nbsp;&nbsp;<https://sourceforge.net/projects/ubuntu-eee/files/>
 * Joli OS &nbsp;&nbsp;&nbsp;<http://www.jolicloud.com/jolios/download>
 
+#### Unsupported images
+
 Alternative images are *not* supported. Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
 
 Debian releases are *not* supported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
+
 
 ### How can I report a bug or submit an issue?
 
@@ -43,6 +61,7 @@ Example of issue submission details:
     cannot create ISO image file, Terminal shows Error 119: No kernel found when compiling image.
 
 Create and submit your issue [here](https://github.com/fluxer/Customizer/issues).
+
 
 ### How can I contact the developers to..?
 
