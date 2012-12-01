@@ -6,9 +6,10 @@
      * Fixed QEMU start on Ubuntu 12.04 (issue #11)
      * Fixed regression in deb script (issue #9)
      * Fixed regression in xnest script (issue #7)
+     * Fixed detection of newer version of XFCE4 Terminal Emulator
      - Snapshots feature is no more
 
--- SmiL3y <xakepa10@gmail.com>  Thu, 19 Jul 2012 03:26:23 UTC
+-- SmiL3y <xakepa10@gmail.com>  Fri, 30 Nov 2012 20:30:03 UTC
 
 ## Customizer v3.2.2
 
