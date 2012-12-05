@@ -50,7 +50,7 @@ Debian releases are *not* supported. To build your own Debian based Live CDs, lo
 ### How can I report a bug or submit an issue?
 
 To report a bug, you should include the following details: what version of system host, 
-what version of customizer, what ISO image, description of problem and screenshot, if possible.
+what version of customizer, what ISO image, description of problem, full output log not just the part of it you consider relevant and screenshot, if possible.
 The developers will look into submitted issues from time to time, usually a day or two.
 Only issues found in latest versions of Customizer are concerned. Issues in older versions will
 be ignored.
