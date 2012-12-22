@@ -8,7 +8,7 @@ It can build Ubuntu-based remix on top of existing ISO images. You can choose de
 
 
 ### How can I install Customizer?
-From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. You can download and install using script and run Customizer, by running following commands in the Terminal.
+From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint, Arch Linux users are recommended to use the script. You can download and install using script and run Customizer, by executing below commands in the Terminal.
 
     wget https://github.com/downloads/fluxer/Customizer/install.sh
     chmod +x install.sh
@@ -17,7 +17,12 @@ From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linu
 
 > See also 'Quick Guide 1: How to install Customizer'
 
-Besides the script, Ubuntu users can choose to install via PPA.
+Besides the script, Ubuntu users can choose to install via PPA. Similarly, execute below commands in the Terminal.
+
+    sudo add-apt-repository ppa:customizer-dev-team/stable/ubuntu
+    sudo apt-get update
+    sudo apt-get install customizer
+    sudo /opt/Customizer/GUI.gambas
 
 > See also '2.2 Installation method' in the full user guide
 
