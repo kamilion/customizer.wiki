@@ -1,3 +1,5 @@
+DOWNLOAD INSTALL SCRIPT FROM HERE: http://pastebin.com/download.php?i=u51RK2r3
+
 ## Welcome to the Customizer wiki!
 
 > Customizer 3.2.3 has been tested on Lucid, Precise.
