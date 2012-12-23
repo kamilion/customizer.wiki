@@ -28,7 +28,7 @@ Besides the script, Ubuntu users can choose to install via PPA. Similarly, execu
 
 
 ### What ISO images are supported by Customizer?
-The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The only non-Live CD and smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
+The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
 
 Advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball. 
 
