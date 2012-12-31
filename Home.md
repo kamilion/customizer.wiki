@@ -1,4 +1,6 @@
-DOWNLOAD INSTALL SCRIPT FROM HERE: http://pastebin.com/download.php?i=u51RK2r3
+#### Customizer is advanced LiveCD customization tool. With it, you can build own Ubuntu-based remix using Ubuntu Mini Remix, Ubuntu or its derivatives ISO image with a few mouse clicks.
+
+#### Download installation script from [github](https://github.com/downloads/fluxer/Customizer/install.sh) or [pastebin](http://pastebin.com/download.php?i=u51RK2r3) and start building your remix!
 
 ## Welcome to the Customizer wiki!
 
