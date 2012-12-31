@@ -1,33 +1,38 @@
 ## Frequently Asked Questions
 
 
-### What Customizer can do?
-It can build Ubuntu-based remix on top of existing ISO images. You can choose desktop enviroment of choice, [compile] (https://help.ubuntu.com/community/Kernel/Compile) and include your own kernel, install standalone DEB and available packages from repository and test your remix in Live session. Customizer can change syslinux splash, Live CD user/host name and more.
+### What can Customizer do?
 
-> See also '4.1 Limitations' in the full user guide
+It allows user to build an Ubuntu-based remix. To do this, Customizer needs a supported ISO image file to be extracted and rooted before user can start building. Then, user can customize the extracted image file, configure and rebuild into a new ISO image file.
 
+Peek on features: Customizer can install desktop enviroment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change syslinux splash, Live CD user/host name, preview as Live session and more.
 
+> See also: Full user guide > 4.1 Limitations
+
+***
 ### How can I install Customizer?
-From 3.0.7, Customizer can be installed using script. Debian, K/X/L/Ubuntu, Linux Mint users are recommended to use the script. You can download and install using script and run Customizer, by executing below commands in the Terminal.
+
+Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install using script and run Customizer, by executing below commands in the Terminal.
 
     wget https://github.com/downloads/fluxer/Customizer/install.sh
     chmod +x install.sh
     sudo ./install.sh -i
     sudo /opt/Customizer/GUI.gambas
 
-> See also 'Quick Guide 1: How to install Customizer'
-
-Besides the script, Ubuntu users can choose to install via PPA. Similarly, execute below commands in the Terminal.
+Ubuntu users can choose to install via PPA. Similarly, execute below commands in the Terminal.
 
     sudo add-apt-repository ppa:customizer-dev-team/stable/ubuntu
     sudo apt-get update
     sudo apt-get install customizer
     sudo /opt/Customizer/GUI.gambas
 
-> See also '2.2 Installation method' in the full user guide
+> See also: Quick Guide 1 (How to install Customizer)
 
+> See also: Full user guide > 2.2 Installation method
 
+***
 ### What ISO images are supported by Customizer?
+
 The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
 
 Advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball. 
@@ -49,29 +54,44 @@ Advanced users can also download [daily build and minimal tarballs](http://cdima
 
 #### Unsupported images
 
-Alternative images are *not* supported. Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
+* Alternative images. Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
 
-Debian releases are *not* supported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
+* Debian releases. Both Debian and Ubuntu ISO images uses squashed filesystem. However, Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
 
+***
+### How can I report a bug, submit an issue or translation?
 
-### How can I report a bug or submit an issue?
+Create and submit your issue [here](https://github.com/fluxer/Customizer/issues). 
 
-To report a bug, you should include the following details: what version of system host, 
-what version of customizer, what ISO image, description of problem, full output log not just the part of it you consider relevant and screenshot, if possible.
-The developers will look into submitted issues from time to time, usually a day or two.
-Only issues found in latest versions of Customizer are concerned. Issues in older versions will
-be ignored.
+#### Bug report
 
-Example of issue submission details:
+**IMPORTANT** You should include the following details: what version of system host, 
+what version of customizer, what ISO image, description of problem, full output log not just the part of it you consider relevant and, if possible, relevant screenshots.
 
-    Ubuntu 12.04, Customizer 3.2.1, ubuntu-mini-remix-12.04-amd64. Using GUI, after select 'Build',
+Example of a bug report:
+
+    Ubuntu 12.04 host, Customizer 3.2.1, ubuntu-mini-remix-12.04-amd64. Using GUI, after select 'Build',
     cannot create ISO image file, Terminal shows Error 119: No kernel found when compiling image.
 
-Create and submit your issue [here](https://github.com/fluxer/Customizer/issues).
+The developers will look into submitted issues from time to time, usually a day or two.
+Only issues found in latest versions of Customizer are concerned. Issues in older versions will
+be ignored. To check latest releases, visit the [changes log page](https://github.com/fluxer/Customizer/wiki/Changes-log).
 
+> See also: Full user guide > 4.2 Known issues and fixes
 
-### How can I contact the developers to..?
+#### Translation
 
-To translate the application, you can either: [1] include the link to translation files and submit as open issue [here](https://github.com/fluxer/Customizer/issues/new), [2] fork the repository by clicking [here](https://github.com/fluxer/Customizer/fork) or [3] send the translation files itself to `xakepa10@gmail.com`.
+Customizer is available in English by default. If you are a native user of other language and understand English as well, you are free to translate this application to your native language.
 
-To report missing information on wiki, user guides or other documentations (i.e. reviews and mentions on Customizer found on the Web), you can inform at `clearkimura@gmail.com`.
+To submit your translation, you can either do one of the following:
+
+* include the link to translation files and submit as open issue [here](https://github.com/fluxer/Customizer/issues/new) or,
+
+* [fork](https://github.com/fluxer/Customizer/fork) the repository or,
+
+* send the translation files itself to `xakepa10@gmail.com`
+
+***
+### What if I have enquiries, I found missing information on wiki, etc?
+
+You may submit your inquiries to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
