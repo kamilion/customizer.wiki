@@ -66,7 +66,7 @@ Create and submit your issue [here](https://github.com/fluxer/Customizer/issues)
 #### Bug report
 
 **IMPORTANT** You should include the following details: what version of system host, 
-what version of customizer, what ISO image, description of problem, full output log not just the part of it you consider relevant and, if possible, relevant screenshots.
+what version of customizer, what ISO image, description of problem, full output log that is not just the part of what you consider relevant, and if possible, relevant screenshots.
 
 Example of a bug report:
 
