@@ -5,7 +5,7 @@
 
 It allows user to build an Ubuntu-based remix. To do this, Customizer needs a supported ISO image file to be extracted and rooted before user can start building. Then, user can customize the extracted image file, configure and rebuild into a new ISO image file.
 
-Peek on features: Customizer can install desktop enviroment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change syslinux splash, Live CD user/host name, preview as Live session and more.
+Peek on features: Customizer can install desktop environment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change syslinux splash, Live CD user/host name, preview as Live session and more.
 
 > See also: Full user guide > 4.1 Limitations
 
@@ -56,7 +56,7 @@ Advanced users can also download [daily build and minimal tarballs](http://cdima
 
 * Alternative images. Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
 
-* Debian releases. Both Debian and Ubuntu ISO images uses squashed filesystem. However, Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
+* Debian releases. Both Debian and Ubuntu ISO images uses squashed filesystem. But Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
 
 ***
 ### How can I report a bug, submit an issue or translation?
@@ -92,6 +92,6 @@ To submit your translation, you can either do one of the following:
 * send the translation files itself to `xakepa10@gmail.com`
 
 ***
-### What if I have enquiries, I found missing information on wiki, etc?
+### What if I have an enquiry, I found missing information on wiki, etc?
 
-You may submit your inquiries to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
+You may submit your enquiry to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
