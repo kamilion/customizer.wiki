@@ -30,7 +30,7 @@ Finally, run Customizer using the following command.
 
 > See also: Quick Guide 1 (How to install Customizer)
 
-> See also: Full user guide > 2.2 Installation method
+> See also: Full user guide > 2.2 Installing Customizer
 
 ***
 ### What ISO images are supported by Customizer?
