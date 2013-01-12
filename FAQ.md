@@ -10,20 +10,22 @@ Peek on features: Customizer can install desktop environment of choice, include 
 > See also: Full user guide > 4.1 Limitations
 
 ***
-### How can I install Customizer?
+### How can I install and run Customizer?
 
-Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install using script and run Customizer, by executing below commands in the Terminal.
+Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install Customizer using script, by executing below commands in the Terminal.
 
     wget https://github.com/downloads/fluxer/Customizer/install.sh
     chmod +x install.sh
     sudo ./install.sh -i
-    sudo /opt/Customizer/GUI.gambas
 
-Ubuntu users can choose to install via PPA. Similarly, execute below commands in the Terminal.
+Or, Ubuntu users can choose to install via PPA.
 
     sudo add-apt-repository ppa:customizer-dev-team/stable/ubuntu
     sudo apt-get update
     sudo apt-get install customizer
+
+Finally, run Customizer using the following command.
+
     sudo /opt/Customizer/GUI.gambas
 
 > See also: Quick Guide 1 (How to install Customizer)
@@ -54,9 +56,13 @@ Advanced users can also download [daily build and minimal tarballs](http://cdima
 
 #### Unsupported images
 
-* Alternative images. Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
+* Ubuntu alternative images.
 
-* Debian releases. Both Debian and Ubuntu ISO images uses squashed filesystem. But Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
+    > Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
+
+* Debian releases.
+
+    > Both Debian and Ubuntu ISO images uses squashed filesystem. But Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
 
 ***
 ### How can I report a bug, submit an issue or translation?
