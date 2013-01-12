@@ -56,11 +56,15 @@ Advanced users can also download [daily build and minimal tarballs](http://cdima
 
 #### Unsupported images
 
-* Ubuntu alternative images.
+* Minimal CD
 
-    > Live CD contains a compressed image called `squashfs` however, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
+   > Unlike Live CD that contains `squashfs` compressed image, the minimal image contains only packages needed for downloading most recent packages for installation. More details at [Installation/MinimalCD - Community Ubuntu Documentation](https://help.ubuntu.com/community/Installation/MinimalCD).
 
-* Debian releases.
+* Alternate install CD
+
+    > Unlike Live CD that contains `squashfs` compressed image, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
+
+* Debian releases
 
     > Both Debian and Ubuntu ISO images uses squashed filesystem. But Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
 
