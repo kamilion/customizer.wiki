@@ -7,7 +7,17 @@ It allows user to build an Ubuntu-based remix. To do this, Customizer needs a su
 
 Peek on features: Customizer can install desktop environment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change syslinux splash, Live CD user/host name, preview as Live session and more.
 
-> See also: Full user guide > 4.1 Limitations
+> See also: Full user guide > 1.3 How Customizer is different
+
+***
+### Which host system is supported by Customizer?
+
+UNIX and UNIX-like (Linux, BSD) operating system. Notably, Customizer has been tested well on the following host system:
+
+* Ubuntu 10.04 (Lucid), 32-bit
+* Ubuntu 12.04 (Precise), 32-bit
+
+> See also: Full user guide > 2.1 System requirements
 
 ***
 ### How can I install and run Customizer?
@@ -28,16 +38,12 @@ Finally, run Customizer using the following command.
 
     sudo /opt/Customizer/GUI.gambas
 
-> See also: Quick Guide 1 (How to install Customizer)
-
 > See also: Full user guide > 2.2 Installing Customizer
 
 ***
 ### What ISO images are supported by Customizer?
 
 The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
-
-Advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball. 
 
 #### Supported images
 
@@ -54,19 +60,17 @@ Advanced users can also download [daily build and minimal tarballs](http://cdima
 * EasyPeasy &nbsp;&nbsp;&nbsp;<https://sourceforge.net/projects/ubuntu-eee/files/>
 * Joli OS &nbsp;&nbsp;&nbsp;<http://www.jolicloud.com/jolios/download>
 
+In addition to ISO images above, advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball.
+
 #### Unsupported images
 
 * Minimal CD
-
-   > Unlike Live CD that contains `squashfs` compressed image, the minimal image contains only packages needed for downloading most recent packages for installation. More details at [Installation/MinimalCD - Community Ubuntu Documentation](https://help.ubuntu.com/community/Installation/MinimalCD).
-
 * Alternate install CD
-
-    > Unlike Live CD that contains `squashfs` compressed image, the alternative image contains only installable DEB packages. To build your own CD that contains DEB packages, look into [APTonCD](http://aptoncd.sourceforge.net/). See also [Keyrx](http://keryxproject.org/) and [Sushi huh?](http://sushi-huh.sourceforge.net/).
-
 * Debian releases
 
-    > Both Debian and Ubuntu ISO images uses squashed filesystem. But Debian ISO image structure is different from Ubuntu, therefore unsupported. To build your own Debian based Live CDs, look into [live-build project](http://live.debian.net/) and [Debian Wiki](http://wiki.debian.org/LiveCD).
+Live CD contains `squashfs` compressed image. In contrast, the [minimal CD](https://help.ubuntu.com/community/Installation/MinimalCD) contains only packages needed for downloading most recent packages for installation. And--the alternative image contains only installable DEB packages. And--both Debian and Ubuntu ISO images uses squashed filesystem, but Debian ISO image structure is different from Ubuntu. Above all, these images are unsupported.
+
+> See also: Full user guide > 4.1 Limitations
 
 ***
 ### How can I report a bug, submit an issue or translation?
