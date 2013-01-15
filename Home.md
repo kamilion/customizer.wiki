@@ -5,28 +5,23 @@
 
 ## Welcome to the Customizer wiki!
 
-> Customizer 3.2.3 has been tested on 32-bit host Lucid, Precise.
-
-> Full user guide PDF version is available, revision 20121025.
-
-
 ### Getting started
 
 If you don't know where to begin, look into [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) first.
 
 Look at Customizer and its features.
 * [Screenshots of version 3.2.x](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
-* [Screenshots of version 3.0.5](http://sourceforge.net/projects/u-customizer/) **-OUTDATED-**
+* [Screenshots of version 3.0.5](http://sourceforge.net/projects/u-customizer/)
 
 Watch Customizer in action.
-* First screencast [ [HD-1024p](http://dl.dropbox.com/u/54183088/out-4.ogv) | [SD-480p](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg) ]
+* First screencast in [HD-1024p](http://dl.dropbox.com/u/54183088/out-4.ogv) and [SD-480p](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
 
 Read Customizer official user guides.
 * [Quick Guide 1 (How to Install Customizer)](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit)
 * [Quick Guide 2 (How to Setup Customizer)](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit)
-* [Full user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit)
-* Full user guide, PDF version from [GitHub](https://github.com/downloads/fluxer/Customizer/customizer-3x-user-guide-20121025.pdf) or [Dropbox](http://dl.dropbox.com/u/54183088/customizer-3x-user-guide-20121025.pdf)
-* [Old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) **-OBSOLETE-**
+* [Full user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) **--LATEST**
+* Full user guide PDF version from [GitHub](https://github.com/downloads/fluxer/Customizer/customizer-3x-user-guide-20121025.pdf) or [Dropbox](http://dl.dropbox.com/u/54183088/customizer-3x-user-guide-20121025.pdf)
+* [Old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0)
 
 ### ToDo
 
