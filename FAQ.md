@@ -7,7 +7,7 @@ It allows user to build an Ubuntu-based remix. To do this, Customizer needs a su
 
 Peek on features: Customizer can install desktop environment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change syslinux splash, Live CD user/host name, preview as Live session and more.
 
-> See also: Full user guide > 1.3 How Customizer is different
+> See also: [Full user guide > 1.3 How Customizer is different](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#bookmark=id.pterdipaglkz)
 
 ***
 ### Which host system is supported by Customizer?
@@ -17,7 +17,7 @@ UNIX and UNIX-like (Linux, BSD) operating system. Notably, Customizer has been t
 * Ubuntu 10.04 (Lucid), 32-bit
 * Ubuntu 12.04 (Precise), 32-bit
 
-> See also: Full user guide > 2.1 System requirements
+> See also: [Full user guide > 2.1 System requirements](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#bookmark=id.yy6yqoothb7q)
 
 ***
 ### How can I install and run Customizer?
@@ -38,7 +38,7 @@ Finally, run Customizer using the following command.
 
     sudo /opt/Customizer/GUI.gambas
 
-> See also: Full user guide > 2.2 Installing Customizer
+> See also: [Full user guide > 2.2 Installing Customizer](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#bookmark=id.a8udp1x37muc)
 
 ***
 ### What ISO images are supported by Customizer?
@@ -70,7 +70,7 @@ In addition to ISO images above, advanced users can also download [daily build a
 
 Live CD contains `squashfs` compressed image. In contrast, the [minimal CD](https://help.ubuntu.com/community/Installation/MinimalCD) contains only packages needed for downloading most recent packages for installation. And--the alternative image contains only installable DEB packages. And--both Debian and Ubuntu ISO images uses squashed filesystem, but Debian ISO image structure is different from Ubuntu. Above all, these images are unsupported.
 
-> See also: Full user guide > 4.1 Limitations
+> See also: [Full user guide > 4.1 Limitations](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#bookmark=id.g2xo6ogrgux)
 
 ***
 ### How can I report a bug, submit an issue or translation?
@@ -91,7 +91,7 @@ The developers will look into submitted issues from time to time, usually a day 
 Only issues found in latest versions of Customizer are concerned. Issues in older versions will
 be ignored. To check latest releases, visit the [changes log page](https://github.com/fluxer/Customizer/wiki/Changes-log).
 
-> See also: Full user guide > 4.2 Known issues and fixes
+> See also: [Full user guide > 4.2 Known issues and fixes](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit#bookmark=id.nuaa7ttg9dvc)
 
 #### Translation
 
