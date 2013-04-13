@@ -1,7 +1,6 @@
-## Frequently Asked Questions
+### Frequently Asked Questions
 
-> FAQ below are open-ended questions. For more information, look into our [user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit).
-
+***
 ### What can Customizer do?
 
 It allows user to build an Ubuntu-based remix. To do this, Customizer needs a supported ISO image file to be extracted and rooted before user can start building. Then, user can customize the extracted image file, configure and rebuild into a new ISO image file.
@@ -103,3 +102,5 @@ To submit your translation, you can either do one of the following:
 ### What if I have an enquiry, I found missing information on wiki, etc?
 
 You may submit your enquiry to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
+
+#### For more information, look into our [user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit).
