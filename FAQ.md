@@ -34,7 +34,7 @@ Or, Ubuntu users can choose to install via PPA.
 
 Finally, run Customizer using the following command.
 
-    sudo /opt/Customizer/GUI.gambas
+    gksu /opt/Customizer/GUI.gambas
 
 
 ***
