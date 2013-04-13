@@ -18,11 +18,13 @@
 
 * [Quick Guide 2 (How to Setup Customizer)](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit)
 
-### Recent mentions
+#### Recent mentions
 
 2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based remix
 
 2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
+
+#### :: See also [older content](https://github.com/fluxer/Customizer/wiki/Archive)
 
 ### Todo
 
