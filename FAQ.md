@@ -21,7 +21,7 @@ UNIX and UNIX-like (Linux, BSD) operating system. Notably, Customizer has been t
 
 Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install Customizer using script, by executing below commands in the Terminal.
 
-    wget https://github.com/downloads/fluxer/Customizer/install.sh
+    wget http://pastebin.com/download.php?i=u51RK2r3
     chmod +x install.sh
     sudo ./install.sh -i
 
