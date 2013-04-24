@@ -7,9 +7,10 @@
      * Fixed regression in deb script (issue #9)
      * Fixed regression in xnest script (issue #7)
      * Fixed detection of newer version of XFCE4 Terminal Emulator
+     * Fixed vmlinuz.efi not being copied on 12.4.2 or newer (issue #24)
      - Snapshots feature is no more
 
--- SmiL3y <xakepa10@gmail.com>  Fri, 30 Nov 2012 20:30:03 UTC
+-- SmiL3y <xakepa10@gmail.com>  Wed, 24 Apr 2013 21:06:46 UTC
 
 ## Customizer v3.2.2
 
