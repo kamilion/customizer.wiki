@@ -14,9 +14,7 @@
 
 * [User Guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit)
 
-* [Quick Guide 1 (How to Install Customizer)](https://docs.google.com/document/d/1MF-GZYX90E4JKHGtnAKK3LHFYVV3ArC641QFOr3lgNU/edit)
-
-* [Quick Guide 2 (How to Setup Customizer)](https://docs.google.com/document/d/149ug1YfiO-6OiCUqa9XTI1E1HjEYRKRkQZ4QTa54BW8/edit)
+    > The Quick Guide series has been adapted into User Guide
 
 #### :: See also [changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
 
@@ -36,7 +34,7 @@
 
 1. To revise user guide for 3.x **-ONGOING-** `SmiL3y``clearkimura`
 
-2. To adapt Quick Guides series and include in the User Guide **-PLANNING-** `clearkimura`
+2. To adapt Quick Guides series and include in the User Guide **-DONE-**
 
 3. To create a concise guide for any release of Customizer **-PLANNING-** `clearkimura`
 
