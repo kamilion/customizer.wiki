@@ -1,5 +1,6 @@
 ## Customizer v3.2.3
 
+     * Updated license/copyright year
      * Tweaked config file restore function to restore variables according to the current defaults
      * Compression variable is now used to choose SquashFS image compression
      * Expanded exclude.list to exclude more junk
