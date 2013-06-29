@@ -21,13 +21,13 @@ UNIX and UNIX-like (Linux, BSD) operating system. Notably, Customizer has been t
 
 Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install Customizer using script, by executing below commands in the Terminal.
 
-    wget http://pastebin.com/download.php?i=u51RK2r3
+    wget https://dl.dropboxusercontent.com/u/54183088/install.sh
     chmod +x install.sh
     sudo ./install.sh -i
 
 Or, Ubuntu users can choose to install via PPA.
 
-    sudo add-apt-repository ppa:customizer-dev-team/stable/ubuntu
+    sudo add-apt-repository ppa:customizer-dev-team/stable
     sudo apt-get update
     sudo apt-get install customizer
 
