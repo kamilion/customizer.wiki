@@ -1,6 +1,4 @@
-### Welcome to the Customizer wiki!
-
-Customizer is an advanced Live CD customization and remastering tool. With it, you can build own Ubuntu-based remix using Ubuntu Mini Remix, Ubuntu or its derivatives ISO image with a few mouse clicks.
+## Welcome to the Customizer wiki!
 
 #### The latest release is Customizer 3.2.3.
 
@@ -12,14 +10,8 @@ Customizer is an advanced Live CD customization and remastering tool. With it, y
 
 #### See also [older content](https://github.com/fluxer/Customizer/wiki/Archive)
 
-***
+### IMPORTANT
 
-### Todo
+#### Customizer has been tested well on Ubuntu 10.04 and 12.04 host systems and selected ISO images. We'd welcome constructive feedback from users. If you wish to contribute, we'd welcome too.
 
-1. To revise user guide for 3.x **-ONGOING-** `SmiL3y``clearkimura`
-
-2. To adapt Quick Guides series and include in the User Guide **-DONE-**
-
-3. To create a concise guide for any release of Customizer **-PLANNING-** `clearkimura`
-
-4. To create a Developer Guide **-PLANNING-** `Smil3y`
+#### Contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
