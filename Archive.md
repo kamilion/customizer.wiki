@@ -1,4 +1,18 @@
-### Older release information and mentions
+#### Here, you may find relevant resources for all releases.
+
+### Showcase
+
+* [Screenshots](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
+
+* [Screencast HD, OGV ~104MB](http://dl.dropbox.com/u/54183088/out-4.ogv)
+
+* [Screencast SD, MPG ~65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
+
+### 3.2 releases
+
+2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based remix
+
+2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
 
 ### 3.1 releases
 
