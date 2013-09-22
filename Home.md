@@ -1,29 +1,16 @@
-#### Customizer is an advanced Live CD customization and remastering tool. With it, you can build own Ubuntu-based remix using Ubuntu Mini Remix, Ubuntu or its derivatives ISO image with a few mouse clicks. You may want to read [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) first.
+### Welcome to the Customizer wiki!
 
-#### Download script from [Dropbox](https://dl.dropboxusercontent.com/u/54183088/install.sh), install and start building your remix!
-
-## Welcome to the Customizer wiki!
+Customizer is an advanced Live CD customization and remastering tool. With it, you can build own Ubuntu-based remix using Ubuntu Mini Remix, Ubuntu or its derivatives ISO image with a few mouse clicks.
 
 #### The latest release is Customizer 3.2.3.
 
-* [Screenshots](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
+#### You may want to read [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) and our [official user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) first.
 
-* Screencast in [HD-1024p](http://dl.dropbox.com/u/54183088/out-4.ogv) and [SD-480p](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
+#### Download script from [Dropbox](https://dl.dropboxusercontent.com/u/54183088/install.sh), install and start building your remix!
 
-* [User Guide + Quick Guides](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit)
+#### See also [changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
 
-
-#### :: See also [changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
-
-***
-
-#### Recent mentions
-
-2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based remix
-
-2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
-
-#### :: See also [older content](https://github.com/fluxer/Customizer/wiki/Archive)
+#### See also [older content](https://github.com/fluxer/Customizer/wiki/Archive)
 
 ***
 
