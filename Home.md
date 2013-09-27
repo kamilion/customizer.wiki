@@ -4,14 +4,14 @@
 
 #### You may want to read [these questions and answers](https://github.com/fluxer/Customizer/wiki/FAQ) and our [official user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) first.
 
-#### Download script from [Dropbox](https://dl.dropboxusercontent.com/u/54183088/install.sh), install and start building your remix!
+#### [Download script](https://dl.dropboxusercontent.com/u/54183088/install.sh), install and start building your remix!
 
 #### See also [changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
 
-#### See also [older content](https://github.com/fluxer/Customizer/wiki/Archive)
+#### See also [showcase, reviews and others](https://github.com/fluxer/Customizer/wiki/Archive)
 
-### IMPORTANT
+### ATTENTION
 
-#### Customizer has been tested well on Ubuntu 10.04 and 12.04 host systems and selected ISO images. We'd welcome constructive feedback from users. If you wish to contribute, we'd welcome too.
+#### Customizer has been tested well on Ubuntu 10.04 and 12.04 host systems and various ISO images (test results are available in the official user guide). Above all, we look forward to feedback from users. If you wish to contribute, we'd welcome too.
 
 #### Contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
