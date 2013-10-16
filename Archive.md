@@ -10,6 +10,8 @@
 
 ### 3.2 releases
 
+2013.09.27 -- Customizer 3.2.3 review by [resacandra](http://marisharingilmu.wordpress.com/2013/09/27/customizer-panduan-remaster-ubuntu-dengan-customizer/) (lang:id)
+
 2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based remix
 
 2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
@@ -43,5 +45,7 @@
 ### Pre-3.0 releases
 
 2011.05.15 -- Customizer 2.2.0 review by [shiliarr95z](http://shiliarr95z.weebly.com/2/post/2011/05/using-u-customizer-remixing-ubuntu-mini-remix-1104.html)
+
+2011-10-24 -- Customizer 1.8.4 review with legacy screenshot by [roberto Ferramosca](http://www.lffl.org/2010/11/u-customizer-creare-la-nostra-ubuntu.html) (lang:it)
 
 2010.10.15 -- Earliest mention of Customizer is found under [this thread](http://ubuntuforums.org/showthread.php?t=1597825) on Ubuntu Forums
