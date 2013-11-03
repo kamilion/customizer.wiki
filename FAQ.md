@@ -31,12 +31,6 @@ For Ubuntu 12.10 or newer releases, users are recommended to install Gambas 3 po
     chmod +x install.sh
     sudo ./install.sh -b gambas3 -i
 
-For Ubuntu 12.04 or older releases, Ubuntu users can choose to install via PPA.
-
-    sudo add-apt-repository ppa:customizer-dev-team/stable
-    sudo apt-get update
-    sudo apt-get install customizer
-
 Finally, run Customizer using the following command.
 
     gksu /opt/Customizer/GUI.gambas
