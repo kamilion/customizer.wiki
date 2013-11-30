@@ -31,10 +31,11 @@ For Ubuntu 12.10 or newer releases, users are recommended to install Gambas 3 po
     chmod +x install.sh
     sudo ./install.sh -b gambas3 -i
 
-Finally, run Customizer using the following command.
+Finally, run Customizer using the following command:
 
     gksu /opt/Customizer/GUI.gambas
 
+**IMPORTANT** If you are using KDE desktop environment, use `kdesu` or `kdesudo`.
 
 ***
 ### What ISO images are supported by Customizer?
