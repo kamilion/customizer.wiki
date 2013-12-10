@@ -14,4 +14,6 @@
 
 #### Customizer has been tested well on Ubuntu 10.04 and 12.04 host systems and various ISO images (test results are available in the official user guide). Above all, we look forward to feedback from users. If you wish to contribute, we'd welcome too.
 
+#### You can now submit your [feedback here](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewform).
+
 #### Contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
