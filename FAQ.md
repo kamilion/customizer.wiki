@@ -10,11 +10,14 @@ Peek on features: Customizer can install desktop environment of choice, include 
 ***
 ### Which host system is supported by Customizer?
 
-UNIX and UNIX-like (Linux, BSD) operating system. Notably, Customizer has been tested well on the following host system:
+UNIX and UNIX-like (Linux, BSD) operating system.
+
+Notably, Customizer has been tested well on the following host system:
 
 * Ubuntu 10.04 (Lucid), 32-bit
 * Ubuntu 12.04 (Precise), 32-bit
 
+As 12.04 release or newer, any KDE-based distributions cannot run Customizer properly. See [issue #36](https://github.com/fluxer/Customizer/issues/36) for details.
 
 ***
 ### How can I install and run Customizer?
@@ -98,6 +101,13 @@ To submit your translation, you can either do one of the following:
 * [fork](https://github.com/fluxer/Customizer/fork) the repository or,
 
 * send the translation files itself to `xakepa10@gmail.com`
+
+***
+### How can I give feedback, or share my remastering experience using Customizer? Can I view the feedback results from other respondents?
+
+You can submit your feedback [here](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewform).
+
+Yes, the public can view the [results page](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewanalytics). However, the respondents feedback details, such as optional nickname and "Others" text contents cannot be viewed by the Public due to some limitations.
 
 ***
 ### What if I have an enquiry, I found missing information on wiki, etc?
