@@ -4,11 +4,13 @@
 
 * [Screenshots](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
 
-* [Screencast HD, OGV ~104MB](http://dl.dropbox.com/u/54183088/out-4.ogv)
+* [Screencast HD, OGV 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv)
 
-* [Screencast SD, MPG ~65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
+* [Screencast SD, MPG 65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
 
 ### 3.2 releases
+
+2014.01.17 -- Customizer 3.2.3 is [listed](http://micslinuxexp.wix.com/hreikin#!create-your-own-os/cqfz) as one of tools to build own remix and [walkthrough guide](http://hreikin.wordpress.com/2014/01/17/how-to-create-your-own-os-using-customizer/) by hreikin.
 
 2013.09.27 -- Customizer 3.2.3 review by [resacandra](http://marisharingilmu.wordpress.com/2013/09/27/customizer-panduan-remaster-ubuntu-dengan-customizer/) (lang:id)
 
