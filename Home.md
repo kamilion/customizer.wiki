@@ -10,6 +10,8 @@
 
 #### See also [showcase, reviews and others](https://github.com/fluxer/Customizer/wiki/Archive)
 
+#### See also [issue submission guide](https://github.com/fluxer/Customizer/issues/50)
+
 ### ATTENTION
 
 #### Customizer has been tested well on Ubuntu 10.04 and 12.04 host systems and various ISO images (test results are available in the official user guide). Above all, we look forward to feedback from users. If you wish to contribute, we'd welcome too.
