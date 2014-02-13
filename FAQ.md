@@ -17,7 +17,7 @@ Notably, Customizer has been tested well on the following host system:
 * Ubuntu 10.04 (Lucid), 32-bit
 * Ubuntu 12.04 (Precise), 32-bit
 
-As 12.04 release or newer, any KDE-based distributions cannot run Customizer properly. See [issue #36](https://github.com/fluxer/Customizer/issues/36) for details.
+**NOTE** As 12.04 or newer, KDE-based distribution cannot run Customizer properly. See [issue #36](https://github.com/fluxer/Customizer/issues/36) for details.
 
 ***
 ### How can I install and run Customizer?
@@ -73,26 +73,11 @@ Live CD contains `squashfs` compressed image. In contrast, the [minimal CD](http
 ***
 ### How can I report a bug, submit an issue or translation?
 
-Create and submit your issue [here](https://github.com/fluxer/Customizer/issues). 
-
 #### Bug report
 
-**IMPORTANT** You should include the following details: what version of system host, 
-what version of customizer, what ISO image, description of problem, full output log that is not just the part of what you consider relevant, and if possible, relevant screenshots.
-
-Example of a bug report:
-
-    Ubuntu 12.04 host, Customizer 3.2.1, ubuntu-mini-remix-12.04-amd64. Using GUI, after select 'Build',
-    cannot create ISO image file, Terminal shows Error 119: No kernel found when compiling image.
-
-The developers will look into submitted issues from time to time, usually a day or two.
-Only issues found in latest versions of Customizer are concerned. Issues in older versions will
-be ignored. To check latest releases, visit the [changes log page](https://github.com/fluxer/Customizer/wiki/Changes-log).
-
+To submit a bug report, read this [issue #50](https://github.com/fluxer/Customizer/issues/50) beforehand.
 
 #### Translation
-
-Customizer is available in English by default. If you are a native user of other language and understand English as well, you are free to translate this application to your native language.
 
 To submit your translation, you can either do one of the following:
 
@@ -101,6 +86,8 @@ To submit your translation, you can either do one of the following:
 * [fork](https://github.com/fluxer/Customizer/fork) the repository or,
 
 * send the translation files itself to `xakepa10@gmail.com`
+
+Customizer is available in English by default. If you are a native user of other language and understand English as well, you are free to translate this application to your native language.
 
 ***
 ### How can I give feedback, or share my remastering experience using Customizer? Can I view the feedback results from other respondents?
