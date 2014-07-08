@@ -97,6 +97,15 @@ You can submit your feedback [here](https://docs.google.com/forms/d/17MVZtiSSmR3
 Yes, the public can view the [results page](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewanalytics). However, the respondents feedback details, such as optional nickname and "Others" text contents cannot be viewed by the Public due to some limitations.
 
 ***
+### There is no place for discussion! Why we don't have any forum?
+
+We had a forum, twice. First organized by Customizer Development Team on Sourceforge.net (last activity was late-2011, later entirely taken down), and another time was organized by a contributor at Freeforums.org (early-2014).
+
+But at the end, the forum activity had lessen until there is almost no active participations from users therefore went hiatus forever. There is no point of having a place of discussion, when hardly anyone participates.
+
+For now, the only place of discussion is [GitHub Issues section](https://github.com/clearkimura/Customizer/issues?state=open) which is limited to issue and bug submission on Customizer.
+
+***
 ### What if I have an enquiry, I found missing information on wiki, etc?
 
 You may submit your enquiry to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
