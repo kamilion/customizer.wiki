@@ -14,8 +14,6 @@
 
 ### ATTENTION
 
-#### Users can now create discussions and seek help at [this Customizer forum](http://customizer.freeforums.org/). We'd also like to hear your experience in building a remix. Register and join us today!
-
 #### We look forward to feedback from users. If you wish to contribute, we'd welcome too. You can now submit your [feedback here](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewform).
 
 #### Contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
