@@ -16,6 +16,7 @@ Notably, Customizer has been tested well on the following host system:
 
 * Ubuntu 10.04 (Lucid), 32-bit
 * Ubuntu 12.04 (Precise), 32-bit
+* Ubuntu 14.04 (Trusty), 32-bit
 
 **NOTE** As 12.04 or newer, KDE-based distribution cannot run Customizer properly. See [issue #36](https://github.com/fluxer/Customizer/issues/36) for details.
 
@@ -62,6 +63,8 @@ The official Ubuntu and its derivatives' Live CD ISO images, of any releases, wh
 
 In addition to ISO images above, advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball.
 
+As 14.04 or newer, some official ISO image files may not be properly supported. See [issue #61](https://github.com/clearkimura/Customizer/issues/61) for details.
+
 #### Unsupported images
 
 * Minimal CD
@@ -95,6 +98,8 @@ Customizer is available in English by default. If you are a native user of other
 You can submit your feedback [here](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewform).
 
 Yes, the public can view the [results page](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewanalytics). However, the respondents feedback details, such as optional nickname and "Others" text contents cannot be viewed by the Public due to some limitations.
+
+If you have written a review on your blog, you can inform and provide us the permalink to your blog post. We will quote the link in the [Archive page](https://github.com/clearkimura/Customizer/wiki/Archive) of our GitHub Wiki and list it according to article creation date.
 
 ***
 ### There is no place for discussion! Why we don't have any forum?
