@@ -28,7 +28,7 @@
 
 * [Customizer 3.0.5 screenshots](http://sourceforge.net/projects/u-customizer/)
 
-* [Customizer old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0)
+* [Customizer old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) *This link will redirect to Sourceforge project page, since forum has been taken down entirely*
 
 2011.12.17 -- Customizer 3.0.7 review by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html) (lang:id)
 
