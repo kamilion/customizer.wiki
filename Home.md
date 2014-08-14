@@ -14,6 +14,8 @@
 
 ### ATTENTION
 
+#### The devel branch needs testing and feedback from you. Details in [this issue](https://github.com/clearkimura/Customizer/issues/73)
+
 #### Customizer is looking for a new developer. Details can be read at [this issue](https://github.com/clearkimura/Customizer/issues/70).
 
 #### We look forward to feedback from users. If you wish to contribute, we'd welcome too. You can now submit your [feedback here](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewform).
