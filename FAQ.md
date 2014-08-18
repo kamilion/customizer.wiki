@@ -65,6 +65,8 @@ In addition to ISO images above, advanced users can also download [daily build a
 
 As 14.04 or newer, some official ISO image files may not be properly supported. See [issue #61](https://github.com/clearkimura/Customizer/issues/61) for details.
 
+Additionally, you may want to look into [issue #73](https://github.com/clearkimura/Customizer/issues/73) which explains about devel branch that has better support for recent releases of Ubuntu and its derivatives.
+
 #### Unsupported images
 
 * Minimal CD
