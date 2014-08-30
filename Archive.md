@@ -10,7 +10,9 @@
 
 ### 3.2 releases
 
-2014.01.17 -- Customizer 3.2.3 is [listed](http://micslinuxexp.wix.com/hreikin#!create-your-own-os/cqfz) as one of tools to build own remix and [walkthrough guide](http://hreikin.wordpress.com/2014/01/17/how-to-create-your-own-os-using-customizer/) by hreikin.
+2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
+
+2014.01.17 -- Customizer 3.2.3 is [listed](http://micslinuxexp.wix.com/hreikin#!customizer/cffg) as one of tools to build own remix and [walkthrough guide](http://hreikin.wordpress.com/2014/01/17/how-to-create-your-own-os-using-customizer/) by hreikin
 
 2013.09.27 -- Customizer 3.2.3 review by [resacandra](http://marisharingilmu.wordpress.com/2013/09/27/customizer-panduan-remaster-ubuntu-dengan-customizer/) (lang:id)
 
