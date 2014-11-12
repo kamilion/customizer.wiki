@@ -39,7 +39,7 @@ Finally, run Customizer using the following command:
 
     gksu /opt/Customizer/GUI.gambas
 
-**IMPORTANT** If you are using KDE, replace `gksu` with `kdesu` or `kdesudo`.
+**IMPORTANT** If you are using KDE, replace `gksu` with `kdesu` or `kdesudo`. If you are using recent releases of Ubuntu and its official derivatives i.e. 14.04 or newer, replace `gksu` with `sudo`.
 
 ***
 ### What ISO images are supported by Customizer?
