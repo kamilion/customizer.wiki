@@ -1,14 +1,18 @@
 #### Here, you may find relevant resources for all releases.
 
-### Showcase
+### Documentation
 
-* [Screenshots](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
+* [User guide 3.x](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) *obsolete*
+
+### Showcase
 
 * [Screencast HD, OGV 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv)
 
 * [Screencast SD, MPG 65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
 
 ### 3.2 releases
+
+* [Customizer 3.2.3 screenshots](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
 
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
 
@@ -29,8 +33,6 @@
 ### 3.0 releases
 
 * [Customizer 3.0.5 screenshots](http://sourceforge.net/projects/u-customizer/)
-
-* [Customizer old user guide](http://sourceforge.net/apps/phpbb/u-customizer/viewtopic.php?f=1&t=10&start=0) *This link will redirect to Sourceforge project page, since forum has been taken down entirely*
 
 2011.12.17 -- Customizer 3.0.7 review by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html) (lang:id)
 
