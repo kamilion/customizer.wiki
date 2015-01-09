@@ -22,7 +22,7 @@ Notably, Customizer has been tested well on the following host system:
 
 ### How can I install and run Customizer?
 
-Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install Customizer using script, by executing below commands in the Terminal.
+You can download and install Customizer using the commands below in the Terminal.
 
     git clone --depth=1 https://github.com/clearkimura/Customizer
     make ELEVATOR=pkexec
