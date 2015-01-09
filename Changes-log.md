@@ -1,4 +1,13 @@
-##### TODO: This page requires update for 4.x releases
+#### For v4.1.0 some bugs closed should be mentioned in the changes
+
+## Customizer v4.1.0
+
+    * Re-written in Python
+    + Introduced build system via [GNU Make](http://www.gnu.org/software/make/)
+    + Unified code for CLI and GUI without the need for glue
+    + Support for Ubuntu releases 12.04+ introduced
+    - Support for Ubuntu releases prior to 12.04 dropped
+    - Temporary dropped some extra features
 
 ## Customizer v3.2.3
 
