@@ -28,7 +28,7 @@ Download the installation script and run as executable. Debian, Ubuntu and its v
     make ELEVATOR=pkexec
     sudo make install
 
-**IMPORTANT** If you are do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
+**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
 ***
 
 Finally, the Customizer Graphical User Interface (GUI) will be available trough your applications menu. You can run the Command Line Interface version using the following command:
