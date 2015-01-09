@@ -1,5 +1,7 @@
 ### Frequently Asked Questions
 
+##### TODO: This page requires major clean up.
+
 ***
 ### What can Customizer do?
 
@@ -116,5 +118,3 @@ For now, the only place of discussion is [GitHub Issues section](https://github.
 ### What if I have an enquiry, I found missing information on wiki, etc?
 
 You may submit your enquiry to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
-
-#### For more information, look into our [user guide](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit).
