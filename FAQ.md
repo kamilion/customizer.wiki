@@ -19,6 +19,7 @@ Notably, Customizer has been tested well on the following host system:
 * Ubuntu 10.04 (Lucid), 32-bit
 * Ubuntu 12.04 (Precise), 32-bit
 * Ubuntu 14.04 (Trusty), 32-bit
+* Entropy GNU/Linux, 32-bit and 64-bit
 
 ### How can I install and run Customizer?
 
