@@ -20,30 +20,21 @@ Notably, Customizer has been tested well on the following host system:
 * Ubuntu 12.04 (Precise), 32-bit
 * Ubuntu 14.04 (Trusty), 32-bit
 
-**NOTE** As 12.04 or newer, KDE-based distribution cannot run Customizer properly. See [issue #36](https://github.com/fluxer/Customizer/issues/36) for details.
-
-***
 ### How can I install and run Customizer?
 
 Download the installation script and run as executable. Debian, Ubuntu and its variants, Linux Mint users are recommended to use the script. You can download and install Customizer using script, by executing below commands in the Terminal.
 
-    wget https://dl.dropboxusercontent.com/u/54183088/install.sh
-    chmod +x install.sh
-    sudo ./install.sh -i
+    git clone --depth=1 https://github.com/clearkimura/Customizer
+    make ELEVATOR=pkexec
+    sudo make install
 
-For Ubuntu 12.10 or newer releases, users are recommended to install Gambas 3 port.
-
-    wget https://dl.dropboxusercontent.com/u/54183088/install.sh
-    chmod +x install.sh
-    sudo ./install.sh -b gambas3 -i
-
-Finally, run Customizer using the following command:
-
-    gksu /opt/Customizer/GUI.gambas
-
-**IMPORTANT** If you are using KDE, replace `gksu` with `kdesu` or `kdesudo`. If you are using recent releases of Ubuntu and its official derivatives i.e. 14.04 or newer, replace `gksu` with `sudo`.
-
+**IMPORTANT** If you are do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
 ***
+
+Finally, the Customizer Graphical User Interface (GUI) will be available trough your applications menu. You can run the Command Line Interface version using the following command:
+
+    sudo customizer -h
+
 ### What ISO images are supported by Customizer?
 
 The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
@@ -64,10 +55,6 @@ The official Ubuntu and its derivatives' Live CD ISO images, of any releases, wh
 * Joli OS &nbsp;&nbsp;&nbsp;<http://www.jolicloud.com/jolios/download>
 
 In addition to ISO images above, advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball.
-
-As 14.04 or newer, some official ISO image files may not be properly supported. See [issue #61](https://github.com/clearkimura/Customizer/issues/61) for details.
-
-Additionally, you may want to look into [issue #73](https://github.com/clearkimura/Customizer/issues/73) which explains about devel branch that has better support for recent releases of Ubuntu and its derivatives.
 
 #### Unsupported images
 
