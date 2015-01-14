@@ -1,8 +1,11 @@
-#### For v4.1.0 some bugs closed should be mentioned in the changes
-
 ## Customizer v4.1.0
 
     * Re-written in Python
+    * Updated locales handling for newer Ubuntu releases (issue #68)
+    * Updated QEMU wrapping code to hanlde newer versions (issue #59)
+    * Improved hooks support (issue #64)
+    * Fixed some upgrade issues by not diverting /sbin/initctl (issue #63)
+    + Bind-mount /tmp neccessary in some cases (issue #67)
     + Introduced build system via [GNU Make](http://www.gnu.org/software/make/)
     + Unified code for CLI and GUI without the need for glue
     + Support for Ubuntu releases 12.04+ introduced
