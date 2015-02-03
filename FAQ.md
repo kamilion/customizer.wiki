@@ -7,7 +7,7 @@
 
 It allows user to build an Ubuntu-based remix. To do this, Customizer needs a supported ISO image file to be extracted and rooted before user can start building. Then, user can customize the extracted image file, configure and rebuild into a new ISO image file.
 
-Peek on features: Customizer can install desktop environment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change syslinux splash, Live CD user/host name, preview as Live session and more.
+Peek on features: Customizer can install desktop environment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change Live CD user/host name, preview as Live session and more.
 
 ***
 ### Which host system is supported by Customizer?
@@ -17,8 +17,8 @@ UNIX and UNIX-like (Linux, BSD) operating system.
 Notably, Customizer has been tested well on the following host system:
 
 * Ubuntu 10.04 (Lucid), 32-bit
-* Ubuntu 12.04 (Precise), 32-bit
-* Ubuntu 14.04 (Trusty), 32-bit
+* Xubuntu 12.04 (Precise), 32-bit
+* Xubuntu 14.04 (Trusty), 32-bit and 64-bit
 * Entropy GNU/Linux, 32-bit and 64-bit
 
 ### How can I install and run Customizer?
@@ -29,13 +29,15 @@ You can download and install Customizer using the commands below in the Terminal
     make ELEVATOR=pkexec
     sudo make install
 
-**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
-***
+**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
 
-Finally, the Customizer Graphical User Interface (GUI) will be available trough your applications menu. You can run the Command Line Interface version using the following command:
+Finally, the Graphical User Interface (GUI) will be accessible from your applications menu. Else, you can run the Command-line Interface (CLI) version using the following command:
 
     sudo customizer -h
 
+**NOTE** If you wish to install older release 3.2.3, it is still available from **gambas3** branch. You can either use `git` command or you may [download this script](https://dl.dropboxusercontent.com/u/54183088/install.sh) and run the script to install via Terminal.
+
+***
 ### What ISO images are supported by Customizer?
 
 The official Ubuntu and its derivatives' Live CD ISO images, of any releases, which has support at present. The smallest Ubuntu-based ISO image available for building your remix is [Ubuntu Mini Remix](http://www.ubuntu-mini-remix.org/).
