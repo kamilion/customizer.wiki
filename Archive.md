@@ -4,6 +4,8 @@
 
 * [User guide 3.x](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) *obsolete*
 
+   > A new user guide is being planned
+
 ### Showcase
 
 * [Screencast HD, OGV 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv)
