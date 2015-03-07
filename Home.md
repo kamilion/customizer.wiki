@@ -1,6 +1,8 @@
-## Welcome to the Customizer wiki!
+### Welcome to the Customizer wiki!
 
-##### The latest release is Customizer 3.2.3 and 4.1.0.
+##### Customizer is an advanced Live CD customization tool, now rewritten in Python.
+
+##### The latest release is Customizer 4.1.0.
 
 ##### We look forward to feedback from users. If you wish to contribute, we'd welcome too.
 
