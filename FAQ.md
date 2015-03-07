@@ -88,9 +88,9 @@ Customizer is available in English by default. If you are a native user of other
 ***
 ### How can I give feedback, or share my remastering experience using Customizer? Can I view the feedback results from other respondents?
 
-You can submit your feedback [here](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewform).
+You can submit [your feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform). Yes, you can view the results from the same link and choose "No, just view the results" option.
 
-Yes, the public can view the [results page](https://docs.google.com/forms/d/17MVZtiSSmR3G-Qqy7Mbg1UejiQLefwMcyzro0gjawI8/viewanalytics). However, the respondents feedback details, such as optional nickname and "Others" text contents cannot be viewed by the Public due to some limitations.
+However, the respondents feedback details, such as optional nickname and "Others" text contents cannot be viewed by the Public due to some limitations.
 
 If you have written a review on your blog, you can inform and provide us the permalink to your blog post. We will quote the link in the [Archive page](https://github.com/clearkimura/Customizer/wiki/Archive) of our GitHub Wiki and list it according to article creation date.
 
