@@ -16,4 +16,8 @@
 
 #### ATTENTION
 
-##### Customizer is looking for a new developer. Details can be read at [this issue](https://github.com/clearkimura/Customizer/issues/70).
+##### Customizer is looking for a new developer. Details can be read at [issue 70](https://github.com/clearkimura/Customizer/issues/70).
+
+##### Our Wiki is now under major clean up for documentation. Follow the progress at [issue 86](https://github.com/clearkimura/Customizer/issues/86).
+
+##### Users can now submit their feedback by filling up [this form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
