@@ -14,8 +14,6 @@
 
 ### 3.2 releases
 
-* [Customizer 3.2.3 screenshots](https://docs.google.com/drawings/d/1-XP1LZFIPF0kT1Toet1tGOks27qPqC488NHasmQHVuU/edit)
-
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
 
 2014.01.17 -- Customizer 3.2.3 is [listed](http://micslinuxexp.wix.com/hreikin#!customizer/cffg) as one of tools to build own remix and [walkthrough guide](http://hreikin.wordpress.com/2014/01/17/how-to-create-your-own-os-using-customizer/) by hreikin
@@ -33,8 +31,6 @@
 2012.01.01 -- Customizer 3.1.1 review by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html) (lang:id)
 
 ### 3.0 releases
-
-* [Customizer 3.0.5 screenshots](http://sourceforge.net/projects/u-customizer/)
 
 2011.12.17 -- Customizer 3.0.7 review by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html) (lang:id)
 
