@@ -1,6 +1,9 @@
 ##### Getting started
 * [Questions and answers](https://github.com/clearkimura/Customizer/wiki/FAQ)
 
+##### Showcase
+* [Screenshots](https://github.com/clearkimura/Customizer/wiki/Screenshots)
+
 ##### Documentation
 * [Changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
 * New user guide is planned
