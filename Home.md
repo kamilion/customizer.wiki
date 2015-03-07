@@ -4,6 +4,8 @@
 
 ##### The latest release is Customizer 4.1.0.
 
+![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-410-gui-trusty.png)
+
 ##### We look forward to feedback from users. If you wish to contribute, we'd welcome too.
 
 ##### Contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
