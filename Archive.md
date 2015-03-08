@@ -12,7 +12,7 @@ Not found as 2015.03.08 (Who will review first?)
 
 2013.09.27 -- Customizer 3.2.3 review by [resacandra](http://marisharingilmu.wordpress.com/2013/09/27/customizer-panduan-remaster-ubuntu-dengan-customizer/) (lang:id)
 
-2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://alllinuxstuff.blogspot.com/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based remix
+2012.07.03 -- Customizer is listed by [Gaurav Joshi](http://www.osknohow.in/2012/07/five-tools-to-build-your-own-ubuntu.html) as one of tools to build your own Ubuntu based remix
 
 2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
 
