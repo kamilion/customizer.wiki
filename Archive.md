@@ -6,12 +6,6 @@
 
    > A new user guide is being planned
 
-### Showcase
-
-* [Screencast HD, OGV 104MB](http://dl.dropbox.com/u/54183088/out-4.ogv)
-
-* [Screencast SD, MPG 65MB](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg)
-
 ### 3.2 releases
 
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
