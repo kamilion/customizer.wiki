@@ -1,11 +1,5 @@
 #### Here, you may find relevant resources for all releases.
 
-### Documentation
-
-* [User guide 3.x](https://docs.google.com/document/d/1PfhHnSBjv-IDI7Yh5obhMGYCAV9Gw1NPEynU4GqKTsA/edit) *obsolete*
-
-   > A new user guide is being planned
-
 ### 3.2 releases
 
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
