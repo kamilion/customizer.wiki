@@ -3,6 +3,7 @@
 
 ##### Showcase
 * [Screenshots](https://github.com/clearkimura/Customizer/wiki/Screenshots)
+* [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials)
 
 ##### Documentation
 * [Changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
