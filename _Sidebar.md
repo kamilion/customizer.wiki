@@ -7,7 +7,7 @@
 
 ##### Documentation
 * [Changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
-* New user guide is planned
+* [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals)
 
 ##### Community feedback
 * [Issue submission guide](https://github.com/clearkimura/Customizer/issues/50)
