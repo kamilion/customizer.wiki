@@ -1,1 +1,1 @@
-#### This page contains user guides and similar references.
+#### This page contains user guides and references for Customizer.
