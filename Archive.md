@@ -1,6 +1,10 @@
-#### Here, you may find relevant resources for all releases.
+#### Here, you may find relevant resources for all releases of Customizer.
 
-### 3.2 releases
+#### 4.1 releases on press
+
+Not found as 2015.03.08 (Who will review first?)
+
+#### 3.2 releases on press
 
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
 
@@ -12,13 +16,13 @@
 
 2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
 
-### 3.1 releases
+#### 3.1 releases on press
 
 2012.04.17 -- Customizer is mentioned in one of [eHow.com](http://www.ehow.com/info_12080100_ubuntu-mini-remix.html) articles, suggested via [askubuntu.com](http://askubuntu.com/questions/141762/customizing-ubuntu-mini-remix)
 
 2012.01.01 -- Customizer 3.1.1 review by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html) (lang:id)
 
-### 3.0 releases
+#### 3.0 releases on press
 
 2011.12.17 -- Customizer 3.0.7 review by [WAHYU AGUNG](http://www.linuk.web.id/2011/12/customizer-advanced-livecd.html) (lang:id)
 
@@ -28,13 +32,13 @@
 
 > Featured article, "Ubuntu Remastering: Make your own Ubuntu with Customizer"
 
-2011.09.28 -- Customizer 3.0.4 and 3.0.5 is reviewed by [Michal Glowienka](http://netbit73.blogspot.com/2011/09/customizer-304-aktualizacja.html) on Ubuntu Launchpad (lang:pl)
+2011.09.28 -- Customizer 3.0.4 and 3.0.5 are reviewed by [Michal Glowienka](http://netbit73.blogspot.com/2011/09/customizer-304-aktualizacja.html) on Ubuntu Launchpad (lang:pl)
 
 2011.08.21 -- Customizer is suggested by [Saptarshi Ghosh](https://answers.launchpad.net/ubuntu/+source/software-center/+question/168651) on Ubuntu Launchpad
 
 2011.07.12 -- Customizer naming and logo discussion on [hikarilabs forum](http://hikarilabs.forumcommunity.net/?t=42321393&st=150)
 
-### Pre-3.0 releases
+#### Pre-3.0 releases on press
 
 2011.05.15 -- Customizer 2.2.0 review by [shiliarr95z](http://shiliarr95z.weebly.com/2/post/2011/05/using-u-customizer-remixing-ubuntu-mini-remix-1104.html)
 
