@@ -1,6 +1,6 @@
 #### This page provides some gists for using Customizer.
 
-Customizer looks and features may have changed following its first release in 2010. Even after rewritten in Python for recent release, Customizer core features remain the same. Spend some time with these learning materials.
+Customizer looks and features may have changed following its first release in 2010. Even after rewritten in Python for recent release, Customizer core features remain the same. Do spend some time with these learning materials.
 
 #### Customizer 3.1 in action
 
