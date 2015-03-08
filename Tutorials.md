@@ -1,1 +1,9 @@
 #### This page provides some gists for using Customizer.
+
+Customizer looks and features may have changed following its first release in 2010. Even after rewritten in Python for recent release, Customizer core features remain the same.
+
+#### Customizer 3.1 in action
+
+* [Download HD video](http://dl.dropbox.com/u/54183088/out-4.ogv) (14:05 mins, 1280x1024 pixels, Theora, 103.5 MB)
+
+* [Download SD video](http://dl.dropbox.com/u/54183088/out-4_small_size.mpg) (14:01 mins, 640x514 pixels, MPEG1, 64.9 MB)
