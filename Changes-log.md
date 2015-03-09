@@ -12,6 +12,8 @@
     - Support for Ubuntu releases prior to 12.04 dropped
     - Temporary dropped some extra features
 
+-- SmiL3y <xakepa10@gmail.com>  Thu, 8 Jan 2015 19:38:21 UTC
+
 ## Customizer v3.2.3
 
      * Updated license/copyright year
