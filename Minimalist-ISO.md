@@ -1,0 +1,1 @@
+#### This page contains advice for creating minimalist ISO images.
