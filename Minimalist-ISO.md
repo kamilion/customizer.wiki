@@ -1,6 +1,6 @@
 #### Some advice for creating minimalist ISO images.
 
-Our user guide included this topic back in 2012. Later, these were removed from there because it was somewhat strange to include generic help whilst the user guide is mainly written for Customizer. Now this topic is back, as part of our tutorial contents.
+The first user guide included this topic back in 2012. Later, these were removed from there because it was somewhat strange to include generic help whilst the user guide is mainly written for Customizer. Now this topic is back, as part of the tutorials.
 
 ####1. Don't install recommended packages
 
@@ -17,7 +17,7 @@ Our user guide included this topic back in 2012. Later, these were removed from 
 
    **PROS 1.** Reduces number of packages and save some space; Varies by package and its dependencies.
 
-   **CONS 1.** Some features will not work, because additional packages are omitted.
+   **CONS 1.** Some features might not work, because additional packages are omitted.
 
 ####2. Purge unnecessary locales
 
@@ -70,11 +70,11 @@ Our user guide included this topic back in 2012. Later, these were removed from 
 
 ####6. Install and run BleachBit
 
-* If you have enabled "universe" repository, we recommend you to install bleachbit.
+* If you have enabled "universe" repository, we recommend you to install Bleachbit.
 
         apt-get install bleachbit
 
-* This program can delete locales, which is similar to localepurge. But bleachbit provides more options to clean your system thoroughly, can select or deselect options.
+* Bleachbit can delete locales, similar to `localepurge`, as well as more options to clean your system thoroughly, with select or deselect options.
 
    **PROS 6.** Saves at least 20 MB or more.
 
@@ -82,7 +82,7 @@ Our user guide included this topic back in 2012. Later, these were removed from 
 
 ####7. Install only native applications
 
-* For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which is usually not used by applications in GNOME. Hence, this also applies to other cases below:
+* For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which are usually not used by applications in GNOME. Hence, this also applies to other cases below:
 
    - Install only GTK applications in GNOME, Xfce, LXDE environment
    - Install only Qt applications in KDE environment
@@ -97,7 +97,7 @@ Our user guide included this topic back in 2012. Later, these were removed from 
 
 ####8. Forget about 'eye candy'
 
-* Eye candy is the pleasing feature that displays animations and effects. Notably, compiz provides these features in some distribution releases. But these features are extravagant thus, only wastes extra disk space and increase resource consumption.
+* Eye candy is the pleasing feature that displays animations and effects. Notably, Compiz provides these features in some distribution releases. But these features are extravagant thus, only wastes extra disk space and increase resource consumption.
 
    **PROS 8.** Saves some space and lower resource consumptions.
 
