@@ -1,4 +1,4 @@
-#### This page shows how Customizer looks like since 3.2 release.
+#### This is how Customizer looks like since 3.2 release.
 
 Customizer may look different on your host system, depending on Desktop Environment or Window Manager that you are using. Below screenshots are mostly captured on traditional desktop, such as GNOME2 and XFCE.
 
