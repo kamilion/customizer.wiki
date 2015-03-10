@@ -10,3 +10,4 @@ Customizer looks and features may have changed following its first release in 20
 #### Linux remastering help
 
 * How to create a [minimalist ISO](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO)
+* [This comment under issue #47](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400) explained how to Debian package could be installed without using `Install DEB` feature in Customizer. This is a useful workaround which most users may not aware.
