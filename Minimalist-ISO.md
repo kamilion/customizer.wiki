@@ -15,8 +15,6 @@ Our user guide included this topic back in 2012. Later, these were removed from 
         APT::Install-Suggests "false";
         EOF
 
-* In Customizer, this option is found under  Extras > Tweaks  menu. To permanently disable the default APT behaviour, you need to untick the option "Install APT recommends/suggested".
-
 ####2. Purge unnecessary locales
 
 * Install the tool to purge unused locales and optional man-pages:
@@ -29,8 +27,6 @@ Our user guide included this topic back in 2012. Later, these were removed from 
         mandb
 
 ####3. Delete boot files before creating the filesystem.squashfs
-
-* In Customizer, this option is found under  Main > Settings  menu. If this option is checked, it will delete the created Kernel images  /boot/initrd.img-*  and the virtual RAM files  /boot/vmlinuz-*.
 
 ####4. Install minimal X
 
