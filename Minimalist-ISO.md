@@ -54,7 +54,7 @@ The first user guide included this topic back in 2012. Later, these were removed
 
 ####5. Don't use full desktop environment
 
-* Avoid GNOME, KDE, Gnome Shell or Unity in your remix. Full desktop environment (DE) and shell environment provides rich features but heavyweight. Therefore, consumes more disk space.
+* Avoid GNOME, KDE, GNOME Shell or Unity in your remix. Full desktop environment (DE) and shell environment provides rich features but heavyweight. Therefore, consumes more disk space.
 
 * Quoted from [@fluxer](https://github.com/fluxer)
 
