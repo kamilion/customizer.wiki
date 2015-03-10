@@ -40,7 +40,7 @@ The first user guide included this topic back in 2012. Later, these were removed
 
    **PROS 3.** Saves space between 5 to 20 MB.
 
-   **CONS 3.** Deleting the boot files can do more harm than good. Read [this comment](https://github.com/clearkimura/Customizer/issues/29#issuecomment-68189303) filed under issue 29.
+   **CONS 3.** Deleting the boot files can do more harm than good. Read [this comment under issue #29](https://github.com/clearkimura/Customizer/issues/29#issuecomment-68189303), for example.
 
 ####4. Install minimal X
 
