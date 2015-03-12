@@ -1,6 +1,6 @@
 #### Some advice for creating minimalist ISO images.
 
-The first user guide included this topic back in 2012. Later, these were removed from there because it was somewhat strange to include generic help whilst the user guide is mainly written for Customizer. Now this topic is back, as part of the tutorials.
+The official user guide included this topic back in 2012. Later, these were removed from there because it was somewhat strange to include generic help whilst the user guide is mainly written for Customizer. Now this topic is back, as part of the tutorials.
 
 ####1. Don't install recommended packages
 
@@ -93,7 +93,7 @@ The first user guide included this topic back in 2012. Later, these were removed
 
    **PROS 7.** Removing Mono will save at least 20 MB; Removing Java will save more than 100 MB.
 
-   **CONS 7.** It can be difficult to decide whether to include popular application which is non-native on your choosen Desktop Environment. .
+   **CONS 7.** It can be difficult to decide whether to include popular application which is non-native on your choosen Desktop Environment.
 
 ####8. Forget about 'eye candy'
 
