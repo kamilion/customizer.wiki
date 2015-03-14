@@ -1,6 +1,6 @@
 ####Preparing users to be knowledgeable: Don't call it 'distro'.
 
-This may be the first concise reading \[1] to explain why users shouldn't call their custom Linux system a 'distro', after the official guide has been released \[2]. Either "how to create your own distro" or "how to build your own distribution", is infamously quoted on the Web.
+This may be the first concise reading \[1] after the official guide has been released \[2], to explain why users shouldn't call their custom Linux system a 'distro'. Either "how to create your own distro" or "how to build your own distribution", is infamously quoted on the Web.
 
 Therefore, users should know when to call 'distro' and otherwise 'remix'.
 
@@ -14,7 +14,7 @@ Example distro: Ubuntu, Linux Mint, Debian, etc.
 
 ####Remix
 
-What isn't distro actually called 'remix'. When someone builds another system based on existing Linux operating system, this shall no longer be called as distro. This instead shall be called remix.
+What isn't distro actually called 'remix'. When someone builds another system based on existing Linux operating system, this is no longer be called distro but has become a remix.
 
 In other case, when a new system is being developed with existing repositories containing packages and developed without permission \[5], this is also likely called remix.
 
