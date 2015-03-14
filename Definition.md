@@ -1,0 +1,1 @@
+####Preparing users to be knowledgeable: Don't call it 'distro'.
