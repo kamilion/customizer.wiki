@@ -8,7 +8,7 @@ Therefore, users should know when to call 'distro' and otherwise 'remix'.
 
 The word 'distro' is synonymous to "Linux distribution". This simply refers to any Linux Operating System that includes complete set of packages--the kernel, utilities and application programs--and fully functional environment for end users \[3]\[4].
 
-This means, end users wouldn't have to compile the source code by themselves to run a program (whose hard works are done by developers and volunteers). This makes distro as the easiest way to test and run a Linux Operating System.
+This means, end users wouldn't have to compile the source code by themselves to run a program (whose hard works are done by developers and volunteers). This makes distro as the easiest way to test and run a Linux operating system.
 
 Example distro: Ubuntu, Linux Mint, Debian, etc.
 
