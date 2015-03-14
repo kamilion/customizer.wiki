@@ -1,5 +1,4 @@
 ##### Getting started
-* [Definition](https://github.com/clearkimura/Customizer/wiki/Definition)
 * [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide) *in progress*
 * [Questions and answers](https://github.com/clearkimura/Customizer/wiki/FAQ)
 
