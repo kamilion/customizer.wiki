@@ -18,7 +18,7 @@ What isn't distro actually called 'remix'. When someone builds another system ba
 
 In other case, when a new system is being developed with existing repositories containing packages and developed without permission \[5], this is also likely called remix.
 
-When a remix complies to some guidelines prepared by particular community or organization, it is called as '[spins](http://spins.fedoraproject.org/)'--coined by [Fedora SIG](https://fedoraproject.org/wiki/Spins_SIG?rd=SIGs/Spins). It is still called remix when spins is prior to submission [6] or remained not affiliated with the project [7].
+When a remix complies to some guidelines prepared by particular community or organization, it is called '[spins](http://spins.fedoraproject.org/)'--coined by [Fedora SIG](https://fedoraproject.org/wiki/Spins_SIG?rd=SIGs/Spins). It is still called remix when spins is prior to submission [6] or remained not affiliated with the project [7].
 
 Example remix: Ubuntu Mini Remix, Berry Linux, etc.
 
