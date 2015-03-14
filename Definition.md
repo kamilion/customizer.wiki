@@ -32,7 +32,7 @@ Example spins: Fedora Security Spins, etc.
 
 \[3] [What is a distribution?](http://swift.siphos.be/linux_sea/whatislinux.html#idm3571768900048) in Chapter 1 of the book "Linux Sea", by Sven Vermeulen.
 
-\[4] [Major Linux distributions](http://www.linfo.org/distributions_list.html), by The Linux Information Project LINFO).
+\[4] [Major Linux distributions](http://www.linfo.org/distributions_list.html), by The Linux Information Project (LINFO).
 
 \[5] [Remix](http://fedoraproject.org/wiki/Remix) explained on Fedora Project Wiki.
 
