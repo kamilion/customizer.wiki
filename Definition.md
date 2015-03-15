@@ -24,6 +24,14 @@ Example remix: Ubuntu Mini Remix, Berry Linux, etc.
 
 Example spins: Fedora Security Spins, etc.
 
+####Verdict
+
+Users shall acknowledge that "what Customizer creates is a 'remix', not distribution", as the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) had noted. At least, when Customizer is used.
+
+Literally, being a 'remix', users should give credits to the sourced works. Otherwise, you are ripping off someone's work, properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist).
+
+Should you be doing all the hard works of developer--to compile the source code, do full rebranding of your own, troubleshoot and fixing bugs on your own and getting an official recognition--then, congrats: you can finally call your work as 'distro'.
+
 ---
 
 `[1]` deliberately written by [@clearkimura](https://github.com/clearkimura), after googling hours on the Web to look for a proper 'remix' definition that relates to Linux software (whose 'remix' definition for artistic works is similar but not defined in software perspective).
