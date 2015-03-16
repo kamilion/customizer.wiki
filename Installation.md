@@ -14,6 +14,13 @@ sudo make install
 
 ####Install via `make install`
 
+```
+wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
+tar zxvf master.tar.gz
+cd Customizer-master
+make && sudo make install
+```
+
 ####Install from PPA
 
 The PPA method is included for reference. This method may be used as last resort, but users might be disappointed because the package is 3.2 release which is outdated.
