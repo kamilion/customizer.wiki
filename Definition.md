@@ -2,6 +2,8 @@
 
 This may be the first concise reading `[1]` following release of the official guide `[2]`, to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
 
+For any work that user had modified and rebuilded into a new ISO image file, the term 'distro' or 'distribution' is a misnomer, because branding or artworks were not removed from the source.
+
 Therefore, users should know when to call 'distro' and otherwise 'remix'.
 
 ####Distro
