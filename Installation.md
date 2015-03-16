@@ -2,6 +2,12 @@
 
 The recommended installation method has been explained in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide). But if the method somehow didn't work, if you want to work *without* package manager support, reduce dependencies and installation size, then this page may be useful.
 
+####Install dependencies
+
+```
+sudo apt-get install make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu
+```
+
 ####Install via `git`
 
 ```
