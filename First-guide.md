@@ -18,7 +18,7 @@ Explain for Customizer issues and what can't be asked here...
 
 ####4. How to install Customizer
 
-Users shall do two things in order: install the dependencies, then download and install Customizer from **master** branch. The included `--no-install-recommends` option will omit additional packages, thus significantly reduces download size.
+Users shall do two things in order: install the dependencies, then download and install Customizer from **master** branch. The included `--no-install-recommends` option will omit additional packages thus, significantly reduces download size.
 
 * Install dependencies
 
@@ -35,6 +35,8 @@ Users shall do two things in order: install the dependencies, then download and 
    make deb
    sudo dpkg -i *.deb
    ```
+
+The recommended method above has been tested and install was successful on 12.04 and 14.04 host systems, so most likely will work for any users. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
 ####5. How to run and configure Customizer
 
