@@ -23,4 +23,12 @@ make && sudo make install
 
 ####Install from PPA
 
-The PPA method is included for reference. This method may be used as last resort, but users might be disappointed because the package is 3.2 release which is outdated.
+```
+sudo add-apt-repository ppa:customizer-dev-team/stable
+sudo apt-get update
+sudo apt-get install customizer
+```
+
+**IMPORTANT** To install on 12.10 and 13.10, replace the PPA path with `ppa:customizer-dev-team/devel` after the `add-apt-repository` command in the first line.
+
+**BE CAREFUL** The PPA method is included for reference. This method may be used as last resort, but users might be disappointed because the provided packages are 3.2 releases--means outdated.
