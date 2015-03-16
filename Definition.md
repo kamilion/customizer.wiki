@@ -16,7 +16,7 @@ Example distro: Ubuntu, Linux Mint, Debian, etc.
 
 What isn't distro actually called 'remix'. When someone builds another system based on existing Linux operating system, this is no longer be called distro but has become a remix.
 
-In other case, when a new system is being developed with existing repositories containing packages and developed without permission `[5]`, this is also likely called remix.
+In other case, when a new system is being developed with existing repositories containing packages and developed without permission `[5]`, this is also likely called remix. You may create a remix without asking, as [most OSS licenses allow so](http://choosealicense.com/licenses/).
 
 When a remix complies to some guidelines prepared by particular community or organization, it is called '[spins](http://spins.fedoraproject.org/)'--coined by [Fedora SIG](https://fedoraproject.org/wiki/Spins_SIG?rd=SIGs/Spins). It is still called remix when spins is prior to submission `[6]` or remained not affiliated with the project `[7]`.
 
@@ -28,7 +28,7 @@ Example spins: Fedora Security Spins, etc.
 
 Users shall acknowledge that "what Customizer creates is a 'remix', not distribution", as the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) had noted. At least, when Customizer is used.
 
-Literally, being a 'remix', users should give credits to the sourced works. Otherwise, you are ripping off someone's work, properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist).
+Literally, being a 'remix', users should give credits to the sourced works. Otherwise, you are ripping off someone's work, properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist). The credit is noteworthy, especially when the remix would be distributed to the public.
 
 Should you be doing all the hard works of developer--to compile the source code, do full rebranding of your own, troubleshoot and fixing bugs on your own and getting an official recognition--then, congrats: you can finally call your work as 'distro'.
 
