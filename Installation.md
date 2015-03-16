@@ -1,0 +1,1 @@
+####Alternate methods to install Customizer for power users.
