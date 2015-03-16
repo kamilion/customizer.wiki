@@ -6,9 +6,7 @@
 
 ####1. What is Customizer (and what isn't)
 
-Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint (but it isn't able to build from *other* than Ubuntu and its derivatives, likewise Debian).
-
-Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
+Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint (but it isn't able to build from *other* than Ubuntu and its derivatives, likewise Debian). Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
 
 ####2. Who should use
 
@@ -20,7 +18,23 @@ Explain for Customizer issues and what can't be asked here...
 
 ####4. How to install Customizer
 
-Show how to install using recommended method via make deb, as noted in issue #86; need to include other dependencies as noted in issue #85 and such...
+Users shall do two things in order: install the dependencies, then download and install Customizer from **master** branch. The included `--no-install-recommends` option will omit additional packages, thus significantly reduces download size.
+
+* Install dependencies
+
+   ```
+   sudo apt-get install build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
+   ```
+
+* Download and install Customizer from **master** branch
+
+   ```
+   wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
+   tar zxvf master.tar.gz
+   cd Customizer-master
+   make deb
+   sudo dpkg -i *.deb
+   ```
 
 ####5. How to run and configure Customizer
 
