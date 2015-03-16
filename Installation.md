@@ -4,6 +4,14 @@ The recommended installation method has been explained in the [first guide](http
 
 ####Install via `git`
 
+```
+git clone --depth=1 https://github.com/clearkimura/Customizer
+make ELEVATOR=pkexec
+sudo make install
+```
+
+**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
+
 ####Install via `make install`
 
 ####Install from PPA
