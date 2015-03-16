@@ -37,4 +37,4 @@ sudo apt-get install customizer
 
 **IMPORTANT** To install on 12.10 and 13.10, replace the PPA path with `ppa:customizer-dev-team/devel` after the `add-apt-repository` command in the first line.
 
-**BE CAREFUL** The PPA method is included for reference. This method may be used as last resort, but users might be disappointed because the provided packages are 3.2 releases--means outdated.
+**BE CAREFUL** The PPA method is included for reference. This method may be used as last resort, but the provided packages are 3.2 releases--means outdated.
