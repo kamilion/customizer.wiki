@@ -4,17 +4,21 @@
 
 > **MEMO** Reviving idea of "A first guide to Customizer", as brought up in E-mail during late-2012. Adapting concept from legacy user guide (quick guides) and selective contents from FAQ page (and unclutter FAQ itself).
 
-####1. What is Customizer (and what isn't)
+####1. What is Customizer and what isn't
 
-Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint (but it isn't able to build from non-Ubuntu based, likewise Debian). Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
+* Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint.
 
-####2. Who can use and ask help (and who can't)
+* But it isn't able to build from non-Ubuntu based, likewise Debian.
 
-Explain based on official user guide (legacy), and explain for Customizer issues and what can't be asked here...
+* Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
+
+####2. Who can use, ask help and why can't
+
+* Explain based on official user guide (legacy), and explain for Customizer issues and what can't be asked here...
 
 ####3. Which host system and ISO images are supported
 
-Explain the requirements.
+* Explain the requirements.
 
 ####4. How to install Customizer
 
@@ -39,7 +43,7 @@ Explain the requirements.
 
 ####5. How to run and configure Customizer
 
-Show for two cases: CLI and GUI.
+* Show for two cases: CLI and GUI.
 
 ...
 
