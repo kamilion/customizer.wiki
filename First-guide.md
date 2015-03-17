@@ -14,11 +14,11 @@
 
 ####2. Who can use, ask help and why can't
 
-* Explain based on official user guide (legacy), and explain for Customizer issues and what can't be asked here...
+* TODO: Explain based on official user guide (legacy), and explain for Customizer issues and what can't be asked here...
 
 ####3. Which host system and ISO images are supported
 
-* Explain the requirements.
+* TODO: Explain the requirements.
 
 ####4. How to install Customizer
 
@@ -43,8 +43,4 @@
 
 ####5. How to run and configure Customizer
 
-* Show for two cases: CLI and GUI.
-
-...
-
-#####This page is work in progress.
+* TODO: Show for two cases: CLI and GUI.
