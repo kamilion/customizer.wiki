@@ -5,7 +5,7 @@ The recommended installation method has been explained in the [first guide](http
 ####Install dependencies
 
 ```
-sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu qt4-dev-tools qt4-linguist-tools
+sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu
 ```
 
 **OPTIONAL** Include `--no-install-recommends` at the end of command above to install these dependencies without additional packages.
@@ -26,7 +26,9 @@ sudo make install
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
 tar zxvf master.tar.gz
 cd Customizer-master
-make && sudo make install
+sudo make LRELEASE=true
+sudo touch tr/fake.qm
+sudo make install
 ```
 
 ####Install from PPA
