@@ -6,7 +6,7 @@
 
 ####1. What is Customizer (and what isn't)
 
-Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint (but it isn't able to build from *other* than Ubuntu and its derivatives, likewise Debian). Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
+Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint (but it isn't able to build from non-Ubuntu based, likewise Debian). Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
 
 ####2. Who can use and ask help (and who can't)
 
