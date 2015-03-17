@@ -10,16 +10,6 @@ sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 py
 
 **OPTIONAL** Include `--no-install-recommends` at the end of command above to install these dependencies without additional packages.
 
-####Install via `git`
-
-```
-git clone --depth=1 https://github.com/clearkimura/Customizer
-make ELEVATOR=pkexec
-sudo make install
-```
-
-**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
-
 ####Install via `make install`
 
 ```
@@ -30,6 +20,18 @@ sudo make LRELEASE=true
 sudo touch tr/fake.qm
 sudo make install
 ```
+
+####Install via `git`
+
+```
+git clone --depth=1 https://github.com/clearkimura/Customizer
+make ELEVATOR=pkexec
+sudo make install
+```
+
+**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
+
+**REMARKS** If installation fails, run the last three lines of `sudo [...]` commands in earlier method.
 
 ####Install from PPA
 
