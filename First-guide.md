@@ -43,4 +43,20 @@
 
 ####5. How to run and configure Customizer
 
-* TODO: Show for two cases: CLI and GUI.
+* Run the command-line interface (CLI) from Terminal
+
+  ```
+  sudo customizer -h
+  ```
+
+* Run the graphical user interface (GUI) from Terminal
+
+  ```
+  sudo customizer-gui
+  ```
+
+* For alternate methods, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice. This method varies according to your Desktop Environment, which is why not shown here.
+
+* For basic configuration, edit `/etc/customizer.conf` file using Text Editor of your choice. This file contains settings which can be configured directly from the graphical user interface (GUI), in the **Settings** tab.
+
+* For additional option, edit `/usr/share/customizer/exclude.list` file.
