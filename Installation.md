@@ -5,7 +5,7 @@ The recommended installation method has been explained in the [first guide](http
 ####Install dependencies
 
 ```
-sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu
+sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu qt4-dev-tools qt4-linguist-tools
 ```
 
 **OPTIONAL** Include `--no-install-recommends` at the end of command above to install these dependencies without additional packages.
