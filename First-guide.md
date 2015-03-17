@@ -18,25 +18,24 @@ Explain the requirements.
 
 ####4. How to install Customizer
 
-Users shall do two things in order: install the dependencies, then download and install Customizer from **master** branch. The included `--no-install-recommends` option will omit additional packages thus, significantly reduces download size.
-
-* Install dependencies
+* First, install optimal dependencies
 
    ```
    sudo apt-get install build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
    ```
 
-* Download and install Customizer from **master** branch
+* Second, download latest release from **master** branch and install via `dpkg`
 
    ```
    wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
    tar zxvf master.tar.gz
    cd Customizer-master
    make deb
+   cd
    sudo dpkg -i *.deb
    ```
 
-For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+* For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
 ####5. How to run and configure Customizer
 
