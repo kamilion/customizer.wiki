@@ -36,7 +36,7 @@ Users shall do two things in order: install the dependencies, then download and 
    sudo dpkg -i *.deb
    ```
 
-The recommended method above has been tested and install was successful on 12.04 and 14.04 host systems, so most likely will work for any users. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
 ####5. How to run and configure Customizer
 
