@@ -1,6 +1,6 @@
 ### Frequently Asked Questions
 
-##### TODO: This page requires major clean up.
+####This page is undergoing major clean up. If you are looking for installation methods, please refer to the recently updated [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).
 
 ***
 ### What can Customizer do?
