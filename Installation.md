@@ -2,7 +2,7 @@
 
 The recommended installation method has been explained in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide). But if the method somehow didn't work, if you want to work *without* package manager support, or if you disagree with the earlier method, then this page may be useful.
 
-####Install minimum dependencies
+####Install minimal dependencies
 
 ```
 sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu
