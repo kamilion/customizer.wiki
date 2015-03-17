@@ -35,7 +35,7 @@ sudo make install
 
 **IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
 
-**REMARKS** If installation fails, run the last three lines of `sudo [...]` commands in earlier method.
+**REMARKS** If installation fails, run the last three lines of `sudo [...]` commands in earlier method. More details refer to [issue #85](https://github.com/clearkimura/Customizer/issues/85).
 
 ---
 
