@@ -21,22 +21,6 @@ Notably, Customizer has been tested well on the following host system:
 * Xubuntu 14.04 (Trusty), 32-bit and 64-bit
 * Entropy GNU/Linux, 32-bit and 64-bit
 
-### How can I install and run Customizer?
-
-You can download and install Customizer using the commands below in the Terminal.
-
-    git clone --depth=1 https://github.com/clearkimura/Customizer
-    make ELEVATOR=pkexec
-    sudo make install
-
-**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
-
-Finally, the Graphical User Interface (GUI) will be accessible from your applications menu. Else, you can run the Command-line Interface (CLI) version using the following command:
-
-    sudo customizer -h
-
-**NOTE** If you wish to install older release 3.2.3, it is still available from **gambas3** branch. You can either use `git` command or you may [download this script](https://dl.dropboxusercontent.com/u/54183088/install.sh) and run the script to install via Terminal.
-
 ***
 ### What ISO images are supported by Customizer?
 
