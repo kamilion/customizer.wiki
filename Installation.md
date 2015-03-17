@@ -39,6 +39,18 @@ sudo make install
 
 ---
 
+####Install using script
+
+```
+wget https://dl.dropboxusercontent.com/u/54183088/install.sh
+chmod +x install.sh
+sudo ./install.sh -b gambas3 -i
+```
+
+**BE CAREFUL** The using script method is included for reference. This method may be used to install 3.2.3 release from **gambas3** branch--means outdated.
+
+---
+
 ####Install from PPA
 
 ```
