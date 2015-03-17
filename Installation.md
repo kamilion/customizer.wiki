@@ -28,6 +28,7 @@ sudo make install
 ####Install via `git`
 
 ```
+sudo apt-get install git
 git clone --depth=1 https://github.com/clearkimura/Customizer
 make ELEVATOR=pkexec
 sudo make install
