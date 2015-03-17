@@ -2,13 +2,15 @@
 
 The recommended installation method has been explained in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide). But if the method somehow didn't work, if you want to work *without* package manager support, or if you disagree with the earlier method, then this page may be useful.
 
-####Install dependencies
+####Install minimum dependencies
 
 ```
 sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu
 ```
 
 **OPTIONAL** Include `--no-install-recommends` at the end of command above to install these dependencies without additional packages.
+
+---
 
 ####Install via `make install`
 
@@ -21,6 +23,8 @@ sudo touch tr/fake.qm
 sudo make install
 ```
 
+---
+
 ####Install via `git`
 
 ```
@@ -32,6 +36,8 @@ sudo make install
 **IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
 
 **REMARKS** If installation fails, run the last three lines of `sudo [...]` commands in earlier method.
+
+---
 
 ####Install from PPA
 
