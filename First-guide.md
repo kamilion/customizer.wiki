@@ -12,7 +12,11 @@ These are the five essential things that users need to know least, before anythi
 
 ####2. Who can use, ask help and why can't
 
-* TODO: Explain based on official user guide (legacy), and explain for Customizer issues and what can't be asked here...
+* Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use and possibly for distribution when branding is properly removed--Customizer does *not* support full rebranding per se.
+
+* When facing a problem, users may [create a new issue](https://github.com/clearkimura/Customizer/issues/new) to ask help, given the log output and description of problem are properly explained. Else, you might not be helped by anyone when information is too little.
+
+* Remastering process mostly based on users' initiatives, and Customizer is merely a tool to make the remastering easier for users, without going through [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) on own.
 
 ####3. Which host system and ISO images are supported
 
