@@ -1,5 +1,10 @@
 ####Users should read this before creating a new issue.
 
+There are two sections on this page, **For end users** and **For developers and contributors**. But if you want to skip the steps and just want hints to create a new issue, check out the good examples below.
+
+* TODO: Example of issues with good explanations.
+
+***
 ####For end users
 
 #####1. Check for open issues
@@ -24,10 +29,11 @@
 
 * Screenshots could be helpful to support text if available.
 
-* TODO: Example of issues with good explanations.
-
 #####4. Submit the issue and follow up
 
 * Click on **Submit new issue** button.
 
 * Do follow up the issue you had submitted. The submitted issue may remain open or closed, depending on how much information is provided in step 3 above.
+
+***
+####For developers and contributors
