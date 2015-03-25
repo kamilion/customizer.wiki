@@ -1,6 +1,6 @@
 ####Alternate methods to install Customizer for power users.
 
-The recommended installation method has been explained in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide). But if the method somehow didn't work, if you want to work *without* package manager support, or if you disagree with the earlier method, then this page may be useful.
+The recommended installation method has been explained in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide#4-how-to-install-customizer). But if the method somehow didn't work, if you want to work *without* package manager support, or if you disagree with the earlier method, then this page may be useful.
 
 * For users whom want to install latest release using alternate method, you must first follow **Install minimal dependencies**, then only follow instructions under **Install via `make install`** or **Install via `git`**.
 
