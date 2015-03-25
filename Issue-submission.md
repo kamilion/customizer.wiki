@@ -20,7 +20,9 @@
 
 * Fill in the "Title" text field, which is usually short summary of your issue.
 
-* Fill in the "Leave a comment" text area, which is the details of your issue including log output and steps to reproduce. Screenshots are optional but may be helpful to understand if available.
+* Fill in the "Leave a comment" text area, which is the details of your issue including log output and steps to reproduce.
+
+* Screenshots could be helpful to support text if available.
 
 * TODO: Example of issues with good explanations.
 
