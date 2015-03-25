@@ -11,7 +11,7 @@
 * [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals)
 
 ##### Community and support
-* [Issue submission guide](https://github.com/clearkimura/Customizer/issues/50)
+* [Issue submission](https://github.com/clearkimura/Customizer/wiki/Issue-submission)
 * [User feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform)
 
 ##### Not found? See [archive](https://github.com/clearkimura/Customizer/wiki/Archive)
