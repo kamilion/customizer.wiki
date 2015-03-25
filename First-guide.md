@@ -1,8 +1,6 @@
 ####Users must read this before using Customizer.
 
-> Should replace **MEMO** with introductory text here, the purpose of this page.
-
-> **MEMO** Reviving idea of "A first guide to Customizer", as brought up in E-mail during late-2012. Adapting concept from legacy user guide (quick guides) and selective contents from FAQ page (and unclutter FAQ itself).
+These are the five essential things that users need to know least, before anything. This page aims to be comprehensive while explaining just the basics. Supporting text may be found in separate page as link.
 
 ####1. What is Customizer and what isn't
 
