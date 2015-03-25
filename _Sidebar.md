@@ -10,7 +10,7 @@
 * [Changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
 * [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals)
 
-##### Community feedback
+##### Community and support
 * [Issue submission guide](https://github.com/clearkimura/Customizer/issues/50)
 * [User feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform)
 
