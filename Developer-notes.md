@@ -14,3 +14,7 @@ Do you have interest to further develop Customizer, but you don't know where to 
 ####Trivial matters
 
 * Look up issues with ["Feature request" label](https://github.com/clearkimura/Customizer/labels/Feature%20request).
+
+####Historical reviews
+
+* TODO: Tell the stories of changes made since 3.x releases, so that future developer won't repeat the history or same mistake again!
