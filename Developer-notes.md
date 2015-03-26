@@ -8,6 +8,9 @@ Do you have interest to further develop Customizer, but you don't know where to 
 
 ####Improvements
 
+* Look up issues with ["Pending" label](https://github.com/clearkimura/Customizer/labels/Pending), which requires further investigation and come up with proper solution.
+* Look up issues with ["Official" label](https://github.com/clearkimura/Customizer/labels/Official), which may be limitation of existing build. Therefore, less priority compared to "Pending".
+
 ####Trivial matters
 
 * Look up issues with ["Feature request" label](https://github.com/clearkimura/Customizer/labels/Feature%20request).
