@@ -1,6 +1,6 @@
 ####Users should read this before creating a new issue.
 
-There are two sections on this page, **For end users** and **For developers and contributors**. But if you want to skip the steps and just want hints to create a new issue, check out the good examples below.
+There are two sections on this page, **For end users** and **For developers and contributors**. But if you see these steps as obvious and just want hints to create a new issue, check out the good examples below.
 
 * TODO: Example of issues with good explanations.
 
@@ -27,7 +27,7 @@ There are two sections on this page, **For end users** and **For developers and 
 
 * Fill in the "Leave a comment" text area, which is the details of your issue including log output and steps to reproduce.
 
-* Screenshots could be helpful to support text if available.
+* Screenshots could be helpful to support text, if available.
 
 #####4. Submit the issue and follow up
 
@@ -40,17 +40,19 @@ There are two sections on this page, **For end users** and **For developers and 
 
 #####A. Identify known issues
 
-* The known issues refer to issues that have been discovered by users, developers or contributors and have been identified by Customizer Development Team and/or someone on behalf.
+* The known issues refer to issues that have been discovered by users, developers or contributors and have been verified by Customizer Development Team and/or someone on behalf.
 
 * For any known issues, the following criteria applies:
 
-  1. The issue still affects latest release of Customizer
+  1. The issue still affects latest release of Customizer at that time
 
   2. The environment and/or factors that can reproduce the issue are well known
 
   3. Based on criterion ii., Customizer Development Team and/or someone is able to reproduce the issue
 
-* When all three criteria above are satisfied, it can be filed as an official issue by applying the "Official" label to any existing issue. These issues can be easily found by [the label itself](https://github.com/clearkimura/Customizer/labels/Official).
+* When all three criteria above are satisfied, it can be filed as an official issue by applying the "Official" label to any existing issue that is open at the time of filing. Issues which are already closed because it became irrelevant can be ignored.
+
+* These known issues can be easily found by [the label itself](https://github.com/clearkimura/Customizer/labels/Official).
 
 #####B. Documentation of known issues
 
@@ -58,21 +60,21 @@ There are two sections on this page, **For end users** and **For developers and 
 
    ````
    ISSUE-YYYY-NNN (OPTIONAL TITLE)
-    in which,
-       YYYY is a four-digit year
-       NNN is a three-digit issue number registered for that year, with leading zeros
-    and
-       OPTIONAL TITLE is the short description for the issue, to be readable.
    ````
-  - For example, there are six issues identified in 2011, so the registered issue numbers are ISSUE-2011-001 .. ISSUE-2011-006.
+
+  - YYYY is a four-digit year
+  - NNN is a three-digit issue number registered for that year, with leading zeros
+  - OPTIONAL TITLE is the short description for the issue, to be readable.
+
+* For example, there are six issues identified in 2011, so the known issue will be numbered as ISSUE-2011-001, ISSUE-2011-002... ISSUE-2011-006.
 
 * For each known issue, the following format may be applied:
  
   - **Issue name** (follow format as explained above)
   - **Summary** (short description of issue)
   - **Environment** (operating system, applications affected)
-  - **Description** (long description of issue)
-  - **Workaround** (temporal cure or clever tricks with limitations, but doesn't solve the issue)
-  - **Solution** (permanent cure that solves the issue)
+  - **Description** (long description of issue, including steps to reproduce the issue)
+  - **Workaround** (temporal cure or clever tricks with limitations, but doesn't solve the issue; effective only at a time because issue can reoccur)
+  - **Solution** (permanent cure that prevents or solves the issue)
 
-* Above all, these are part of standards which have been included in the official user guide since 2012. It is important to note that these are used for documentation purpose (user guide or such) and *not* applicable to issues on GitHub.
+* This section B. is part of standards which have been included in the official user guide since 2012. It is important to note that this section is used for documentation purpose (user guide or such) and *not* directly applicable to issues on GitHub.
