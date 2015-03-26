@@ -63,9 +63,6 @@ These are the five essential things that users need to know least, before anythi
 
 * For additional option, edit `/usr/share/customizer/exclude.list` file.
 
-#### 6. Basic workflow
+#### Ready for remastering?
 
-1. Download an [Ubuntu Image](http://cdimage.ubuntu.com/ubuntu/releases/).
-- Customize your image using Customizer. Eg. use the Customizer terminal to install/remove packages.
-- Choose `rebuild` if you want to update and overwrite the *.iso file or choose `extract` if you want to generate a new one.
-- Use Ubuntus `Startup Disk Creator` to create your bootable USB-stick.
+For basic workflow using Customizer and generic help, visit [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
