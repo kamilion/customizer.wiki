@@ -2,6 +2,13 @@
 
 Customizer looks and features may have changed following its first release in 2010. Even after rewritten in Python for recent release, Customizer core features remain the same. Do spend some time with these learning materials.
 
+#### Basic workflow using Customizer
+
+1. Download an [Ubuntu Image](http://cdimage.ubuntu.com/ubuntu/releases/).
+2. Customize your image using Customizer. Eg. use the Customizer terminal to install/remove packages.
+3. Choose `rebuild` if you want to update and overwrite the *.iso file or choose `extract` if you want to generate a new one.
+4. Use Ubuntus `Startup Disk Creator` to create your bootable USB-stick.
+
 #### Customizer 3.1 in action
 
 * [Download HD video](http://dl.dropbox.com/u/54183088/out-4.ogv) (14:05 mins, 1280x1024 pixels, Theora, 103.5 MB)
