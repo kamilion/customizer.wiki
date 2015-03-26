@@ -9,3 +9,5 @@ Do you have interest to further develop Customizer, but you don't know where to 
 ####Improvements
 
 ####Trivial matters
+
+* Look up issues with ["Feature request" label](https://github.com/clearkimura/Customizer/labels/Feature%20request).
