@@ -1,8 +1,8 @@
-####Users must read this before using Customizer.
+#### Users must read this before using Customizer.
 
 These are the five essential things that users need to know least, before anything. This page aims to be comprehensive while explaining just the basics. Supporting text may be found in separate page as link.
 
-####1. What is Customizer and what isn't
+#### 1. What is Customizer and what isn't
 
 * Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint.
 
@@ -10,7 +10,7 @@ These are the five essential things that users need to know least, before anythi
 
 * Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
 
-####2. Who can use, ask help and why can't
+#### 2. Who can use, ask help and why can't
 
 * Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use and possibly for distribution when branding is properly removed--Customizer does *not* support full rebranding per se.
 
@@ -18,11 +18,11 @@ These are the five essential things that users need to know least, before anythi
 
 * Remastering itself depends on users' initiatives. Customizer is merely a tool to make the remastering process easier, without going through [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by users themselves.
 
-####3. Which host system and ISO images are supported
+#### 3. Which host system and ISO images are supported
 
 * TODO: Explain the requirements.
 
-####4. How to install Customizer
+#### 4. How to install Customizer
 
 * First, install optimal dependencies
 
@@ -43,7 +43,7 @@ These are the five essential things that users need to know least, before anythi
 
 * For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
-####5. How to run and configure Customizer
+#### 5. How to run and configure Customizer
 
 * Run the command-line interface (CLI) from Terminal
 
@@ -62,3 +62,10 @@ These are the five essential things that users need to know least, before anythi
 * For basic configuration, edit `/etc/customizer.conf` file using Text Editor of your choice. This file contains settings which can be configured directly from the graphical user interface (GUI), in the **Settings** tab.
 
 * For additional option, edit `/usr/share/customizer/exclude.list` file.
+
+#### 6. Basic workflow
+
+1. Download an [Ubuntu Image](http://cdimage.ubuntu.com/ubuntu/releases/).
+- Customize your image using Customizer. Eg. use the Customizer terminal to install/remove packages.
+- Choose `rebuild` if you want to update and overwrite the *.iso file or choose `extract` if you want to generate a new one.
+- Use Ubuntus `Startup Disk Creator` to create your bootable USB-stick.
