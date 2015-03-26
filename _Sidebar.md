@@ -8,6 +8,7 @@
 
 ##### Documentation
 * [Changes log](https://github.com/fluxer/Customizer/wiki/Changes-log)
+* [Developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes)
 * [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals)
 
 ##### Community and support
