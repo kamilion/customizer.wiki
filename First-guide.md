@@ -16,7 +16,7 @@ These are the five essential things that users need to know least, before anythi
 
 * When facing a problem, users may [wish to submit issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission) to ask help, given the log output and description of problem are properly explained. Else, you might not be helped by anyone when information is too little.
 
-* Remastering itself depends on users' initiatives while Customizer is merely a tool to make the remastering process easier for users, without going through [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
+* Remastering itself depends on users' initiatives. Customizer is merely a tool to make the remastering process easier, without going through [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by users themselves.
 
 ####3. Which host system and ISO images are supported
 
