@@ -18,7 +18,7 @@ Customizer looks and features may have changed following its first release in 20
 
 * How to create a [minimalist ISO](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO)
 * [This comment under issue #76](https://github.com/clearkimura/Customizer/issues/76#issuecomment-56266140) explained how to fix `memtest` feature which is broken in Ubuntu Mini Remix 14.04 32-bit ISO.
-* [This comment under issue #75](https://github.com/clearkimura/Customizer/issues/75#issuecomment-54748583) reminded to run `update-grub` command whenever kernel is removed.
+* [This comment under issue #75](https://github.com/clearkimura/Customizer/issues/75#issuecomment-54748583) reminded to run `update-grub` command whenever kernel is removed from remix ISO.
 * [This comment under issue #47](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400) explained how a Debian package could be installed without using `Install DEB` feature in Customizer.
 * [This comment under issue #45](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205) explained workaround to fix newline in `/etc/casper.conf`. Valid for 3.2 releases.
 * [This comment under issue #38](https://github.com/clearkimura/Customizer/issues/38#issuecomment-30726752) suggested alternative methods to work on two remix projects at same time.
