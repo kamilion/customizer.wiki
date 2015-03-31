@@ -6,7 +6,7 @@ There are two sections on this page, **For end users** and **For developers and 
 
 * Simple question raised in [issue #49](https://github.com/clearkimura/Customizer/issues/49) and [issue #77](https://github.com/clearkimura/Customizer/issues/77)
 
-* Detailed problem descriptions with output log in [issue #64](https://github.com/clearkimura/Customizer/issues/64) or with screenshot in [issue #74](https://github.com/clearkimura/Customizer/issues/74)
+* Detailed problem descriptions with output log in [issue #64](https://github.com/clearkimura/Customizer/issues/64) or screenshot in [issue #74](https://github.com/clearkimura/Customizer/issues/74)
 
 ***
 ####For end users
