@@ -20,7 +20,11 @@ These are the five essential things that users need to know least, before anythi
 
 #### 3. Which host system and ISO images are supported
 
-* TODO: Explain the requirements.
+* Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system.
+
+* Supported ISO images are the official Ubuntu and its derivatives' Live CD, of any releases, which has support at present. Recent ISO images may have [compatibility issue](https://github.com/clearkimura/Customizer/issues/76).
+
+* Unsupported ISO images are minimal CD, alternate install CD and Debian releases.
 
 #### 4. How to install Customizer
 
