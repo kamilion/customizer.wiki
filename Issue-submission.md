@@ -77,4 +77,6 @@ There are two sections on this page, **For end users** and **For developers and 
   - **Workaround** (temporal cure or clever tricks with limitations, but doesn't solve the issue; effective only at a time because issue can reoccur)
   - **Solution** (permanent cure that prevents or solves the issue)
 
-* This section B. is part of standards which have been included in the official user guide since 2012. It is important to note that this section is used for documentation purpose (user guide or such) and *not* directly applicable to issues on GitHub.
+* This section B. is part of standards which have been included in the official user guide since 2012. It is important to note that this section is used for documentation purpose (user guide or such) and *not* directly applicable to issues on GitHub `[*]`.
+
+   `[*]` Some earlier issues on GitHub dated February 2014 are following section A. format. This is because these issues had been moved from the official user guide "as it is" at that time. To this date, few may be [remained open and marked as "official"](https://github.com/clearkimura/Customizer/issues?q=label%3AOfficial+is%3Aopen), so you can refer to them as example for section A.
