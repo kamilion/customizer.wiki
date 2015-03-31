@@ -1,6 +1,6 @@
 ####Users should read this before creating a new issue.
 
-There are two sections on this page, **For end users** and **For developers and contributors**. But if you see these steps as obvious and just want hints to create a new issue, check out the good examples below.
+There are two sections on this page, **For end users** and **For developers and contributors**. If the steps are troublesome, check out some good examples below.
 
 * Simple problem descriptions in [issue #3](https://github.com/clearkimura/Customizer/issues/3), [issue 11](https://github.com/clearkimura/Customizer/issues/11) and [issue #33](https://github.com/clearkimura/Customizer/issues/33)
 
