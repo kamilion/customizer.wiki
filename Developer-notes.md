@@ -15,8 +15,9 @@ Do you have interest to further develop Customizer, but you don't know where to 
 
 * Look up issues with ["Feature request" label](https://github.com/clearkimura/Customizer/labels/Feature%20request).
 
+***
+If you ever thought of developing all over from start for some reasons, you should read the **Historical reviews** to learn things done in the past and avoid errs in the future.
+
 ####Historical reviews
 
 * Choosing Python over Gambas, with [advantages have been explained](https://github.com/clearkimura/Customizer/wiki/Choosing-Python-over-Gambas).
-
-* TODO: Tell the stories of changes made since 3.x releases, so that future developer won't repeat the history or same mistake again!
