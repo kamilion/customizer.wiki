@@ -23,3 +23,4 @@ Customizer looks and features may have changed following its first release in 20
 * [This comment under issue #45](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205) explained workaround to fix newline in `/etc/casper.conf`. Valid for 3.2 releases.
 * [This comment under issue #38](https://github.com/clearkimura/Customizer/issues/38#issuecomment-30726752) suggested alternative methods to work on two remix projects at same time.
 * [This comment under issue #33](https://github.com/clearkimura/Customizer/issues/33#issuecomment-25294296) explained the changes made in Xephyr session will be copied to the "default" home directory in `$WORKDIR/etc/skel`. Valid for 3.2 releases.
+* [This comment under issue #29](https://github.com/clearkimura/Customizer/issues/29#issuecomment-68185859) explained one of reasons why `ubiquity` installer failed to do installation from Live CD.
