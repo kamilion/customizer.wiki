@@ -1,5 +1,5 @@
 ##### Getting started
-* [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide) *in progress*
+* [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide)
 * [Questions and answers](https://github.com/clearkimura/Customizer/wiki/FAQ)
 
 ##### Showcase
