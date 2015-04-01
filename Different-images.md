@@ -1,0 +1,1 @@
+####Unsupported images are different and doesn't work with Customizer.
