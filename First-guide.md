@@ -12,7 +12,7 @@ These are the five essential things that users need to know least, before anythi
 
 #### 2. Who can use, ask help and why can't
 
-* Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use and possibly for distribution when branding is properly removed--Customizer does *not* support full rebranding per se.
+* Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use and possibly for distribution when branding is properly removed--Customizer does *not* support [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) per se.
 
 * When facing a problem, users may [wish to submit issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission) to ask help, given the log output and description of problem are properly explained. Else, you might not be helped by anyone when information is too little.
 
@@ -20,11 +20,11 @@ These are the five essential things that users need to know least, before anythi
 
 #### 3. Which host system and ISO images are supported
 
-* Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system.
+* Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system. See the [list of well-tested host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems).
 
-* Supported ISO images are the official Ubuntu and its derivatives' Live CD, of any releases, which has support at present. See also [compatibility issue](https://github.com/clearkimura/Customizer/issues/76).
+* Supported ISO images are the official Ubuntu and its derivatives' Live CD, of any releases, which has support at present. See the [list of images](https://github.com/clearkimura/Customizer/wiki/Supported-images) and [issue #76](https://github.com/clearkimura/Customizer/issues/76).
 
-* Unsupported ISO images are minimal CD, alternate install CD and Debian releases.
+* Unsupported ISO images are minimal CD, alternate install CD and Debian releases. See the [difference between these images](https://github.com/clearkimura/Customizer/wiki/Different-images)
 
 #### 4. How to install Customizer
 
