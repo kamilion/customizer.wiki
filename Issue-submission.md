@@ -31,7 +31,11 @@ There are two sections on this page, **For end users** and **For developers and 
 
 * Fill in the "Leave a comment" text area, which is the details of your issue including log output and steps to reproduce.
 
-   **IMPORTANT** To see the output log, you *must* run Customizer from Terminal. Copy and paste the output from Terminal to somewhere like [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/).
+   * To see the output log, you *must* run Customizer from Terminal. Example output log when running Customizer GUI from Terminal is shown in the screenshot below.
+
+   ![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-gui-log-sample.png)
+
+   * The output log from Terminal may be copied and pasted to somewhere like [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/), then provide the link to the pasted log within the text area.
 
 * Screenshots could be helpful to support text, if available.
 
