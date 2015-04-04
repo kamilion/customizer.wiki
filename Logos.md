@@ -4,4 +4,4 @@
 
 * TODO: Upload logo to Customizer repo itself`[*]` and showcase with credits; The logo may be reproduced in SVG image format for better scaling and image quality.
 
-`[*]` Shouldn't be uploaded to CustomizerMedia repo, which has been licensed as CC0, because logo is copyrighted work.
+`[*]` Shouldn't be uploaded to CustomizerMedia repo, which has been licensed as CC0, because logo is someone's work.
