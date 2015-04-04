@@ -1,22 +1,22 @@
-### Frequently Asked Questions
+#### Frequently Asked Questions
 
-####This page is undergoing major clean up. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).
+**This page is undergoing major clean up. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
 
 ***
-### What can Customizer do?
+#### What can Customizer do?
 
 It allows user to build an Ubuntu-based remix. To do this, Customizer needs a supported ISO image file to be extracted and rooted before user can start building. Then, user can customize the extracted image file, configure and rebuild into a new ISO image file.
 
 Peek on features: Customizer can install desktop environment of choice, include [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install standalone DEB and available packages from repository, change Live CD user/host name, preview as Live session and more.
 
 ***
-### How can I report a bug, submit an issue or translation?
+#### How can I report a bug, submit an issue or translation?
 
-#### Bug report
+##### Bug report
 
 To submit a bug report, read this [issue #50](https://github.com/fluxer/Customizer/issues/50) beforehand.
 
-#### Translation
+##### Translation
 
 To submit your translation, you can either do one of the following:
 
@@ -29,7 +29,7 @@ To submit your translation, you can either do one of the following:
 Customizer is available in English by default. If you are a native user of other language and understand English as well, you are free to translate this application to your native language.
 
 ***
-### How can I give feedback, or share my remastering experience using Customizer? Can I view the feedback results from other respondents?
+#### How can I give feedback, or share my remastering experience using Customizer? Can I view the feedback results from other respondents?
 
 You can submit [your feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform). Yes, you can view the results from the same link and choose "No, just view the results" option.
 
@@ -38,7 +38,7 @@ However, the respondents feedback details, such as optional nickname and "Others
 If you have written a review on your blog, you can inform and provide us the permalink to your blog post. We will quote the link in the [Archive page](https://github.com/clearkimura/Customizer/wiki/Archive) of our GitHub Wiki and list it according to article creation date.
 
 ***
-### There is no place for discussion! Why we don't have any forum?
+#### There is no place for discussion! Why we don't have any forum?
 
 We had a forum, twice. First organized by Customizer Development Team on Sourceforge.net (last activity was late-2011, later entirely taken down), and another time was organized by a contributor at Freeforums.org (early-2014).
 
@@ -47,6 +47,6 @@ But at the end, the forum activity had lessen until there is almost no active pa
 For now, the only place of discussion is [GitHub Issues section](https://github.com/clearkimura/Customizer/issues?state=open) which is limited to issue and bug submission on Customizer.
 
 ***
-### What if I have an enquiry, I found missing information on wiki, etc?
+#### What if I have an enquiry, I found missing information on wiki, etc?
 
 You may submit your enquiry to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
