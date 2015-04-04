@@ -1,4 +1,4 @@
-#### Here lists down relevant resources for all releases of Customizer.
+#### List of relevant resources for all releases of Customizer.
 
 #### 4.1 releases on press
 
