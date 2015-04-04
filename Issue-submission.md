@@ -31,6 +31,8 @@ There are two sections on this page, **For end users** and **For developers and 
 
 * Fill in the "Leave a comment" text area, which is the details of your issue including log output and steps to reproduce.
 
+   **IMPORTANT** To see the output log, you *must* run Customizer from Terminal. Copy and paste the output from Terminal to somewhere like [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/).
+
 * Screenshots could be helpful to support text, if available.
 
 #####4. Submit the issue and follow up
