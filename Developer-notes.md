@@ -4,7 +4,7 @@ Do you have interest to further develop Customizer, but you don't know where to 
 
 ####Basics first
 
-* Installation via `make` for 4.1 releases from the **master** branch based on Python2, using "injection" method has been noted in [this comment under issue #89](https://github.com/clearkimura/Customizer/issues/89#issuecomment-84138964).
+* Installation via `make` for 4.1 releases from the **master** branch based on Python2, using ["injection" method has been noted](https://github.com/clearkimura/Customizer/issues/89#issuecomment-84138964).
 
 ####Improvements
 
