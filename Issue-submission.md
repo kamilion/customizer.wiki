@@ -37,7 +37,7 @@ There are two sections on this page, **For end users** and **For developers and 
 
    * The output log from Terminal may be copied and pasted to somewhere like [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/), then provide the link to the pasted log.
 
-* Screenshots could be helpful to support text, if available.
+   * Screenshots could be helpful to describe the issue, if available.
 
 #####4. Submit the issue and follow up
 
