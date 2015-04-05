@@ -1,6 +1,6 @@
 #### Frequently Asked Questions
 
-**This page is undergoing major clean up. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
+**This page is may be updated from time to time. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
 
 ***
 #### What can Customizer do?
