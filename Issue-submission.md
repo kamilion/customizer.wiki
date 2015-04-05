@@ -19,6 +19,8 @@ There are two sections on this page, **For end users** and **For developers and 
 
 * If similar issues are nowhere found, then you should create a new issue.
 
+   ![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/issues-filter-new-labeled.png)
+
 #####2. Create a new issue
 
 * On the same page, there is a **New issue** button around top-right area.
