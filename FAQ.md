@@ -14,7 +14,7 @@ Peek on features: Customizer can install desktop environment of choice, include 
 
 ##### Bug report
 
-To submit a bug report, read this [issue #50](https://github.com/fluxer/Customizer/issues/50) beforehand.
+To submit a bug report, read this [guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) beforehand.
 
 ##### Translation
 
