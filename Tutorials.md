@@ -19,7 +19,7 @@ Customizer looks and features may have changed following its first release in 20
 * How to create a [minimalist ISO](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO)
 * Ubuntu Mini Remix 14.04 32-bit ISO has some broken features; The `integrity-check` has no workaround yet, but `memtest` [can be fixed](https://github.com/clearkimura/Customizer/issues/76#issuecomment-56266140).
 * Whenever kernel is updated and older one is removed, make sure `update-grub` command is run, [otherwise cannot login into Live CD](https://github.com/clearkimura/Customizer/issues/75#issuecomment-54748583).
-* Without using `Install DEB` feature in Customizer, a Debian package could still be installed [by using `gdebi` via `/tmp` directory](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400).
+* Without using `Install DEB` feature in Customizer, a Debian package could still be installed [by using `gdebi` this way](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400).
 * The newline in `/etc/casper.conf` [has a workaround](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205). Valid for 3.2 releases.
 * Working on two remix projects at same time with suggested [alternative methods](https://github.com/clearkimura/Customizer/issues/38#issuecomment-30726752).
 * Changes made in Xephyr session will be copied to the "default" home directory in `$WORKDIR/etc/skel` [has been demystified](https://github.com/clearkimura/Customizer/issues/33#issuecomment-25294296). Valid for 3.2 releases.
