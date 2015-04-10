@@ -12,8 +12,8 @@ Do you have interest to further develop Customizer, but you don't know where to 
 
 #### Miscellaneous
 
-1. Issues with [Pending](https://github.com/clearkimura/Customizer/labels/Pending) label, which requires further investigation and come up with proper solution.
-2. Issues with [Official](https://github.com/clearkimura/Customizer/labels/Official) label, which may be limitation of existing build. Therefore, less priority compared to "Pending".
+1. Issues with [Pending](https://github.com/clearkimura/Customizer/labels/Pending) label, which requires investigation and proper solution.
+2. Issues with [Official](https://github.com/clearkimura/Customizer/labels/Official) label, which may be limitation of existing build.
 3. Issues with [Feature request](https://github.com/clearkimura/Customizer/labels/Feature%20request) label.
 
 ***
