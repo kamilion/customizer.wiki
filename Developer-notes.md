@@ -9,12 +9,12 @@ Do you have interest to further develop Customizer, but you don't know where to 
 #### Improvements
 
 * Upgrading [doesn't work well](https://github.com/clearkimura/Customizer/issues/87#issuecomment-78055486) with some packages, such as [`libpam-systemd`](https://github.com/clearkimura/Customizer/issues/63#issuecomment-54348862) and [other packages](https://github.com/clearkimura/Customizer/issues/66). For now, it has been [somewhat fixed](https://github.com/clearkimura/Customizer/commit/48e7dfd22d87b09ca4d53fd9bf8c5844f7b98f48).
-* Look up issues with ["Pending" label](https://github.com/clearkimura/Customizer/labels/Pending), which requires further investigation and come up with proper solution.
-* Look up issues with ["Official" label](https://github.com/clearkimura/Customizer/labels/Official), which may be limitation of existing build. Therefore, less priority compared to "Pending".
 
-#### Trivial matters
+#### Miscellaneous
 
-* Look up issues with ["Feature request" label](https://github.com/clearkimura/Customizer/labels/Feature%20request).
+1. Issues with [Pending](https://github.com/clearkimura/Customizer/labels/Pending) label, which requires further investigation and come up with proper solution.
+2. Issues with [Official](https://github.com/clearkimura/Customizer/labels/Official) label, which may be limitation of existing build. Therefore, less priority compared to "Pending".
+3. Issues with [Feature request](https://github.com/clearkimura/Customizer/labels/Feature%20request) label.
 
 ***
 If you ever thought of developing all over from start for some reasons, you should read the **Historical reviews** to learn things done in the past and avoid errs in the future.
