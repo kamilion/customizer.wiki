@@ -11,7 +11,7 @@ There are two sections on this page, **For end users** and **For developers and 
 ***
 #### For end users
 
-Before dealing with issues, are you making any of these [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes)? If you aren't, then proceed.
+Before dealing with issues, are you making any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes)? If you aren't, then proceed.
 
 ##### 1. Check for open issues
 
