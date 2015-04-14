@@ -1,4 +1,4 @@
-####Users should read this before creating a new issue.
+#### Users should read this before creating a new issue.
 
 There are two sections on this page, **For end users** and **For developers and contributors**. If the steps are troublesome, check out some good examples below.
 
@@ -9,9 +9,11 @@ There are two sections on this page, **For end users** and **For developers and 
 * Detailed problem descriptions with output log in [issue #64](https://github.com/clearkimura/Customizer/issues/64) or screenshot in [issue #74](https://github.com/clearkimura/Customizer/issues/74)
 
 ***
-####For end users
+#### For end users
 
-#####1. Check for open issues
+Before dealing with issues, are you making any of these [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes)? If you aren't, then proceed.
+
+##### 1. Check for open issues
 
 * The open issues are what you would see listed in the [Issues](https://github.com/clearkimura/Customizer/issues) page.
 
@@ -21,13 +23,13 @@ There are two sections on this page, **For end users** and **For developers and 
 
    ![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/issues-filter-new-labeled.png)
 
-#####2. Create a new issue
+##### 2. Create a new issue
 
 * On the same page, there is a **New issue** button around top-right area.
 
 * Click on the button and you will be directed to the "New issue" page.
 
-#####3. Explain the issue
+##### 3. Explain the issue
 
 * Fill in the "Title" text field, which is usually short summary of your issue.
 
@@ -41,16 +43,16 @@ There are two sections on this page, **For end users** and **For developers and 
 
    * Screenshots could be helpful to describe the issue, if available.
 
-#####4. Submit the issue and follow up
+##### 4. Submit the issue and follow up
 
 * Click on **Submit new issue** button.
 
 * Do follow up the issue you had submitted. The submitted issue may remain open or closed, depending on how much information is provided in step 3 above.
 
 ***
-####For developers and contributors
+#### For developers and contributors
 
-#####A. Identify known issues
+##### A. Identify known issues
 
 * The known issues refer to issues that have been discovered by users, developers or contributors and have been verified by Customizer Development Team and/or someone on behalf.
 
@@ -66,7 +68,7 @@ There are two sections on this page, **For end users** and **For developers and 
 
 * These known issues can be easily found by [the label itself](https://github.com/clearkimura/Customizer/labels/Official).
 
-#####B. Documentation of known issues
+##### B. Documentation of known issues
 
 * In cases when the known issues would be included as part of documentation, the known issue may be numbered according to the standard format:
 
