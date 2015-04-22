@@ -47,6 +47,8 @@ These are the five essential things that users need to know least, before anythi
    sudo dpkg -i *.deb
    ```
 
+  > Due to `git` not included in optimal dependencies, you might see several errors when running `make deb` command. Even so, there is no problem for running and using Customizer. This may be amended later.
+
 * For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
 #### 5. How to run and configure Customizer
