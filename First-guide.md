@@ -2,6 +2,8 @@
 
 These are the five essential things that users need to know least, before anything. This page aims to be comprehensive while explaining just the basics. Supporting text may be found in separate page as link.
 
+* TODO: Try to further simplify from "five" to just "three" essential things. First guide should be as easy as 1-2-3. Go easy on users.
+
 #### 1. What is Customizer and what isn't
 
 * Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint.
