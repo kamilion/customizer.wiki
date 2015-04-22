@@ -2,7 +2,9 @@
 
 There wasn't any official resources other than the forum at Sourceforge.net (had been entirely taken down) and some reviews by users on the Web. By late-2011, the first official user guide was finally released to the public. 
 
-#### A new user guide is planned.
+#### A new user guide is not written yet.
+
+* Drop your [suggestions here](https://github.com/clearkimura/Customizer/issues/95)
 
 #### Customizer 3.x User Guide
 
