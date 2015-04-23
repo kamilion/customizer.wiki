@@ -10,6 +10,8 @@ Do you have interest to further develop Customizer, but you don't know where to 
 
 * Upgrading [doesn't work well](https://github.com/clearkimura/Customizer/issues/87#issuecomment-78055486) with some packages, such as [`libpam-systemd`](https://github.com/clearkimura/Customizer/issues/63#issuecomment-54348862) and [other packages](https://github.com/clearkimura/Customizer/issues/66). For now, it has been [somewhat fixed](https://github.com/clearkimura/Customizer/commit/48e7dfd22d87b09ca4d53fd9bf8c5844f7b98f48).
 
+* Working directory [pathname with non-ASCII](https://github.com/clearkimura/Customizer/issues/93#issuecomment-90201425) causing ISO image cannot be extracted. Because [Python2 defaults to ASCII encoding](https://docs.python.org/2/howto/unicode.html#encodings).
+
 #### Miscellaneous
 
 1. Issues with [Pending](https://github.com/clearkimura/Customizer/labels/Pending) label, which requires investigation and proper solution.
