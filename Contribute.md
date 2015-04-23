@@ -11,7 +11,7 @@
 
 #### 1. Support and helping users
 
-* If you have been using Customizer or remastering Ubuntu-based ISO images, that's perfect! The easiest way for you to help is, to explain other users how you did that.
+* If you have been using Customizer or remastering Ubuntu-based ISO images, that's great! The easiest way for you to help is, to explain other users how you did that.
 
 #### 2. Provide useful feedbacks
 
