@@ -16,7 +16,6 @@
 > 1. [Identify known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#1-identify-known-issues)
 > 2. [Documentation of known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#2-documentation-of-known-issues)
 
-***
 #### Good examples
 
 If the explained steps are troublesome to read, check out some good examples below.
