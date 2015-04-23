@@ -14,11 +14,11 @@
 
 * That is when this project needs someone to update the resources and documentation. The following are good places to start:
 
-    * prepare a user guide for Customizer
-
     * write a short tutorial, explaining how to use Customizer
 
-    * create screencast to demonstrate remastering newer releases of Ubuntu-based ISO images in Customizer
+    * create a screencast to demonstrate remastering newer releases of Ubuntu-based ISO images in Customizer
+
+    * prepare a user guide for Customizer
 
 #### 4. Translation and localization (L10n)
 
@@ -32,7 +32,7 @@
 
 #### 5. Reporting bugs and push fixes
 
-* At times, you may enocunter bugs while using Customizer. If you do, follow [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) before creating [an issue](https://github.com/clearkimura/Customizer/issues/new).
+* At times, you may enocunter bugs while using Customizer. If you do, then follow [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) before creating [an issue](https://github.com/clearkimura/Customizer/issues/new) to report.
 
 #### 6. Join the development team
 
