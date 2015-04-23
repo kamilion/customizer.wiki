@@ -5,19 +5,12 @@ The official user guide included this topic back in 2012. Later, these were remo
 > **Contents**
 > 
 > 1. [Don't install recommended packages](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#1-dont-install-recommended-packages)
-> 
 > 2. [Purge unnecessary locales](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#2-purge-unnecessary-locales)
-> 
 > 3. [Delete boot files before creating the filesystem.squashfs](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#3-delete-boot-files-before-creating-the-filesystemsquashfs)
-> 
 > 4. [Install minimal X](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#4-install-minimal-x)
-> 
 > 5. [Don't use full desktop environment](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#5-dont-use-full-desktop-environment)
-> 
 > 6. [Install and run BleachBit](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#6-install-and-run-bleachbit)
-> 
 > 7. [Install only native applications](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#7-install-only-native-applications)
-> 
 > 8. [Forget about 'eye candy'](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#8-forget-about-eye-candy)
 
 #### 1. Don't install recommended packages
