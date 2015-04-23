@@ -31,7 +31,7 @@
 
 #### 4. Translation and localization (L10n)
 
-* For users fluent with two or more languages, you can translate Customizer into your native language. You can submit your translation by either way:
+* For users fluent with English and other languages, you can translate Customizer into your native language. You can submit your translation by either way:
 
    * include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
 
