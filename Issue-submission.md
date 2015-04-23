@@ -1,6 +1,25 @@
 #### Users should read this before creating a new issue.
 
-There are two sections on this page, **For end users** and **For developers and contributors**. If the steps are troublesome, check out some good examples below.
+> **Contents**
+> 
+> [Good examples](https://github.com/clearkimura/Customizer/wiki/Issue-submission#good-examples)
+> 
+> [For end users](https://github.com/clearkimura/Customizer/wiki/Issue-submission#for-end-users)
+> 
+> 1. [Check for open issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#1-check-for-open-issues)
+> 2. [Create a new issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission#2-create-a-new-issue)
+> 3. [Explain the issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission#3-explain-the-issue)
+> 4. [Submit the issue and follow up](https://github.com/clearkimura/Customizer/wiki/Issue-submission#4-submit-the-issue-and-follow-up)
+> 
+> [For developers and contributors](https://github.com/clearkimura/Customizer/wiki/Issue-submission#for-developers-and-contributors)
+> 
+> 1. [Identify known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#a-identify-known-issues)
+> 2. [Documentation of known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#b-documentation-of-known-issues)
+
+***
+#### Good examples
+
+If the explained steps are troublesome to read, check out some good examples below.
 
 * Simple problem descriptions in [issue #3](https://github.com/clearkimura/Customizer/issues/3), [issue 11](https://github.com/clearkimura/Customizer/issues/11) and [issue #33](https://github.com/clearkimura/Customizer/issues/33)
 
