@@ -26,11 +26,11 @@
 
 * That is when this project needs someone to update the resources and documentation. The following are good places to start:
 
-    * write a short tutorial, explaining how to use Customizer
+   * write a short tutorial, explaining how to use Customizer
 
-    * create a screencast to demonstrate using Customizer
+   * create a screencast to demonstrate using Customizer
 
-    * prepare a user guide for Customizer
+   * prepare a user guide for Customizer--[it is missing](https://github.com/clearkimura/Customizer/issues/95)
 
 #### 4. Translation and localization (L10n)
 
