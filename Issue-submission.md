@@ -13,8 +13,8 @@
 > 
 > [For developers and contributors](https://github.com/clearkimura/Customizer/wiki/Issue-submission#for-developers-and-contributors)
 > 
-> 1. [Identify known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#a-identify-known-issues)
-> 2. [Documentation of known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#b-documentation-of-known-issues)
+> 1. [Identify known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#1-identify-known-issues)
+> 2. [Documentation of known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#2-documentation-of-known-issues)
 
 ***
 #### Good examples
@@ -71,7 +71,7 @@ Before dealing with issues, are you making any [common mistakes](https://github.
 ***
 #### For developers and contributors
 
-##### A. Identify known issues
+##### 1. Identify known issues
 
 * The known issues refer to issues that have been discovered by users, developers or contributors and have been verified by Customizer Development Team and/or someone on behalf.
 
@@ -87,7 +87,7 @@ Before dealing with issues, are you making any [common mistakes](https://github.
 
 * These known issues can be easily found by [the label itself](https://github.com/clearkimura/Customizer/labels/Official).
 
-##### B. Documentation of known issues
+##### 2. Documentation of known issues
 
 * In cases when the known issues would be included as part of documentation, the known issue may be numbered according to the standard format:
 
