@@ -2,7 +2,25 @@
 
 The official user guide included this topic back in 2012. Later, these were removed from there because it was somewhat strange to include generic help whilst the user guide is mainly written for Customizer. Now this topic is back, as part of the tutorials.
 
-####1. Don't install recommended packages
+> **Contents**
+> 
+> 1. [Don't install recommended packages](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#1-dont-install-recommended-packages)
+> 
+> 2. [Purge unnecessary locales](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#2-purge-unnecessary-locales)
+> 
+> 3. [Delete boot files before creating the filesystem.squashfs](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#3-delete-boot-files-before-creating-the-filesystemsquashfs)
+> 
+> 4. [Install minimal X](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#4-install-minimal-x)
+> 
+> 5. [Don't use full desktop environment](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#5-dont-use-full-desktop-environment)
+> 
+> 6. [Install and run BleachBit](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#6-install-and-run-bleachbit)
+> 
+> 7. [Install only native applications](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#7-install-only-native-applications)
+> 
+> 8. [Forget about 'eye candy'](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#8-forget-about-eye-candy)
+
+#### 1. Don't install recommended packages
 
 * Whenever using APT to install packages from Terminal, run the following:
 
@@ -19,7 +37,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 1.** Some features might not work, because additional packages are omitted.
 
-####2. Purge unnecessary locales
+#### 2. Purge unnecessary locales
 
 * Install the tool to purge unused locales and optional man-pages:
 
@@ -34,7 +52,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 2.** None, because you can choose which locales to keep.
 
-####3. Delete boot files before creating the filesystem.squashfs
+#### 3. Delete boot files before creating the filesystem.squashfs
 
 * Unless you know what you are doing, this is not advisable at all.
 
@@ -42,7 +60,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 3.** Deleting the boot files can do more harm than good. Read [this comment under issue #29](https://github.com/clearkimura/Customizer/issues/29#issuecomment-68189303), for example.
 
-####4. Install minimal X
+#### 4. Install minimal X
 
 * Don't install the Xorg meta package. Instead, you can choose to install minimal X using selective packages. To install minimal X-server, type the following in Terminal:
 
@@ -52,7 +70,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 4.** Either input devices or video display may not function properly on your machine. You will have to figure out by own, which drivers are used for your machine.
 
-####5. Don't use full desktop environment
+#### 5. Don't use full desktop environment
 
 * Avoid GNOME, KDE, GNOME Shell or Unity in your remix. Full desktop environment (DE) and shell environment provides rich features but heavyweight. Therefore, consumes more disk space.
 
@@ -68,7 +86,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 5.** If you are already used to full Desktop Environment, you might find many features are missing on lightweight counterparts.
 
-####6. Install and run BleachBit
+#### 6. Install and run BleachBit
 
 * If you have enabled "universe" repository, we recommend you to install Bleachbit.
 
@@ -80,7 +98,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 6.** Using Bleachbit for building Live CD may pose problems, such as incorrect config rendering.
 
-####7. Install only native applications
+#### 7. Install only native applications
 
 * For example, you can install KDE applications in GNOME desktop environment. But this requires you to install Qt-dependencies which are usually not used by applications in GNOME. Hence, this also applies to other cases below:
 
@@ -95,7 +113,7 @@ The official user guide included this topic back in 2012. Later, these were remo
 
    **CONS 7.** It can be difficult to decide whether to include popular application which is non-native on your choosen Desktop Environment.
 
-####8. Forget about 'eye candy'
+#### 8. Forget about 'eye candy'
 
 * Eye candy is the pleasing feature that displays animations and effects. Notably, Compiz provides these features in some distribution releases. But these features are extravagant thus, only wastes extra disk space and increase resource consumption.
 
