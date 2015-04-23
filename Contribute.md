@@ -8,6 +8,7 @@
 > 4. [Translation and localization (L10n)](https://github.com/clearkimura/Customizer/wiki/Contribute#4-translation-and-localization-l10n)
 > 5. [Reporting bugs and push fixes](https://github.com/clearkimura/Customizer/wiki/Contribute#5-reporting-bugs-and-push-fixes)
 > 6. [Join the development team](https://github.com/clearkimura/Customizer/wiki/Contribute#6-join-the-development-team)
+> 7. [Anything else](https://github.com/clearkimura/Customizer/wiki/Contribute#7-anything-else)
 
 #### 1. Support and helping users
 
@@ -51,4 +52,8 @@
 
 * The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) page is good place to knowing current issues of development.
 
-* For those interested to join the team, send your enquiry and contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
+* You could be the [next developer for Customizer](https://github.com/clearkimura/Customizer/issues/70).
+
+#### 7. Anything else
+
+Send your enquiry and contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
