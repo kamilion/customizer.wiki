@@ -17,7 +17,7 @@
 
 #### 2. Provide useful feedbacks
 
-* For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work. Use this [feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
+* For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work. Use the [feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
 
 #### 3. Update resources and documentation
 
@@ -43,7 +43,7 @@
 
 #### 5. Reporting bugs and push fixes
 
-* At times, you may enocunter bugs while using Customizer. If you do, then follow [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) before creating [an issue](https://github.com/clearkimura/Customizer/issues/new) to report.
+* At times, you may enocunter bugs while using Customizer. If you do, then follow the [issue submission guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) before creating [an issue](https://github.com/clearkimura/Customizer/issues/new) to report.
 
 #### 6. Join the development team
 
