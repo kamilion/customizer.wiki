@@ -16,7 +16,7 @@
 
     * write a short tutorial, explaining how to use Customizer
 
-    * create a screencast to demonstrate remastering newer releases of Ubuntu-based ISO images in Customizer
+    * create a screencast to demonstrate using Customizer
 
     * prepare a user guide for Customizer
 
