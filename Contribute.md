@@ -6,7 +6,7 @@
 
 #### 2. Provide useful feedbacks
 
-* For users whom already using Customizer to do remastering, your feedback is important to let others know what works and what didn't work. Submit your [feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
+* For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work. Submit your [feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
 
 #### 3. Update resources and documentation
 
