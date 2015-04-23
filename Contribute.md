@@ -13,6 +13,8 @@
 
 * If you have been using Customizer or remastering Ubuntu-based ISO images, that's great! The easiest way for you to help is, to explain other users how you did that.
 
+* This project lacking place for active discussion. If there is any discussion on Customizer elsewhere, we'd be happy to quote a link in the [Archive](https://github.com/clearkimura/Customizer/wiki/Archive) page.
+
 #### 2. Provide useful feedbacks
 
 * For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work. Submit your [feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
