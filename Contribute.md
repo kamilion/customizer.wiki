@@ -36,4 +36,10 @@
 
 #### 6. Join the development team
 
+* The development has moved on to 4.1 release, favoring Python over Gambas. Coding has not much changed, other than bug fixes (mainly due to lack of feedback from users).
+
+* The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) page is good place to knowing current issues of development.
+
+* For those interested to join the team, contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
+
 MEMO: This page will be added to sidebar, when content is ready.
