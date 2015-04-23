@@ -1,4 +1,4 @@
-#### Users must read this before using Customizer.
+#### Users should read this before using Customizer.
 
 These are the five essential things that users need to know least, before anything. This page aims to be comprehensive while explaining just the basics. Supporting text may be found in separate page as link.
 
