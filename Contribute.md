@@ -10,9 +10,29 @@
 
 #### 3. Update resources and documentation
 
+* This project heavily relies on GitHub Wiki as main resources. While the Wiki may be relevant for now, eventually some resources will get outdated.
+
+* That is when this project needs someone to update the resources and documentation. The following are good places to start:
+
+    * prepare a user guide for Customizer
+
+    * write a short tutorial, explaining how to use Customizer
+
+    * create screencast to demonstrate remastering newer releases of Ubuntu-based ISO images in Customizer
+
 #### 4. Translation and localization (L10n)
 
+* For users fluent with two or more languages, you can translate Customizer into your native language. You can submit your translation by either way:
+
+   * include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
+
+   * [fork](https://github.com/clearkimura/Customizer/fork) the repository
+
+   * send the translation files itself to `xakepa10@gmail.com`
+
 #### 5. Reporting bugs and push fixes
+
+* At times, you may enocunter bugs while using Customizer. If you do, follow [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) before creating [an issue](https://github.com/clearkimura/Customizer/issues/new).
 
 #### 6. Join the development team
 
