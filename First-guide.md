@@ -29,8 +29,6 @@ You need to know just three things below. Details have been moved into separate 
 
 * Customizer is merely a tool to make remastering easier for users. On the contrary, remastering process itself depends on users' initiatives.
 
-   > MEMO: still in progress
-
 #### 2. How to install Customizer
 
 * The following method is recommended for host systems with `dpkg` support. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
