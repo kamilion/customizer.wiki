@@ -9,6 +9,8 @@ Customizer looks and features may have changed following its first release in 20
 3. Choose `rebuild` if you want to update and overwrite the *.iso file or choose `extract` if you want to generate a new one.
 4. Use Ubuntus `Startup Disk Creator` to create your bootable USB-stick.
 
+   > The newer release of Ubuntu ISO image is *incompatible* to be used with older release of `Startup Disk Creator`--bug [1325801](https://bugs.launchpad.net/ubuntu/+source/usb-creator/+bug/1325801)
+
 #### Customizer 3.1 in action
 
 * [Download HD video](http://dl.dropbox.com/u/54183088/out-4.ogv) (14:05 mins, 1280x1024 pixels, Theora, 103.5 MB)
