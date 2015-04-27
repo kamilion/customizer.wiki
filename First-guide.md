@@ -33,6 +33,8 @@ You need to know just three things below. Details have been moved into separate 
 
 #### 2. How to install Customizer
 
+* The following method is recommended for host systems with `dpkg` support. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+
 * First, install optimal dependencies
 
    ```
@@ -52,7 +54,7 @@ You need to know just three things below. Details have been moved into separate 
 
   > Due to `git` not included in optimal dependencies, you might see several errors when running `make deb` command. Even so, there is no problem for running and using Customizer. This may be amended later.
 
-* For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+* The installation is now complete. If you wish to remove Customizer later, run `sudo dpkg -r customizer` from Terminal.
 
 #### 3. How to run and configure Customizer
 
