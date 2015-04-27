@@ -4,15 +4,13 @@ These are the five essential things that users need to know least, before anythi
 
 * TODO: Try to further simplify from "five" to just "three" essential things. First guide should be as easy as 1-2-3. Go easy on users.
 
-#### 1. What is Customizer and what isn't
+#### 1. How remastering works in Customizer?
 
 * Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint.
 
 * But it isn't able to build from non-Ubuntu based, likewise Debian.
 
 * Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
-
-#### 2. Who can use, ask help and why can't
 
 * Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use and possibly for distribution when branding is properly removed--Customizer does *not* support [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) per se.
 
@@ -22,15 +20,13 @@ These are the five essential things that users need to know least, before anythi
 
 * Remastering itself depends on users' initiatives. Period.
 
-#### 3. Which host system and ISO images are supported
-
 * Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system. See the [list of well-tested host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems).
 
 * Supported ISO images are the official Ubuntu and its derivatives' Live CD, of any releases, which has support at present. See the [list of images](https://github.com/clearkimura/Customizer/wiki/Supported-images) and [issue #76](https://github.com/clearkimura/Customizer/issues/76).
 
 * Unsupported ISO images are minimal CD, alternate install CD and Debian releases. See the [difference between these images](https://github.com/clearkimura/Customizer/wiki/Different-images)
 
-#### 4. How to install Customizer
+#### 2. How to install Customizer
 
 * First, install optimal dependencies
 
@@ -53,7 +49,7 @@ These are the five essential things that users need to know least, before anythi
 
 * For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
-#### 5. How to run and configure Customizer
+#### 3. How to run and configure Customizer
 
 * Run the command-line interface (CLI) from Terminal
 
