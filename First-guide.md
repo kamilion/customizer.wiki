@@ -4,13 +4,13 @@ You need to know just three things below. Details have been moved into separate 
 
 > **Contents**
 > 
-> 1. [How remastering works in Customizer?](https://github.com/clearkimura/Customizer/wiki/First-guide#1-how-remastering-works-in-customizer)
+> 1. [How remastering works in Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#1-how-remastering-works-in-customizer)
 > 2. [How to install Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#2-how-to-install-customizer)
 > 3. [How to run and configure Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#3-how-to-run-and-configure-customizer)
 > 
 > [Ready for remastering?](https://github.com/clearkimura/Customizer/wiki/First-guide#ready-for-remastering)
 
-#### 1. How remastering works in Customizer?
+#### 1. How remastering works in Customizer
 
 * Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any supported ISO images with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
 
