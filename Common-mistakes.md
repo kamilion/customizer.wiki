@@ -7,3 +7,6 @@
 * Whenever kernel is updated and older one is removed, make sure `update-grub` command is run, [otherwise cannot login into Live CD](https://github.com/clearkimura/Customizer/issues/75#issuecomment-54748583).
 
 * Installation from Live CD could fail when [packages are not updated correctly](https://github.com/clearkimura/Customizer/issues/29#issuecomment-68185859) or, when [using certain virtual disk format](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729).
+
+* Known issues in [Ubuntu releases](https://wiki.ubuntu.com/Releases) that you are remastering. Check the release notes.
+   > Additionally, Ubuntu-based derivatives may inherit known issues in Ubuntu per se, unless specified.
