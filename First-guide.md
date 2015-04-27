@@ -31,32 +31,6 @@ You need to know just three things below. Details have been moved into separate 
 
    > MEMO: still in progress
 
-***
-Old text begins
-
-* Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint.
-
-* But it isn't able to build from non-Ubuntu based, likewise Debian.
-
-* Note that what Customizer creates is a ['remix', not distribution](https://github.com/clearkimura/Customizer/wiki/Definition).
-
-* Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use and possibly for distribution when branding is properly removed--Customizer does *not* support [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) per se.
-
-* When facing a problem, users may [wish to submit issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission) to ask help, given the log output and description of problem are properly explained. Else, you might not be helped by anyone when information is too little.
-
-* Customizer is merely a tool to make remastering easier, without having users to follow [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
-
-* Remastering itself depends on users' initiatives. Period.
-
-* Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system. See the [list of well-tested host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems).
-
-* Supported ISO images are the official Ubuntu and its derivatives' Live CD, of any releases, which has support at present. See the [list of images](https://github.com/clearkimura/Customizer/wiki/Supported-images) and [issue #76](https://github.com/clearkimura/Customizer/issues/76).
-
-* Unsupported ISO images are minimal CD, alternate install CD and Debian releases. See the [difference between these images](https://github.com/clearkimura/Customizer/wiki/Different-images)
-
-old text ends
-***
-
 #### 2. How to install Customizer
 
 * First, install optimal dependencies
