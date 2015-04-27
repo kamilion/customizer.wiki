@@ -1,10 +1,10 @@
 #### Alternate methods to install Customizer for power users.
 
-If the recommended method in the first guide somehow didn't work, or you want to work *without* package manager support, or if you disagree with the earlier method, then this page is for you.
+If the method in the first guide somehow didn't work, or you want to work *without* package manager support and such, then this page is for you.
 
-* To install latest release alternately, follow **Install minimal dependencies**, then only follow instructions under **Install via `make install`** or **Install via `git`**.
+* To install latest release alternately, follow **Install minimal dependencies**, then either **Install via `make install`** or **Install via `git`**.
 
-* To install 3.2 releases, follow instructions under **Install using script** or **Install from PPA** directly.
+* To install 3.2 releases, follow either **Install using script** or **Install from PPA**.
 
 ***
 #### Install minimal dependencies
