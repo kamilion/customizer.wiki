@@ -8,6 +8,8 @@ You need to know just three things below. Details have been moved into separate 
 
 * Remastering in Customizer *doesn't* require users to follow [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
 
+* Users are expected to know at least [`apt-get`](http://linux.die.net/man/8/apt-get) and some command-line tools, because graphical method is often limited in chroot environment.
+
    > MEMO: still in progress
 
 ***
