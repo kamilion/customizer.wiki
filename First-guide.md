@@ -33,13 +33,13 @@ You need to know just three things below. Details have been moved into separate 
 
 * The following method is recommended for host systems with `dpkg` support. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
-* First, install optimal dependencies
+* First, install optimal dependencies:
 
    ```
    sudo apt-get install build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
    ```
 
-* Second, download latest release from **master** branch and install via `dpkg`
+* Second, download latest release from **master** branch and install via `dpkg`:
 
    ```
    wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
@@ -56,13 +56,13 @@ You need to know just three things below. Details have been moved into separate 
 
 #### 3. How to run and configure Customizer
 
-* Run the command-line interface (CLI) from Terminal
+* Run the command-line interface (CLI) from Terminal:
 
   ```
   sudo customizer -h
   ```
 
-* Run the graphical user interface (GUI) from Terminal
+* Run the graphical user interface (GUI) from Terminal:
 
   ```
   sudo customizer-gui
