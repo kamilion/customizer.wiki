@@ -4,6 +4,9 @@ You need to know just three things below. Details have been stashed into separat
 
 #### 1. How remastering works in Customizer?
 
+***
+Old text begins
+
 * Customizer is an advanced Live CD customization and remastering tool to build remix based on Ubuntu. It is also able to build from an Ubuntu derivative such as Linux Mint.
 
 * But it isn't able to build from non-Ubuntu based, likewise Debian.
@@ -23,6 +26,9 @@ You need to know just three things below. Details have been stashed into separat
 * Supported ISO images are the official Ubuntu and its derivatives' Live CD, of any releases, which has support at present. See the [list of images](https://github.com/clearkimura/Customizer/wiki/Supported-images) and [issue #76](https://github.com/clearkimura/Customizer/issues/76).
 
 * Unsupported ISO images are minimal CD, alternate install CD and Debian releases. See the [difference between these images](https://github.com/clearkimura/Customizer/wiki/Different-images)
+
+old text ends
+***
 
 #### 2. How to install Customizer
 
