@@ -7,6 +7,7 @@
 * Xubuntu &nbsp;&nbsp;&nbsp;<http://www.xubuntu.org/getubuntu>
 * Lubuntu &nbsp;&nbsp;&nbsp;<https://help.ubuntu.com/community/Lubuntu/GetLubuntu>
 * Edubuntu &nbsp;&nbsp;&nbsp;<http://cdimage.ubuntu.com/edubuntu/releases/>
+* Ubuntu MATE &nbsp;&nbsp;&nbsp;<https://ubuntu-mate.org/>, <http://cdimage.ubuntu.com/ubuntu-mate/releases/>
 
 #### Ubuntu derivatives
 * Ubuntu Mini Remix &nbsp;&nbsp;&nbsp;<http://www.ubuntu-mini-remix.org/download/>
