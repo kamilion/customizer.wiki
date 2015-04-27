@@ -26,7 +26,7 @@ Example spins: Fedora Security Spins, etc.
 
 ####Verdict
 
-Users shall acknowledge that "what Customizer creates is a 'remix', not distribution", as the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) had noted. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
+Users shall acknowledge that what Customizer creates is a 'remix' and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
 
 Literally, being a 'remix', users should give credits to the sourced works. Else, you are ripping off someone's work, as properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist). The credit is noteworthy, especially when the remix would be distributed to the public.
 
