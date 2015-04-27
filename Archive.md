@@ -1,5 +1,13 @@
 #### List of relevant resources for all releases of Customizer.
 
+> **Contents**
+> 
+> * [4.1 releases on press](https://github.com/clearkimura/Customizer/wiki/Archive#41-releases-on-press)
+> * [3.2 releases on press](https://github.com/clearkimura/Customizer/wiki/Archive#32-releases-on-press)
+> * [3.1 releases on press](https://github.com/clearkimura/Customizer/wiki/Archive#31-releases-on-press)
+> * [3.0 releases on press](https://github.com/clearkimura/Customizer/wiki/Archive#30-releases-on-press)
+> * [Pre-3.0 releases on press](https://github.com/clearkimura/Customizer/wiki/Archive#pre-30-releases-on-press)
+
 #### 4.1 releases on press
 
 Not found as 2015.03.08 (Who will review first?)
