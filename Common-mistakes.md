@@ -9,4 +9,4 @@
 * Installation from Live CD could fail when [packages are not updated correctly](https://github.com/clearkimura/Customizer/issues/29#issuecomment-68185859) or, when [using certain virtual disk format](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729).
 
 * Known issues in [Ubuntu releases](https://wiki.ubuntu.com/Releases) that you are remastering. Check the release notes.
-   > Additionally, Ubuntu-based derivatives may inherit known issues in Ubuntu per se, unless specified.
+   > Additionally, Ubuntu-based derivatives have their own issues and may inherit known issues in Ubuntu per se.
