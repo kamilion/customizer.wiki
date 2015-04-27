@@ -2,6 +2,10 @@
 
 **This page may be updated from time to time. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
 
+> **Contents**
+> 
+> MEMO: To be updated.
+
 ***
 #### What can Customizer do?
 
