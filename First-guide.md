@@ -1,6 +1,6 @@
 #### Users should read this before using Customizer.
 
-You need to know just three things below. Details have been stashed into separate pages, making this guide as most comprehensive resource.
+You need to know just three things below. Details have been moved into separate pages, making this guide as most comprehensive resource.
 
 #### 1. How remastering works in Customizer?
 
