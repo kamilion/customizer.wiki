@@ -2,7 +2,7 @@
 
 If the method in the first guide somehow didn't work, or you want to work *without* package manager support and such, then this page is for you.
 
-* To install latest release alternately, follow **Install minimal dependencies**, then either **Install via `make install`** or **Install via `git`**.
+* To install latest release alternatively, follow **Install minimal dependencies**, then either **Install via `make install`** or **Install via `git`**.
 
 * To install 3.2 releases, follow either **Install using script** or **Install from PPA**.
 
