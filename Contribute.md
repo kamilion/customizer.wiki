@@ -14,7 +14,9 @@
 
 * If you have been using Customizer or remastering Ubuntu-based ISO images, that's great! The easiest way for you to help is, to explain other users how you did that.
 
-* This project lacking place for active discussion. If there is any discussion on Customizer elsewhere, we'd be happy to quote a link in the [archive](https://github.com/clearkimura/Customizer/wiki/Archive).
+* This project lacking place for active discussion. We used to have a forum, twice but went hiatus forever.
+
+* Should there be any discussion on Customizer elsewhere, we'd be happy to quote a link in the [archive](https://github.com/clearkimura/Customizer/wiki/Archive).
 
 #### 2. Provide useful feedbacks
 
@@ -22,7 +24,7 @@
 
 #### 3. Update resources and documentation
 
-* This project heavily relies on GitHub Wiki as main resources. While the Wiki may be relevant for now, eventually some resources will get outdated.
+* This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated.
 
 * That is when this project needs someone to update the resources and documentation. The following are good places to start:
 
