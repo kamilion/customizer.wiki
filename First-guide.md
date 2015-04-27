@@ -6,6 +6,8 @@ You need to know just three things below. Details have been stashed into separat
 
 * Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any [supported ISO images](https://github.com/clearkimura/Customizer/wiki/Supported-images) with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
 
+   > MEMO: still in progress
+
 ***
 Old text begins
 
