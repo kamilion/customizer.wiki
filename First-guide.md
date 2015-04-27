@@ -6,7 +6,7 @@ You need to know just three things below. Details have been moved into separate 
 
 * Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any [supported ISO images](https://github.com/clearkimura/Customizer/wiki/Supported-images) with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
 
-* Customizer makes remastering easier, without having users to follow [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
+* Remastering in Customizer *doesn't* require users to follow [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
 
    > MEMO: still in progress
 
