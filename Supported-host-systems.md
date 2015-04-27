@@ -1,4 +1,6 @@
-####Customizer has been tested well on these host systems
+####Customizer works on these host systems
+
+In general, Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system. The following has been tested well.
 
 * Ubuntu 10.04 (Lucid), 32-bit
 * Xubuntu 12.04 (Precise), 32-bit
