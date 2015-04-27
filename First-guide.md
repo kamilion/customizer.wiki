@@ -4,11 +4,22 @@ You need to know just three things below. Details have been moved into separate 
 
 #### 1. How remastering works in Customizer?
 
-* Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any [supported ISO images](https://github.com/clearkimura/Customizer/wiki/Supported-images) with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
+* Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any supported ISO images with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
 
 * Remastering in Customizer *doesn't* require users to follow [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
 
 * Users are expected to know at least [`apt-get`](http://linux.die.net/man/8/apt-get) and some command-line tools, because graphical method is often limited in chroot environment.
+
+* The general workflow:
+
+   1. User installs Customizer to a [supported host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems)
+   2. User selects a [supported ISO image](https://github.com/clearkimura/Customizer/wiki/Supported-images), which Customizer extracts to the working directory
+   3. After extract, Customizer will enable some features depending on ISO image contents.
+   4. User will do customization from Terminal, Desktop (X-nested session) and such.
+   5. User will rebuild ISO, which Customizer compresses into a new ISO image.
+   6. After rebuild, user can test the new ISO image in QEMU or other virtual machines.
+
+* Customizer is merely a tool to make remastering easier for users. On the contrary, remastering process itself depends on users' initiatives.
 
    > MEMO: still in progress
 
