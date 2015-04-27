@@ -4,6 +4,8 @@ You need to know just three things below. Details have been stashed into separat
 
 #### 1. How remastering works in Customizer?
 
+* Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any [supported ISO images](https://github.com/clearkimura/Customizer/wiki/Supported-images) with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
+
 ***
 Old text begins
 
