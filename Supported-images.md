@@ -1,4 +1,4 @@
-#### Customizer reportedly works with these ISO images
+**Customizer reportedly works with these ISO images.**
 
 #### Ubuntu and official flavours
 * Ubuntu &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/desktop>
