@@ -36,7 +36,7 @@ You need to know just three things below. Details have been moved into separate 
 * First, install optimal dependencies:
 
    ```
-   sudo apt-get install build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
+   sudo apt-get install git build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
    ```
 
 * Second, download latest release from **master** branch and install via `dpkg`:
@@ -49,8 +49,6 @@ You need to know just three things below. Details have been moved into separate 
    cd
    sudo dpkg -i *.deb
    ```
-
-  > Due to `git` not included in optimal dependencies, you might see several errors when running `make deb` command. Even so, there is no problem for running and using Customizer. This may be amended later.
 
 * The installation is now complete. If you wish to remove Customizer later, run `sudo dpkg -r customizer` from Terminal.
 
