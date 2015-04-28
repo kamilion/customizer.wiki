@@ -1,4 +1,4 @@
-#### Users should read this before creating a new issue.
+**Users should read this before creating a new issue. If the explained steps are troublesome to read, check some good examples below.**
 
 > **Contents**
 > 
@@ -17,8 +17,6 @@
 > 2. [Documentation of known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#2-documentation-of-known-issues)
 
 #### Good examples
-
-If the explained steps are troublesome to read, check out some good examples below.
 
 * Simple problem descriptions in [issue #3](https://github.com/clearkimura/Customizer/issues/3), [issue 11](https://github.com/clearkimura/Customizer/issues/11) and [issue #33](https://github.com/clearkimura/Customizer/issues/33)
 
