@@ -6,6 +6,14 @@
 > 
 > MEMO: To be updated.
 
+#### 1. What can Customizer do actually?
+
+#### 2. Who will use Customizer?
+
+#### 3. Where to ask help for remastering?
+
+> MEMO: Still in progress.
+
 `old faq begins`
 ***
 #### What can Customizer do?
