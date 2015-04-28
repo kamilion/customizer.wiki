@@ -1,4 +1,4 @@
-#### The graphical representations for Customizer.
+**The graphical representations for Customizer.**
 
 * PNG image (140 x 140 pixels, 22 KB)
 
