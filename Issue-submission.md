@@ -1,4 +1,4 @@
-**Users should read this before creating a new issue. If the explained steps are troublesome to read, check some good examples below.**
+**Users should read this before creating a new issue. If troublesome, refer to good examples. And make sure you don't make [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes).**
 
 > **Contents**
 > 
@@ -26,8 +26,6 @@
 
 ***
 #### For end users
-
-Before dealing with issues, are you making any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes)? If you aren't and very sure of this, then proceed.
 
 ##### 1. Check for open issues
 
