@@ -1,4 +1,4 @@
-####Unsupported images are different and doesn't work with Customizer.
+**Unsupported images are different and doesn't work with Customizer.**
 
 * Minimal CD
 * Alternate install CD
