@@ -1,4 +1,4 @@
-#### Attributions and thanks to contributors of Customizer.
+**Attributions and thanks to contributors of Customizer.**
 
 This page has been recreated to contain the fullest list of contributors, whom had given help to Customizer project since late 2011 and prior, if any.
 
