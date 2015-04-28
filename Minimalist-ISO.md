@@ -1,6 +1,4 @@
-#### Some advice for creating minimalist ISO images.
-
-The official user guide included this topic back in 2012. Later, these were removed from there because it was somewhat strange to include generic help whilst the user guide is mainly written for Customizer. Now this topic is back, as part of the tutorials.
+**Some advice for creating minimalist ISO images. The official user guide included this topic back in 2012. Now this topic is part of the tutorials.**
 
 > **Contents**
 > 
