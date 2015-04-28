@@ -1,4 +1,4 @@
-#### Some hints for remastering 14.04 releases.
+**Some hints for remastering 14.04 releases.**
 
 * Ubuntu Mini Remix 14.04 32-bit ISO has some broken features; The `integrity-check` has no workaround yet, but `memtest` [can be fixed](https://github.com/clearkimura/Customizer/issues/76#issuecomment-56266140).
 
