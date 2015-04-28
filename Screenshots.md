@@ -1,6 +1,4 @@
-#### This is how Customizer looks like since 3.2 release.
-
-Customizer may look different on your host system, depending on Desktop Environment or Window Manager that you are using. Below screenshots are mostly captured on traditional desktop, such as GNOME2 and XFCE.
+**Customizer may look different, depending on Desktop Environment or Window Manager on host system. Below are mostly captured on XFCE.**
 
 #### Customizer 4.1.0 (PyQT)
 
