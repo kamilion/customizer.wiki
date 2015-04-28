@@ -3,11 +3,11 @@
 #### Ubuntu and official flavours
 * Ubuntu &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/desktop>
 * Ubuntu DVD, Torrents &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/alternative-downloads>
-* Kubuntu &nbsp;&nbsp;&nbsp;<http://www.kubuntu.org/getkubuntu/download>
-* Xubuntu &nbsp;&nbsp;&nbsp;<http://www.xubuntu.org/getubuntu>
+* Kubuntu &nbsp;&nbsp;&nbsp;<http://www.kubuntu.org/getkubuntu/>
+* Xubuntu &nbsp;&nbsp;&nbsp;<http://www.xubuntu.org/getubuntu/>
 * Lubuntu &nbsp;&nbsp;&nbsp;<https://help.ubuntu.com/community/Lubuntu/GetLubuntu>
-* Edubuntu &nbsp;&nbsp;&nbsp;<http://cdimage.ubuntu.com/edubuntu/releases/>
-* Ubuntu MATE &nbsp;&nbsp;&nbsp;<https://ubuntu-mate.org/>, <http://cdimage.ubuntu.com/ubuntu-mate/releases/>
+* Edubuntu &nbsp;&nbsp;&nbsp;<https://www.edubuntu.org/download> | <http://cdimage.ubuntu.com/edubuntu/releases/>
+* Ubuntu MATE &nbsp;&nbsp;&nbsp;<https://ubuntu-mate.org/> | <http://cdimage.ubuntu.com/ubuntu-mate/releases/>
 
 #### Ubuntu derivatives
 * Ubuntu Mini Remix &nbsp;&nbsp;&nbsp;<http://www.ubuntu-mini-remix.org/download/>
