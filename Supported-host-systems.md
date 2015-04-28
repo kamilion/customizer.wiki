@@ -1,9 +1,13 @@
 **Customizer works on these host systems. In general, Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system.**
 
-The following has been tested well.
+#### Tested host system
 
-* Ubuntu 10.04 (Lucid), 32-bit
-* Xubuntu 12.04 (Precise), 32-bit
-* Xubuntu 14.04 (Trusty), 32-bit and 64-bit
-* Linux Mint 17 (Qiana), 32-bit
-* Entropy GNU/Linux, 32-bit and 64-bit
+* Ubuntu 10.04 (Lucid) `32-bit`
+* Xubuntu 12.04 (Precise) `32-bit`
+* Xubuntu 14.04 (Trusty) `32-bit` `64-bit`
+* Linux Mint 17 (Qiana) `32-bit`
+* Entropy GNU/Linux `32-bit` `64-bit`
+
+**DISCLAIMER** The host systems listed on this page are solely tested by Customizer Development Team and doesn't include every host system that works with Customizer.
+
+You may view the result from the [user feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform) for more general results. Although, this depends on feedback from users themselves.
