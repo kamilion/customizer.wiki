@@ -1,4 +1,4 @@
-#### List of relevant resources for all releases of Customizer.
+**List of relevant resources for all releases of Customizer.**
 
 > **Contents**
 > 
