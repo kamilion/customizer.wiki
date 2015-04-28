@@ -6,6 +6,7 @@
 > 
 > MEMO: To be updated.
 
+`old faq begins`
 ***
 #### What can Customizer do?
 
@@ -54,3 +55,6 @@ For now, the only place of discussion is [GitHub Issues section](https://github.
 #### What if I have an enquiry, I found missing information on wiki, etc?
 
 You may submit your enquiry to `clearkimura@gmail.com` and/or `xakepa10@gmail.com`.
+
+***
+`old faq ends`
