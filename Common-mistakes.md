@@ -1,4 +1,4 @@
-#### Customizer failed to remaster? These may be the reasons.
+**Customizer failed to remaster? These may be the reasons.**
 
 * Working directory is located at a non-Linux/Unix compatible filesystem such as `vfat` and `fuseblk`, [causing extract ISO to fail](https://github.com/clearkimura/Customizer/issues/94#issuecomment-93238346). Use at least `ext3` filesystem, duh.
 
