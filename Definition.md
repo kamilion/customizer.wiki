@@ -1,10 +1,10 @@
-####Preparing users to be knowledgeable: Don't call it 'distro'.
+**Preparing users to be knowledgeable: Don't call it 'distro'.**
 
 This may be the first concise reading `[1]` following release of the official guide `[2]`, to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
 
 For any work that user had modified and rebuilded into a new ISO image file, the term 'distro' or 'distribution' is a misnomer, because branding or artworks were not removed from the source. Therefore, users should know when to call 'distro' and otherwise 'remix'.
 
-####Distro
+#### Distro
 
 The word 'distro' is synonymous to "Linux distribution". This simply refers to any Linux Operating System that includes complete set of packages--the kernel, utilities and application programs--and fully functional environment for end users `[3][4]`.
 
@@ -12,7 +12,7 @@ This means, end users wouldn't have to compile the source code by themselves to 
 
 Example distro: Ubuntu, Linux Mint, Debian, etc.
 
-####Remix
+#### Remix
 
 What isn't distro actually called 'remix'. When someone builds another system based on existing Linux operating system, this is no longer be called distro but has become a remix.
 
@@ -24,7 +24,7 @@ Example remix: Ubuntu Mini Remix, Berry Linux, etc.
 
 Example spins: Fedora Security Spins, etc.
 
-####Verdict
+#### Verdict
 
 Users shall acknowledge that what Customizer creates is a 'remix' and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
 
