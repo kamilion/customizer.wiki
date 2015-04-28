@@ -16,4 +16,8 @@
 * Ubuntu Saner Defaults Remix &nbsp;&nbsp;&nbsp;<https://sourceforge.net/projects/ubuntu-sdr/files/>
 * EasyPeasy &nbsp;&nbsp;&nbsp;<https://sourceforge.net/projects/ubuntu-eee/files/>
 
+#### Daily builds addition
+
 In addition to ISO images above, advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball.
+
+For updating the daily builds, Ubuntu Community Help has good instructions on [their Wiki](https://help.ubuntu.com/community/ZsyncCdImage). But users with limited bandwidth will soon take note [this missing piece](http://askubuntu.com/a/439797) or [screenshot in this article](http://www.omgubuntu.co.uk/2013/01/how-to-update-an-ubuntu-daily-iso-using-zsync).
