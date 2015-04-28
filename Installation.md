@@ -1,6 +1,4 @@
-#### Alternate methods to install Customizer for power users.
-
-If the method in the first guide somehow didn't work, or you want to work *without* package manager support and such, then this page is for you.
+**If the method in the first guide somehow didn't work, or you want to work *without* package manager support and such, then this page is for you.**
 
 * To install latest release alternatively, follow **Install minimal dependencies**, then either **Install via `make install`** or **Install via `git`**.
 
