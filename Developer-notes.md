@@ -2,7 +2,7 @@
 
 #### Highlighted issues
 
-* Development is not urgent but required when significant changes happen in Ubuntu and its derivatives. You could be the [next developer for Customizer](https://github.com/clearkimura/Customizer/issues/70).
+* Development is not urgent, but required when significant changes happen in Ubuntu and its derivatives. You could be the [next developer for Customizer](https://github.com/clearkimura/Customizer/issues/70).
 
 * Installation via `make` for 4.1 releases from the **master** branch based on Python2, using ["injection" method has been noted](https://github.com/clearkimura/Customizer/issues/89#issuecomment-84138964).
 
