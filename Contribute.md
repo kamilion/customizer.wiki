@@ -28,11 +28,12 @@
 
 * That is when this project needs someone to update the resources and documentation. The following are good places to start:
 
-   * write a short tutorial, explaining how to use Customizer
+   * [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page
+     * write a short tutorial, explaining how to use Customizer
+     * create a screencast to demonstrate using Customizer
 
-   * create a screencast to demonstrate using Customizer
-
-   * prepare a user guide for Customizer--[it is missing](https://github.com/clearkimura/Customizer/issues/95)
+   * [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) page
+     * prepare a user guide for Customizer
 
 #### 4. Translation and localization (L10n)
 
@@ -53,8 +54,6 @@
 * The development has moved on to 4.1 release, favoring Python over Gambas. Coding has not much changed since then, other than bug fixes.
 
 * The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) page is good place to knowing current issues of development.
-
-* You could be the [next developer for Customizer](https://github.com/clearkimura/Customizer/issues/70).
 
 #### 7. Anything else
 
