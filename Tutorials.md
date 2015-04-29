@@ -16,9 +16,14 @@
 
 #### Linux remastering help
 
+##### Featured topics
+
 * How to create a [minimalist ISO](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO)
 * Some [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes) when remastering.
 * [Help for 14.04 releases](https://github.com/clearkimura/Customizer/wiki/Help-for-14.04).
+
+##### Unordered
+
 * Without using `Install DEB` feature in Customizer, a Debian package could still be installed [by using `gdebi` this way](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400).
 * The newline in `/etc/casper.conf` [has a workaround](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205). Valid for 3.2 releases.
 * Working on two remix projects at same time [with virtual machine or dual monitor](https://github.com/clearkimura/Customizer/issues/38#issuecomment-30726752).
