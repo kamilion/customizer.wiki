@@ -21,3 +21,7 @@
 In addition to ISO images above, advanced users can also download [daily build and minimal tarballs](http://cdimage.ubuntu.com/) for upgrading to latest ISO image. Ensure that an ISO image has been loaded to Customizer before replacing existing build with a newer build found in tarball.
 
 For updating the daily builds, Ubuntu Community Help has explained on [their Wiki](https://help.ubuntu.com/community/ZsyncCdImage). Users with limited bandwidth should take note [this missing piece](http://askubuntu.com/a/439797) or [screenshot in this article](http://www.omgubuntu.co.uk/2013/01/how-to-update-an-ubuntu-daily-iso-using-zsync).
+
+#### ISO image compatibility
+
+For 12.10 and newer release of Ubuntu ISO images, using Customizer 4.1 is strongly recommended.
