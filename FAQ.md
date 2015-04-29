@@ -8,6 +8,8 @@
 
 #### 1. What can Customizer do actually?
 
+Customizer can do anything that doable within the chroot environment. Not only remaster using command line via Terminal, but also using graphical interface on Desktop via [Xephyr](http://en.wikipedia.org/wiki/Xephyr), which lacking in [Ubuntu Customization Kit](http://sourceforge.net/projects/uck/).
+
 #### 2. Who will use Customizer?
 
 #### 3. Where to ask help for remastering?
