@@ -24,4 +24,4 @@ For updating the daily builds, Ubuntu Community Help has explained on [their Wik
 
 #### ISO image compatibility
 
-For 12.10 and newer release of Ubuntu ISO images, users are advised to use the latest release of Customizer (at least 4.1 release).
+For 12.10 and newer releases of Ubuntu ISO image, users are advised to use the latest release of Customizer (at least 4.1 release).
