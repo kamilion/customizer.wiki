@@ -16,6 +16,10 @@ One important feature that other remastering tools lacking, is the option to con
 
 #### 2. Who will use Customizer?
 
+Customizer is suitable for users whom wanting to create Ubuntu-based remix for personal use. It is possible to create a distribution, provided branding is properly removed `[*]`.
+
+`[*]` Note that Customizer does not support [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) per se.
+
 #### 3. Where to ask help for remastering?
 
 > MEMO: Still in progress.
