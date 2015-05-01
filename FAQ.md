@@ -10,7 +10,7 @@
 
 Customizer can do anything that is doable within the chroot environment.
 
-Remastering is not only using command line via Terminal, but also using graphical interface on Desktop via [Xephyr](http://en.wikipedia.org/wiki/Xephyr)--lacked in [Ubuntu Customization Kit](http://sourceforge.net/projects/uck/).
+Remastering is not only using command line via Terminal, but also using graphical interface on Desktop via [Xephyr](http://en.wikipedia.org/wiki/Xephyr)--which lacked in [Ubuntu Customization Kit](http://sourceforge.net/projects/uck/).
 
 One important feature that other remastering tools lacking, is the option to continue from where the users had left earlier without starting all over again. Customizer has this option.
 
@@ -21,6 +21,12 @@ Customizer is suitable for users whom wanting to create Ubuntu-based remix for p
 `[*]` Note that Customizer does not support [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) per se.
 
 #### 3. Where to ask help for remastering?
+
+Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on random blog.
+
+You may try to ask at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/), [Super User](http://superuser.com/) and other sites. Still, your question may be [rejected](http://superuser.com/questions/367219/how-to-use-ubiquity-command-when-booting-ubuntu-live-cd) or [getting vague answers](http://superuser.com/questions/144887/creating-a-custom-ubuntu-iso), which is unsurprising.
+
+Prior to remastering, users are advised read the [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) to get the basic idea. Also, look up known issues and changes between [Ubuntu releases](https://wiki.ubuntu.com/Releases).
 
 > MEMO: Still in progress.
 
