@@ -10,7 +10,7 @@
 
 #### Tested guest system
 
-* Xubuntu 12.04 (Precise) `32-bit` [installed on a fixed-allocated VDI](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729) using Virtualbox 4.3 `32-bit`
+* Xubuntu 12.04 (Precise) `32-bit` [installed on a fixed-allocated VDI](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729) using [Oracle VM Virtualbox](https://www.virtualbox.org/) 4.3 `32-bit`
 
 **DISCLAIMER** The listed systems on this page are solely tested by Customizer Development Team and doesn't include every host system that works with Customizer.
 
