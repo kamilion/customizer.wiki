@@ -8,6 +8,10 @@
 * Linux Mint 17 (Qiana) `32-bit`
 * Entropy GNU/Linux `32-bit` `64-bit`
 
-**DISCLAIMER** The host systems listed on this page are solely tested by Customizer Development Team and doesn't include every host system that works with Customizer.
+#### Tested guest system
+
+* Xubuntu 12.04 (Precise) `32-bit` [installed on a fixed-allocated VDI](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729) using Virtualbox 4.3 `32-bit`
+
+**DISCLAIMER** The listed systems on this page are solely tested by Customizer Development Team and doesn't include every host system that works with Customizer.
 
 You may view the result from the [user feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform) for more general results. Although, this depends on feedback from users themselves.
