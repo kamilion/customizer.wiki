@@ -10,6 +10,8 @@
 > 4. There's no place for discussion, why?
 > 5. Customizer doesn't work for me, help!
 > 
+> Do you have other questions?
+> 
 > MEMO: Still in progress.
 
 #### 1. What can Customizer do actually?
@@ -44,7 +46,11 @@ For now, we have only [GitHub Issues section](https://github.com/clearkimura/Cus
 
 Blaming won't help and remastering isn't without problem. First of all, you should double-check your [working steps and environment](https://github.com/clearkimura/Customizer/wiki/First-guide).
 
-Then to ask for help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+Then for asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+
+#### Do you have other questions?
+
+If you have questions that doesn't appear on this FAQ page, you can submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new).
 
 > MEMO: Still in progress.
 
