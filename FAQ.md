@@ -8,6 +8,7 @@
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
 > 3. [Where to ask help for remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-where-to-ask-help-for-remastering)
 > 4. There's no place for discussion, why?
+> 5. Customizer doesn't work for me, help!
 > 
 > MEMO: Still in progress.
 
@@ -38,6 +39,12 @@ Prior to remastering, users are advised read the [First guide](https://github.co
 We had a forum, twice. First on Sourceforge.net (until late-2011), then organized by a contributor on Freeforums.org (early-2014). Not much activities, then had to be closed.
 
 For now, we have only [GitHub Issues section](https://github.com/clearkimura/Customizer/issues) for bug reports and questions related to Customizer. You can submit your suggestion for discussion place too.
+
+#### 5. Customizer doesn't work for me, help!
+
+Blaming won't help and remastering isn't without problem. First of all, you should double-check your [working steps and environment](https://github.com/clearkimura/Customizer/wiki/First-guide).
+
+Then to ask for help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
 > MEMO: Still in progress.
 
