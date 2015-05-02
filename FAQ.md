@@ -30,7 +30,7 @@ It's appealing to users wanting to install applications which are not pre-instal
 
 #### 3. Where to ask help for remastering?
 
-Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on random blog.
+Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs.
 
 You may try to ask at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/), [Super User](http://superuser.com/) and other sites. Still, your question may be [rejected](http://superuser.com/questions/367219/how-to-use-ubiquity-command-when-booting-ubuntu-live-cd) or [getting vague answers](http://superuser.com/questions/144887/creating-a-custom-ubuntu-iso), which is unsurprising.
 
@@ -40,13 +40,13 @@ Prior to remastering, users are advised read the [First guide](https://github.co
 
 We had a forum, twice. First on Sourceforge.net (until late-2011), then organized by a contributor on Freeforums.org (early-2014). Not much activities, then had to be closed.
 
-For now, we have only [GitHub Issues section](https://github.com/clearkimura/Customizer/issues) for bug reports and questions related to Customizer. You can submit your suggestion for discussion place too.
+For now, we have only [GitHub Issues](https://github.com/clearkimura/Customizer/issues) for bug reports and questions related to Customizer. You can submit your suggestion for discussion place too.
 
 #### 5. Customizer doesn't work for me, help!
 
 Blaming won't help and remastering isn't without problem. First of all, you should double-check your [working steps and environment](https://github.com/clearkimura/Customizer/wiki/First-guide).
 
-Then for asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+Then when asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
 #### Do you have other questions?
 
