@@ -4,7 +4,11 @@
 
 > **Contents**
 > 
-> MEMO: To be updated.
+> 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
+> 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
+> 3. [Where to ask help for remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-where-to-ask-help-for-remastering)
+> 
+> MEMO: Still in progress.
 
 #### 1. What can Customizer do actually?
 
