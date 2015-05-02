@@ -7,6 +7,7 @@
 > 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
 > 3. [Where to ask help for remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-where-to-ask-help-for-remastering)
+> 4. There's no place for discussion, why?
 > 
 > MEMO: Still in progress.
 
@@ -31,6 +32,12 @@ Short answer is, nowhere. Because remastering is such a niche interest, the so-c
 You may try to ask at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/), [Super User](http://superuser.com/) and other sites. Still, your question may be [rejected](http://superuser.com/questions/367219/how-to-use-ubiquity-command-when-booting-ubuntu-live-cd) or [getting vague answers](http://superuser.com/questions/144887/creating-a-custom-ubuntu-iso), which is unsurprising.
 
 Prior to remastering, users are advised read the [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) to get the basic idea. Also, look up known issues and changes between [Ubuntu releases](https://wiki.ubuntu.com/Releases).
+
+#### 4. There's no place for discussion, why?
+
+We had a forum, twice. First on Sourceforge.net (until late-2011), then organized by a contributor on Freeforums.org (early-2014). Not much activities, then had to be closed.
+
+For now, we have only [GitHub Issues section](https://github.com/clearkimura/Customizer/issues) for bug reports and questions related to Customizer. You can submit your suggestion for discussion place too.
 
 > MEMO: Still in progress.
 
