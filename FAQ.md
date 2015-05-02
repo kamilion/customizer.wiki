@@ -7,12 +7,10 @@
 > 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
 > 3. [Where to ask help for remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-where-to-ask-help-for-remastering)
-> 4. There's no place for discussion, why?
-> 5. Customizer doesn't work for me, help!
+> 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
+> 5. [Customizer doesn't work for me, help!](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-help)
 > 
-> Do you have other questions?
-> 
-> MEMO: Still in progress.
+> [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
 
 #### 1. What can Customizer do actually?
 
@@ -51,8 +49,6 @@ Then for asking help, explain properly what didn't work for you and provide rele
 #### Do you have other questions?
 
 If you have questions that doesn't appear on this FAQ page, you can submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new). Or, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
-
-> MEMO: Still in progress.
 
 `old faq begins`
 ***
