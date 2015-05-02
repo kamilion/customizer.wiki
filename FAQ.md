@@ -50,7 +50,7 @@ Then for asking help, explain properly what didn't work for you and provide rele
 
 #### Do you have other questions?
 
-If you have questions that doesn't appear on this FAQ page, you can submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new).
+If you have questions that doesn't appear on this FAQ page, you can submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new). Or, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
 
 > MEMO: Still in progress.
 
