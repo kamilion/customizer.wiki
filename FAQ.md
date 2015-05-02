@@ -13,7 +13,7 @@
 
 #### 1. What can Customizer do actually?
 
-Customizer can do anything that is doable within the chroot environment.
+Customizer can do anything that is doable within the chroot environment. That includes adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), packages and other customizations.
 
 Remastering is not only using command line via Terminal, but also using graphical interface on Desktop via [Xephyr](http://en.wikipedia.org/wiki/Xephyr)--which lacked in [Ubuntu Customization Kit](http://sourceforge.net/projects/uck/).
 
