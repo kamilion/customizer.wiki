@@ -37,12 +37,14 @@
 
 #### 4. Translation and localization (L10n)
 
+* Customizer has been made available in these languages:
+   * English (default)
+   * Bulgarian
+
 * For users fluent with English and other languages, you can translate Customizer into your native language. You can submit your translation by either way:
 
    * include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
-
    * [fork](https://github.com/clearkimura/Customizer/fork) the repository
-
    * send the translation files itself to `xakepa10@gmail.com`
 
 #### 5. Reporting bugs and push fixes
