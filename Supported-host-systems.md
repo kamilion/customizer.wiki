@@ -14,6 +14,6 @@
 
 #### Host system compatibility
 
-**Dislclaimer**: The listed systems on this page are solely tested by Customizer Development Team and doesn't include every host systems that work with Customizer.
+**Dislclaimer**: The listed systems on this page are solely tested by Customizer Development Team and doesn't include every host system that works with Customizer.
 
 For more general results, you may view the result from the [user feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform). Although, this depends on feedback from users themselves.
