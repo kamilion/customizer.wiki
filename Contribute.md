@@ -20,7 +20,9 @@
 
 #### 2. Provide useful feedbacks
 
-* For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work. Use the [feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
+* For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work.
+
+* To submit your feedback, use the [feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform). Users can also view the feedback result from the link.
 
 #### 3. Update resources and documentation
 
@@ -55,7 +57,7 @@
 
 * The development has moved on to 4.1 release, favoring Python over Gambas. Coding has not much changed since then, other than bug fixes.
 
-* The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) page is good place to knowing current issues of development.
+* The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) page is a good place to get started.
 
 #### 7. Anything else
 
