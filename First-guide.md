@@ -37,6 +37,9 @@
    sudo apt-get install git build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
    ```
 
+   > **REMARKS** Installing `python` meta package will pull `python2.7` anyway. This [should remain relevant](http://legacy.python.org/dev/peps/pep-0394/#abstract), as quoted by [this Ubuntu Wiki](https://wiki.ubuntu.com/Python/3).
+
+
 * Second, download latest release from **master** branch and install via `dpkg`:
 
    ```
