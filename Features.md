@@ -47,8 +47,20 @@ In the `Main` tab of Customizer GUI, it is the six buttons arranged in middle bo
 
 #### 4. Rebuild ISO
 
+In the `Main` tab of Customizer GUI, it is the second button from left, at bottom. Click this button to rebuild existing work into a new ISO image. The new ISO image will be saved at `$WORKDIR`.
+
+**Command-line method**, run `sudo customizer -r` in host Terminal.
+
 #### 5. QEMU
 
+In the `Main` tab of Customizer GUI, it is the third button from left, at bottom. Click this button to test run the new ISO image in QEMU virtual machine.
+
+**Command-line method**, run `sudo customizer -q` in host Terminal.
+
 #### 6. Clean
+
+In the `Main` tab of Customizer GUI, it is the right-most button at bottom. Click this button to delete existing work. This will *not* delete the new ISO image at `$WORKDIR`.
+
+**Command-line method**, run `sudo customizer -t` in host Terminal.
 
 TODO: Supporting text for first guide, explaining core features. Assigned to myself, @clearkimura.
