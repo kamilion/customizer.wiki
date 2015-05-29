@@ -1,3 +1,3 @@
-**Branding roles and case studies explained.**
+**Customizer doesn't support full rebranding per se, explained with concise facts about branding roles.**
 
-* TODO: Explain branding roles in brief and take real examples for case studies, such as Linux Mint vs Ubuntu; Nemo vs Nautilus; Iceweasel vs Firefox branding issues.
+**TODO :** Explain branding roles in brief and take real examples: Ubuntu trademark policy and Debian Iceweasel-GNU Icecat-Firefox branding issues.
