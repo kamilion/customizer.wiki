@@ -30,12 +30,9 @@ This project heavily relies on GitHub Wiki as main resource. While the Wiki may 
 
 That is when this project needs someone to update the resources and documentation. The following are good places to start:
 
-* [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page
-  * write a short tutorial, explaining how to use Customizer
-  * create a screencast to demonstrate using Customizer
+* [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page: Write a short tutorial, explaining how to use Customizer, or create a screencast to demonstrate using Customizer
 
-* [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) page
-  * prepare a user guide for Customizer
+* [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) page: Prepare a user guide for Customizer
 
 #### 4. Translation and localization (L10n)
 
@@ -45,9 +42,9 @@ Customizer has been made available in these languages:
 
 For users fluent with English and other languages, you can translate Customizer into your native language. You can submit your translation by either way:
 
-* include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
-* [fork](https://github.com/clearkimura/Customizer/fork) the repository
-* send the translation files itself to `xakepa10@gmail.com`
+* Include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
+* Create [fork](https://github.com/clearkimura/Customizer/fork) of the repository
+* Send the translation files itself to `xakepa10@gmail.com`
 
 #### 5. Reporting bugs and push fixes
 
