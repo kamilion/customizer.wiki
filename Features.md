@@ -31,17 +31,19 @@ In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Ed
 
 #### 3. Customization
 
-* **Edit sources**
+In the `Main` tab of Customizer GUI, it is the six buttons arranged in middle bottom. Click either one button at a time to use respective features.
 
-* **Terminal**
+* **Edit sources** This opens `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor, as root.
 
-* **Archive**
+* **Terminal** This opens the chroot Terminal. For **command-line method**, run `sudo customizer -c` in host Terminal.
 
-* **Desktop**
+* **Archive** This runs package manager found on ISO image, usually `synaptic`. For **command-line method**, run `sudo customizer -p` in host Terminal.
 
-* **Install DEB**
+* **Desktop** This runs graphical Desktop in a X-nested session via Xephyr. For **command-line method**, run `sudo customizer -x` in host Terminal.
 
-* **Execute hook**
+* **Install DEB** This opens a selection dialog window to choose target Debian package `.deb` file. For **command-line method**, edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
+
+* **Execute hook** This opens a selection dialog window to choose target script, such as `.sh` file. For **command-line method**, edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
 
 #### 4. Rebuild ISO
 
