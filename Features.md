@@ -27,7 +27,7 @@ In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Ed
 
 * **Hostname** -- The hostname for the Live CD session.
 
-**Command-line method** Edit line 5 and 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
+**Command-line method** Edit line 5 and line 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
 
 #### 3. Customization
 
@@ -47,7 +47,7 @@ In the `Main` tab of Customizer GUI, it is the six buttons arranged in middle bo
 
 #### 4. Rebuild ISO
 
-In the `Main` tab of Customizer GUI, it is the second button from left, at bottom. Click this button to rebuild existing work into a new ISO image. The new ISO image will be saved at `$WORKDIR`.
+In the `Main` tab of Customizer GUI, it is the second button from left, at bottom. Click this button to rebuild existing work into a new ISO image, that will be created at `$WORKDIR`.
 
 **Command-line method**, run `sudo customizer -r` in host Terminal.
 
