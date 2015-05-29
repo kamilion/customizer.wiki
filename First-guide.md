@@ -1,12 +1,16 @@
-**Users should read this before using Customizer. You need to know just three things below. Details have been moved into separate pages for simplicity.**
+**Users should read this before using Customizer. Details have been moved into separate pages for simplicity.**
 
 > **Contents**
+> 
+> [Three things to know](https://github.com/clearkimura/Customizer/wiki/First-guide#three-things-to-know)
 > 
 > 1. [How remastering works in Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#1-how-remastering-works-in-customizer)
 > 2. [How to install Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#2-how-to-install-customizer)
 > 3. [How to run and configure Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#3-how-to-run-and-configure-customizer)
 > 
 > [Ready for remastering?](https://github.com/clearkimura/Customizer/wiki/First-guide#ready-for-remastering)
+
+### Three things to know
 
 #### 1. How remastering works in Customizer
 
@@ -73,6 +77,6 @@
 
 * For additional option, edit `/usr/share/customizer/exclude.list` file. This file contains listing of least useful files on the extracted ISO image. When user rebuilds ISO, Customizer will delete the files according to this listing.
 
-#### Ready for remastering?
+### Ready for remastering?
 
 For basic workflow using Customizer and generic help, visit [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
