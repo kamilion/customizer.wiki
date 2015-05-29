@@ -24,10 +24,10 @@
 
    1. User installs and runs Customizer on a [supported host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems).
    2. User selects a [supported ISO image](https://github.com/clearkimura/Customizer/wiki/Supported-images); Customizer extracts to the working directory.
-   3. After extract, Customizer enables some features available on the ISO image.
-   4. User can do customization from Terminal, Desktop (X-nested session) and such.
+   3. After extract, Customizer checks features available on the ISO image.
+   4. User can do customization using [these features](https://github.com/clearkimura/Customizer/wiki/Features).
    5. User rebuilds ISO, which Customizer compresses into a new ISO image.
-   6. After rebuild, the new ISO image can be tested in QEMU or any virtual machine.
+   6. User can test run this new ISO image in QEMU or any virtual machine.
 
 * Customizer is merely a tool to make remastering easier for users. On the contrary, remastering process itself depends on users' initiatives.
 
