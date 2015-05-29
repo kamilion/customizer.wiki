@@ -33,49 +33,49 @@ Customizer is merely a tool to make remastering easier for users. On the contrar
 
 #### 2. How to install Customizer
 
-* The following method is recommended for host systems with `dpkg` support. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+The following method is recommended for host systems with `dpkg` support. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
-* First, install optimal dependencies:
+First, install optimal dependencies:
 
-   ```
-   sudo apt-get install git build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
-   ```
+```
+sudo apt-get install git build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
+```
 
-   > **REMARKS** Installing `python` meta package will pull `python2.7` anyway. This [should remain relevant](http://legacy.python.org/dev/peps/pep-0394/#abstract), as quoted by [this Ubuntu Wiki](https://wiki.ubuntu.com/Python/3).
+> **REMARKS** Installing `python` meta package will pull `python2.7` anyway. This [should remain relevant](http://legacy.python.org/dev/peps/pep-0394/#abstract), as quoted by [this Ubuntu Wiki](https://wiki.ubuntu.com/Python/3).
 
 
-* Second, download latest release from **master** branch and install via `dpkg`:
+Second, download latest release from **master** branch and install via `dpkg`:
 
-   ```
-   wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
-   tar zxvf master.tar.gz
-   cd Customizer-master
-   make deb
-   cd
-   sudo dpkg -i *.deb
-   ```
+```
+wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
+tar zxvf master.tar.gz
+cd Customizer-master
+make deb
+cd
+sudo dpkg -i *.deb
+```
 
-* The installation is now complete. If you wish to remove Customizer later, run `sudo dpkg -r customizer` from Terminal.
+The installation is now complete. If you wish to remove Customizer later, run `sudo dpkg -r customizer` from Terminal.
 
 #### 3. How to run and configure Customizer
 
-* Run the command-line interface (CLI) from Terminal:
+Run the command-line interface (CLI) from Terminal:
 
-  ```
-  sudo customizer -h
-  ```
+```
+sudo customizer -h
+```
 
-* Run the graphical user interface (GUI) from Terminal:
+Run the graphical user interface (GUI) from Terminal:
 
-  ```
-  sudo customizer-gui
-  ```
+```
+sudo customizer-gui
+```
 
-* For alternate methods, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice. This method varies according to your Desktop Environment, which is why not shown here.
+For alternate methods, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice. This method varies according to your Desktop Environment, which is why not shown here.
 
-* For basic configuration, edit `/etc/customizer.conf` file using Text Editor of your choice. This file contains settings which can be configured directly from the graphical user interface (GUI), in the **Settings** tab.
+For basic configuration, edit `/etc/customizer.conf` file using Text Editor of your choice. This file contains settings which can be configured directly from the graphical user interface (GUI), in the **Settings** tab.
 
-* For additional option, edit `/usr/share/customizer/exclude.list` file. This file contains listing of least useful files on the extracted ISO image. When user rebuilds ISO, Customizer will delete the files according to this listing.
+For additional option, edit `/usr/share/customizer/exclude.list` file. This file contains listing of least useful files on the extracted ISO image. When user rebuilds ISO, Customizer will delete the files according to this listing.
 
 ### Ready for remastering?
 
