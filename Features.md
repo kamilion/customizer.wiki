@@ -17,7 +17,7 @@
 
 In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click this button to select a supported ISO image file. Upon selection, Customizer will begin to extract.
 
-**Command-line method** Edit line 19 in `/etc/customizer.conf` in a text editor as root, save and run `sudo customizer -e` in host Terminal.
+**Command-line method :** Edit line 19 in `/etc/customizer.conf` in a text editor as root, save and run `sudo customizer -e` in host Terminal.
 
 #### 2. Configuration
 
@@ -27,7 +27,7 @@ In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Ed
 
 * **Hostname** -- The hostname for the Live CD session.
 
-**Command-line method** Edit line 5 and line 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
+**Command-line method :** Edit line 5 and line 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
 
 #### 3. Customization
 
@@ -35,32 +35,30 @@ In the `Main` tab of Customizer GUI, it is the six buttons arranged in middle bo
 
 * **Edit sources** -- This opens `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor, as root.
 
-* **Terminal** -- This opens the chroot Terminal. For **command-line method**, run `sudo customizer -c` in host Terminal.
+* **Terminal** -- This opens the chroot Terminal. **Command-line method :** Run `sudo customizer -c` in host Terminal.
 
-* **Archive** -- This runs package manager found on ISO image, usually `synaptic`. For **command-line method**, run `sudo customizer -p` in host Terminal.
+* **Archive** -- This runs package manager found on ISO image, usually `synaptic`. **Command-line method :**  Run `sudo customizer -p` in host Terminal.
 
-* **Desktop** -- This runs graphical Desktop in a X-nested session via Xephyr. For **command-line method**, run `sudo customizer -x` in host Terminal.
+* **Desktop** -- This runs graphical Desktop in a X-nested session via Xephyr. **Command-line method :**  Run `sudo customizer -x` in host Terminal.
 
-* **Install DEB** -- This opens a selection dialog window to choose target Debian package `.deb` file. For **command-line method**, edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
+* **Install DEB** -- This opens a selection dialog window to choose target Debian package `.deb` file. **Command-line method :** Edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
 
-* **Execute hook** -- This opens a selection dialog window to choose target script, such as `.sh` file. For **command-line method**, edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
+* **Execute hook** -- This opens a selection dialog window to choose target script, such as `.sh` file. **Command-line method :** Edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
 
 #### 4. Rebuild ISO
 
 In the `Main` tab of Customizer GUI, it is the second button from left, at bottom. Click this button to rebuild existing work into a new ISO image, that will be created at `$WORKDIR`.
 
-**Command-line method**, run `sudo customizer -r` in host Terminal.
+**Command-line method :** Run `sudo customizer -r` in host Terminal.
 
 #### 5. QEMU
 
 In the `Main` tab of Customizer GUI, it is the third button from left, at bottom. Click this button to test run the new ISO image in QEMU virtual machine.
 
-**Command-line method**, run `sudo customizer -q` in host Terminal.
+**Command-line method :** Run `sudo customizer -q` in host Terminal.
 
 #### 6. Clean
 
 In the `Main` tab of Customizer GUI, it is the right-most button at bottom. Click this button to delete existing work. This will *not* delete the new ISO image at `$WORKDIR`.
 
-**Command-line method**, run `sudo customizer -t` in host Terminal.
-
-TODO: Supporting text for first guide, explaining core features. Assigned to myself, @clearkimura.
+**Command-line method :** Run `sudo customizer -t` in host Terminal.
