@@ -1,6 +1,5 @@
 **Summary of core features in Customizer: Select ISO, Configuration, Customization, Rebuild ISO, QEMU, Clean.**
 
-
 > **Contents**
 > 
 > Core features
@@ -16,25 +15,29 @@
 
 #### 1. Select ISO
 
+In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click this button to select a supported ISO image file. Upon selection, Customizer will start extracting the image file.
+
+**Command-line method** Edit line 19 in `/etc/customizer.conf` as root, then run `sudo customizer -e`.
+
 #### 2. Configuration
 
-  * **Live user**
+* **Live user**
 
-  * **Hostname**
+* **Hostname**
 
 #### 3. Customization
 
-  * **Edit sources**
+* **Edit sources**
 
-  * **Terminal**
+* **Terminal**
 
-  * **Archive**
+* **Archive**
 
-  * **Desktop**
+* **Desktop**
 
-  * **Install DEB**
+* **Install DEB**
 
-  * **Execute hook**
+* **Execute hook**
 
 #### 4. Rebuild ISO
 
