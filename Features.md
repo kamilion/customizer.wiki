@@ -21,9 +21,13 @@ In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click
 
 #### 2. Configuration
 
-* **Live user**
+In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Edit text in these fields to name of choice.
 
-* **Hostname**
+* **Live user** The username for the Live CD session.
+
+* **Hostname** The hostname for the Live CD session.
+
+**Command-line method** Edit line 5 and 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
 
 #### 3. Customization
 
