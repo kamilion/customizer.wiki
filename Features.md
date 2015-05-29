@@ -2,14 +2,14 @@
 
 > **Contents**
 > 
-> Core features
+> [Core features](https://github.com/clearkimura/Customizer/wiki/Features#core-features)
 >
-> 1. Select ISO
-> 2. Configuration
-> 3. Customization
-> 4. Rebuild ISO
-> 5. QEMU
-> 6. Clean
+> 1. [Select ISO](https://github.com/clearkimura/Customizer/wiki/Features#1-select-iso)
+> 2. [Configuration](https://github.com/clearkimura/Customizer/wiki/Features#2-configuration)
+> 3. [Customization](https://github.com/clearkimura/Customizer/wiki/Features#3-customization)
+> 4. [Rebuild ISO](https://github.com/clearkimura/Customizer/wiki/Features#4-rebuild-iso)
+> 5. [QEMU](https://github.com/clearkimura/Customizer/wiki/Features#5-qemu)
+> 6. [Clean](https://github.com/clearkimura/Customizer/wiki/Features#6-clean)
 
 ### Core features
 
