@@ -23,9 +23,9 @@ In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click
 
 In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Edit text in these fields to name of choice.
 
-* **Live user** The username for the Live CD session.
+* **Live user** -- The username for the Live CD session.
 
-* **Hostname** The hostname for the Live CD session.
+* **Hostname** -- The hostname for the Live CD session.
 
 **Command-line method** Edit line 5 and 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
 
@@ -33,17 +33,17 @@ In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Ed
 
 In the `Main` tab of Customizer GUI, it is the six buttons arranged in middle bottom. Click either one button at a time to use respective features.
 
-* **Edit sources** This opens `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor, as root.
+* **Edit sources** -- This opens `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor, as root.
 
-* **Terminal** This opens the chroot Terminal. For **command-line method**, run `sudo customizer -c` in host Terminal.
+* **Terminal** -- This opens the chroot Terminal. For **command-line method**, run `sudo customizer -c` in host Terminal.
 
-* **Archive** This runs package manager found on ISO image, usually `synaptic`. For **command-line method**, run `sudo customizer -p` in host Terminal.
+* **Archive** -- This runs package manager found on ISO image, usually `synaptic`. For **command-line method**, run `sudo customizer -p` in host Terminal.
 
-* **Desktop** This runs graphical Desktop in a X-nested session via Xephyr. For **command-line method**, run `sudo customizer -x` in host Terminal.
+* **Desktop** -- This runs graphical Desktop in a X-nested session via Xephyr. For **command-line method**, run `sudo customizer -x` in host Terminal.
 
-* **Install DEB** This opens a selection dialog window to choose target Debian package `.deb` file. For **command-line method**, edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
+* **Install DEB** -- This opens a selection dialog window to choose target Debian package `.deb` file. For **command-line method**, edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
 
-* **Execute hook** This opens a selection dialog window to choose target script, such as `.sh` file. For **command-line method**, edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
+* **Execute hook** -- This opens a selection dialog window to choose target script, such as `.sh` file. For **command-line method**, edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
 
 #### 4. Rebuild ISO
 
