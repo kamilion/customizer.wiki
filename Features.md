@@ -15,9 +15,9 @@
 
 #### 1. Select ISO
 
-In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click this button to select a supported ISO image file. Upon selection, Customizer will start extracting the image file.
+In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click this button to select a supported ISO image file. Upon selection, Customizer will begin to extract.
 
-**Command-line method** Edit line 19 in `/etc/customizer.conf` as root, then run `sudo customizer -e`.
+**Command-line method** Edit line 19 in `/etc/customizer.conf` in a text editor as root, save and run `sudo customizer -e` in host Terminal.
 
 #### 2. Configuration
 
