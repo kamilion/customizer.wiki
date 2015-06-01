@@ -1,8 +1,8 @@
-#### Frequently Asked Questions
-
 **This page may be updated from time to time. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
 
 > **Contents**
+> 
+> [Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ/_edit#frequently-asked-questions)
 > 
 > 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
@@ -11,6 +11,8 @@
 > 5. [Customizer doesn't work for me, help!](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-help)
 > 
 > [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
+
+### Frequently asked questions
 
 #### 1. What can Customizer do actually?
 
@@ -46,6 +48,6 @@ Blaming won't help and remastering isn't without problem. First of all, you shou
 
 Then when asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
-#### Do you have other questions?
+### Do you have other questions?
 
 If you have questions that doesn't appear on this FAQ page, you can submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new). Or, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
