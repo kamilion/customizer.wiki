@@ -8,6 +8,6 @@ The README will contain a link to this page, so that README itself need *not* to
 
 ***
 
-* MEMO: The Customizer GUI from **master** branch has `About` tab, which contain list of contributors copied from old README in **gambas3** branch. Either to hard copy the list from this page or, just the link to this page (undecided).
+**MEMO :** The Customizer GUI from **master** branch has `About` tab, which contain list of contributors copied from old README in **gambas3** branch. Either to hard copy the list from this page or, just the link to this page (undecided).
 
-* TODO: Decide a number of categories i.e. type of contribution for the credit (refer to some examples of other projects online); and compile list of contributors from e-mail, issues and such.
+**TODO :** This page is assigned to myself, @clearkimura. List of contributors already compiled into draft, just need little more time to decide listing manner.
