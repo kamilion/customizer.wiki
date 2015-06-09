@@ -1,4 +1,4 @@
-**Summary of core features in Customizer: Select ISO, Configuration, Customization, Rebuild ISO, QEMU, Clean.**
+**Summary of core, extra and other features in Customizer.**
 
 > **Contents**
 > 
@@ -10,6 +10,11 @@
 > 4. [Rebuild ISO](https://github.com/clearkimura/Customizer/wiki/Features#4-rebuild-iso)
 > 5. [QEMU](https://github.com/clearkimura/Customizer/wiki/Features#5-qemu)
 > 6. [Clean](https://github.com/clearkimura/Customizer/wiki/Features#6-clean)
+> 
+> Extra features
+> 
+> Other features
+> 
 
 ### Core features
 
@@ -23,27 +28,55 @@ In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click
 
 In the `Main` tab of Customizer GUI, it is the two text fields at middle top. Edit text in these fields to name of choice.
 
-* **Live user** -- The username for the Live CD session.
+##### 2.1 Live user
 
-* **Hostname** -- The hostname for the Live CD session.
+The username for the Live CD session.
 
-**Command-line method :** Edit line 5 and line 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
+**Command-line method :** Edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
+
+##### 2.2 Hostname
+
+The hostname for the Live CD session.
+
+**Command-line method :** Edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` in a text editor as root and save the file.
 
 #### 3. Customization
 
 In the `Main` tab of Customizer GUI, it is the six buttons arranged in middle bottom. Click either one button at a time to use respective features.
 
-* **Edit sources** -- This opens `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor, as root.
+##### 3.1 Edit sources
 
-* **Terminal** -- This opens the chroot Terminal. **Command-line method :** Run `sudo customizer -c` in host Terminal.
+This opens `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor, as root.
 
-* **Archive** -- This runs package manager found on ISO image, usually `synaptic`. **Command-line method :**  Run `sudo customizer -p` in host Terminal.
+##### 3.2 Terminal
 
-* **Desktop** -- This runs graphical Desktop in a X-nested session via Xephyr. **Command-line method :**  Run `sudo customizer -x` in host Terminal.
+This opens the chroot Terminal.
 
-* **Install DEB** -- This opens a selection dialog window to choose target Debian package `.deb` file. **Command-line method :** Edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
+**Command-line method :** Run `sudo customizer -c` in host Terminal.
 
-* **Execute hook** -- This opens a selection dialog window to choose target script, such as `.sh` file. **Command-line method :** Edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
+##### 3.3 Archive
+
+This runs package manager found on ISO image, usually `synaptic`.
+
+**Command-line method :**  Run `sudo customizer -p` in host Terminal.
+
+##### 3.4 Desktop
+
+This runs graphical Desktop in a X-nested session via Xephyr.
+
+**Command-line method :**  Run `sudo customizer -x` in host Terminal.
+
+##### 3.5 Install DEB
+
+This opens a selection dialog window to choose target Debian package `.deb` file.
+
+**Command-line method :** Edit line 20 in `/etc/customizer.conf`, then run `sudo customizer -d` in host Terminal.
+
+##### 3.6 Execute hook
+
+This opens a selection dialog window to choose target script, such as `.sh` file.
+
+**Command-line method :** Edit line 21 in `/etc/customizer.conf`, then run `sudo customizer -k` in host Terminal.
 
 #### 4. Rebuild ISO
 
@@ -62,3 +95,7 @@ In the `Main` tab of Customizer GUI, it is the third button from left, at bottom
 In the `Main` tab of Customizer GUI, it is the right-most button at bottom. Click this button to delete existing work. This will *not* delete the new ISO image at `$WORKDIR`.
 
 **Command-line method :** Run `sudo customizer -t` in host Terminal.
+
+### Extra features
+
+### Other features
