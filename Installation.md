@@ -1,20 +1,30 @@
-**If the method in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) somehow didn't work, or you want to work *without* package manager support and such, then this page is for you.**
+**These are alternative methods to install Customizer.**
 
-* To install latest release alternatively, follow **Install minimal dependencies**, then either **Install via `make install`** or **Install via `git`**.
+> **Contents**
+> 
+> Minimal dependencies
+> 
+> Alternative methods
+>
+> 1. Install via `make install`
+> 2. Install via `git`
+> 3. Install using script (3.2 release only)
+> 4. Install from PPA (3.2 release only)
+> 
 
-* To install 3.2 releases, follow either **Install using script** or **Install from PPA**.
+### Minimal dependencies
 
-***
-#### Install minimal dependencies
+The only difference with optimal dependencies is, these packages `git dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools` were removed from the minimal dependencies.
 
 ```
-sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu
+sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm --no-install-recommends
 ```
 
-**OPTIONAL** Include `--no-install-recommends` at the end of command above to install these dependencies without additional packages.
+### Alternative methods
 
-***
-#### Install via `make install`
+The [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) recommends to install via `dpkg`.  If that somehow didn't work, or you want to work *without* package manager support and such, then use other methods below.
+
+#### 1. Install via `make install`
 
 ```
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
@@ -25,8 +35,9 @@ sudo touch tr/fake.qm
 sudo make install
 ```
 
-***
-#### Install via `git`
+#### 2. Install via `git`
+
+When using this method, if you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
 
 ```
 sudo apt-get install git
@@ -35,12 +46,11 @@ make ELEVATOR=pkexec
 sudo make install
 ```
 
-**IMPORTANT** If you do not have [PolicyKit](http://www.freedesktop.org/wiki/Software/polkit/) on your system, you can replace `pkexec` with `gksu`, `kdesu`, `kdesudo` or any other alternative.
+If installation fails, run the last three lines of `sudo [...]` commands in `make install` method. More details refer to [issue #85](https://github.com/clearkimura/Customizer/issues/85).
 
-**REMARKS** If installation fails, run the last three lines of `sudo [...]` commands in earlier method. More details refer to [issue #85](https://github.com/clearkimura/Customizer/issues/85).
+#### 3. Install using script (3.2 release only)
 
-***
-#### Install using script
+When using this method, the script will install the dependencies for you.
 
 ```
 wget https://dl.dropboxusercontent.com/u/54183088/install.sh
@@ -48,10 +58,9 @@ chmod +x install.sh
 sudo ./install.sh -b gambas3 -i
 ```
 
-**BE CAREFUL** The using script method is included for reference. This method may be used to install 3.2.3 release from **gambas3** branch--means outdated.
+#### 4. Install from PPA (3.2 release only)
 
-***
-#### Install from PPA
+When using this method, the APT package manager will install the dependencies for you.
 
 ```
 sudo add-apt-repository ppa:customizer-dev-team/stable
@@ -60,5 +69,3 @@ sudo apt-get install customizer
 ```
 
 **IMPORTANT** To install on 12.10 and 13.10, replace the PPA path with `ppa:customizer-dev-team/devel` after the `add-apt-repository` command in the first line.
-
-**BE CAREFUL** The PPA method is included for reference. This method may be used as last resort, but the provided packages are 3.2 releases--means outdated.
