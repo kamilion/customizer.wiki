@@ -78,7 +78,7 @@ Alternatively, you can also run the graphical user interface (GUI) from applicat
 
 For basic configuration, look in the **Settings** tab in Customizer GUI. Or, edit `/etc/customizer.conf` file in a text editor.
 
-For additional option, edit `/usr/share/customizer/exclude.list` file. This file contains listing of least useful files on the extracted ISO image. When user rebuilds ISO, Customizer will delete the files according to this listing.
+For additional option, edit `/usr/share/customizer/exclude.list` file. When user rebuilds ISO, Customizer will delete the files according to this listing.
 
 ### Ready for remastering?
 
