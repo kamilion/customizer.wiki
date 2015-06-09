@@ -2,19 +2,19 @@
 
 > **Contents**
 > 
-> Minimal dependencies
+> [Minimal dependencies](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies)
 > 
-> Alternative methods
+> [Alternative methods](https://github.com/clearkimura/Customizer/wiki/Installation#alternative-methods)
 >
-> 1. Install via `make install`
-> 2. Install via `git`
-> 3. Install using script (3.2 release only)
-> 4. Install from PPA (3.2 release only)
+> 1. [Install via `make install`](https://github.com/clearkimura/Customizer/wiki/Installation#1-install-via-make-install)
+> 2. [Install via `git`](https://github.com/clearkimura/Customizer/wiki/Installation#2-install-via-git)
+> 3. [Install using script (3.2 release only)](https://github.com/clearkimura/Customizer/wiki/Installation#3-install-using-script-32-release-only)
+> 4. [Install from PPA (3.2 release only)](https://github.com/clearkimura/Customizer/wiki/Installation#4-install-from-ppa-32-release-only)
 > 
 
 ### Minimal dependencies
 
-The only difference with optimal dependencies is, these packages `git dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools` were removed from the minimal dependencies.
+The only difference with optimal dependencies is, these packages `git dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools` were removed from below.
 
 ```
 sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm --no-install-recommends
@@ -46,7 +46,7 @@ make ELEVATOR=pkexec
 sudo make install
 ```
 
-If installation fails, run the last three lines of `sudo [...]` commands in `make install` method. More details refer to [issue #85](https://github.com/clearkimura/Customizer/issues/85).
+**IMPORTANT** If installation fails, run the last three lines of `sudo [...]` commands in `make install` method. More details refer to [issue #85](https://github.com/clearkimura/Customizer/issues/85).
 
 #### 3. Install using script (3.2 release only)
 
