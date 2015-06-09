@@ -1,6 +1,6 @@
-**Branding explained. No, Customizer doesn't support full rebranding per se.**
+**Branding explained. And no, Customizer doesn't support full rebranding per se.**
 
-While remix [has been explained](https://github.com/clearkimura/Customizer/wiki/Definition) separately, it is closely related to branding, which has something to do with trademark policy. For Ubuntu, [Canonical is the owner of the trademark](https://lwn.net/Articles/232003/).
+While remix [has been explained](https://github.com/clearkimura/Customizer/wiki/Definition) separately, it is closely related to branding or the trademark policy. For Ubuntu, [Canonical is the owner of the trademark](https://lwn.net/Articles/232003/).
 
 Since mid-2013, the trademark policy is now referred to [Intellectual property rights policy](http://www.ubuntu.com/legal/terms-and-policies/intellectual-property-policy) that has been published by Canonical Limited.
 
