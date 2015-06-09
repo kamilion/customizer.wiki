@@ -108,6 +108,6 @@ In the `Extra` tab of Customizer GUI, it is the two buttons at top half of windo
 
 ### Other features
 
-The faster way to replace current ISO image is to use `Select ISO` button directly. This is equivalent to the the orderly steps "click `Clean`, wait, click `Select ISO`".
-
 Even Customizer GUI is closed, any unfinished work will remain intact as long as the `Select ISO` or `Clean` button is *not* clicked. Customizer allows users to continue from last time the work has been left.
+
+The faster way to replace current ISO image is to use `Select ISO` button directly. This is equivalent to the the orderly steps "click `Clean`, wait, click `Select ISO`".
