@@ -104,7 +104,7 @@ In the `Main` tab of Customizer GUI, it is the right-most button at bottom. Clic
 
 ### Extra features
 
-In the `Extra` tab of Customizer GUI, it is the two buttons at top half of window. Click one button at a time to open `$WORKDIR/FileSystem` or `$WORKDIR/ISO` directory in a File manager.
+In the `Extra` tab of Customizer GUI, it is the two buttons at top half. Click one button at a time to open `$WORKDIR/FileSystem` or `$WORKDIR/ISO` directory in a file manager.
 
 ### Other features
 
