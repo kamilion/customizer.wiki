@@ -2,6 +2,8 @@
 
 > **Contents**
 > 
+> [Introduction](https://github.com/clearkimura/Customizer/wiki/First-guide#introduction)
+> 
 > [Three things to know](https://github.com/clearkimura/Customizer/wiki/First-guide#three-things-to-know)
 > 
 > 1. [How remastering works in Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#1-how-remastering-works-in-customizer)
@@ -10,15 +12,16 @@
 > 
 > [Ready for remastering?](https://github.com/clearkimura/Customizer/wiki/First-guide#ready-for-remastering)
 
+### Introduction
+
+Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any supported ISO images with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
+
+
 ### Three things to know
 
 #### 1. How remastering works in Customizer
 
-Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any supported ISO images with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
-
-Remastering in Customizer *doesn't* require users to follow [this lengthy instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [creating chroot environment on Ubuntu](https://help.ubuntu.com/community/DebootstrapChroot) by themselves.
-
-Users are expected to know at least [`apt-get`](http://linux.die.net/man/8/apt-get) and some command-line tools, because graphical method is often limited in chroot environment.
+Customizer makes remastering easier than these [instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [manual chroot](https://help.ubuntu.com/community/DebootstrapChroot). Still, users should know at least [`apt-get`](http://linux.die.net/man/8/apt-get) and some command-line tools.
 
 The general workflow:
 
@@ -29,7 +32,7 @@ The general workflow:
 5. User rebuilds ISO, which Customizer compresses into a new ISO image.
 6. User can test run this new ISO image in QEMU or any virtual machine.
 
-Customizer is merely a tool to make remastering easier for users. On the contrary, remastering process itself depends on users' initiatives.
+Customizer is convenient tool for remastering users. On the contrary, the remastering process itself (step 4) depends on users' initiatives.
 
 #### 2. How to install Customizer
 
