@@ -32,7 +32,7 @@ The general workflow:
 5. User rebuilds ISO, which Customizer compresses into a new ISO image.
 6. User can test run this new ISO image in QEMU or any virtual machine.
 
-Customizer is convenient tool for remastering users. On the contrary, the remastering process itself (step 4) depends on users' initiatives.
+Customizer is a convenient tool for remastering needs. On the contrary, the remastering process itself (step 4) depends on users' initiatives.
 
 #### 2. How to install Customizer
 
