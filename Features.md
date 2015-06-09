@@ -2,6 +2,8 @@
 
 > **Contents**
 > 
+> [Default settings](https://github.com/clearkimura/Customizer/wiki/Features#default-settings)
+> 
 > [Core features](https://github.com/clearkimura/Customizer/wiki/Features#core-features)
 >
 > 1. [Select ISO](https://github.com/clearkimura/Customizer/wiki/Features#1-select-iso)
@@ -11,10 +13,14 @@
 > 5. [QEMU](https://github.com/clearkimura/Customizer/wiki/Features#5-qemu)
 > 6. [Clean](https://github.com/clearkimura/Customizer/wiki/Features#6-clean)
 > 
-> Extra features
+> [Extra features](https://github.com/clearkimura/Customizer/wiki/Features#extra-features)
 > 
-> Other features
+> [Other features](https://github.com/clearkimura/Customizer/wiki/Features#other-features)
 > 
+
+### Default settings
+
+The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Core features
 
@@ -98,4 +104,10 @@ In the `Main` tab of Customizer GUI, it is the right-most button at bottom. Clic
 
 ### Extra features
 
+In the `Extra` tab of Customizer GUI, it is the two buttons at top half of window. Click one button at a time to open `$WORKDIR/FileSystem` or `$WORKDIR/ISO` directory in a File manager.
+
 ### Other features
+
+The faster way to replace current ISO image is to use `Select ISO` button directly. This is equivalent to the the orderly steps "click `Clean`, wait, click `Select ISO`".
+
+Even Customizer GUI is closed, any unfinished work will remain intact as long as the `Select ISO` or `Clean` button is *not* clicked. Customizer allows users to continue from last time the work has been left.
