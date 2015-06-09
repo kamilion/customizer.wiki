@@ -1,4 +1,4 @@
-**Users should read this before using Customizer. Details have been moved into separate pages for simplicity.**
+**Probably the most concisely written guide for Customizer.**
 
 > **Contents**
 > 
@@ -44,7 +44,7 @@ First, install optimal dependencies:
 sudo apt-get install git build-essential fakeroot make binutils g++ python python-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools --no-install-recommends
 ```
 
-> **REMARKS** Installing `python` meta package will pull `python2.7` anyway. This [should remain relevant](http://legacy.python.org/dev/peps/pep-0394/#abstract), as quoted by [this Ubuntu Wiki](https://wiki.ubuntu.com/Python/3).
+> Installing `python` meta package will pull `python2.7` anyway. This [should remain relevant](http://legacy.python.org/dev/peps/pep-0394/#abstract), as quoted by [this Ubuntu Wiki](https://wiki.ubuntu.com/Python/3).
 
 
 Second, download latest release from **master** branch and install via `dpkg`:
@@ -74,9 +74,9 @@ Run the graphical user interface (GUI) from Terminal:
 sudo customizer-gui
 ```
 
-For alternate methods, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice. This method varies according to your Desktop Environment, which is why not shown here.
+Alternatively, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice.
 
-For basic configuration, edit `/etc/customizer.conf` file using Text Editor of your choice. This file contains settings which can be configured directly from the graphical user interface (GUI), in the **Settings** tab.
+For basic configuration, look in the **Settings** tab in Customizer GUI. Or, edit `/etc/customizer.conf` file in a text editor.
 
 For additional option, edit `/usr/share/customizer/exclude.list` file. This file contains listing of least useful files on the extracted ISO image. When user rebuilds ISO, Customizer will delete the files according to this listing.
 
