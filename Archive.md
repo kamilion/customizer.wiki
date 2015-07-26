@@ -14,6 +14,8 @@ Not found as 2015.03.08 (Who will review first?)
 
 #### 3.2 releases on press
 
+2014.12.04 -- Customizer is suggested in [an answer by labnut](http://askubuntu.com/a/556703/37165) on askubuntu.com, following "great success to make a customised boot flash drive"
+
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
 
 2014.06.10 -- [VinhDucanh at Linux Mint forum](http://forums.linuxmint.com/viewtopic.php?t=167514&p=861038#p873391) quoted that Customizer is being used by a Linux Mint remix called [Flawless Server](http://flawless-server.com/). Can be traced back to late-2013 using base image of Linux Mint 15 MATE AMD64 (based on Ubuntu 13.04) via Internet Archive Wayback Machine.
