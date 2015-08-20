@@ -39,6 +39,7 @@ That is when this project needs someone to update the resources and documentatio
 Customizer has been made available in these languages:
 * English (default)
 * Bulgarian
+* Korean
 
 For users fluent with English and other languages, you can translate Customizer into your native language. You can submit your translation by either way:
 
