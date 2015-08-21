@@ -36,7 +36,7 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 
 #### 2. How to install Customizer
 
-The following method will install the latest release from master branch, for host systems with dpkg support. For alternate releases and methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+The following method will install the latest release from **master** branch, for host systems with `dpkg` support. For alternate releases and methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
 First, install optimal dependencies:
 
@@ -47,7 +47,7 @@ sudo apt-get install git build-essential fakeroot make binutils g++ python pytho
 > Installing `python` meta package will pull `python2.7` anyway. This [should remain relevant](http://legacy.python.org/dev/peps/pep-0394/#abstract), as quoted by [this Ubuntu Wiki](https://wiki.ubuntu.com/Python/3).
 
 
-Second, download latest release from **master** branch and install via `dpkg`:
+Second, download and install the latest release:
 
 ```
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
@@ -58,7 +58,7 @@ cd
 sudo dpkg -i *.deb
 ```
 
-The installation is now complete. If you wish to remove Customizer later, run `sudo dpkg -r customizer` from Terminal.
+The installation is now complete. Later if you wish to remove Customizer, run `sudo dpkg -r customizer` from Terminal.
 
 #### 3. How to run and configure Customizer
 
