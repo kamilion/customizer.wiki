@@ -36,7 +36,7 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 
 #### 2. How to install Customizer
 
-The following method is recommended for host systems with `dpkg` support. For alternate methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
+The following method will install the latest release from master branch, for host systems with dpkg support. For alternate releases and methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
 
 First, install optimal dependencies:
 
