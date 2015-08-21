@@ -1,11 +1,3 @@
-**Attributions and thanks to contributors of Customizer.**
+**The content of this page has been moved permanently to the repository.**
 
-This page has been recreated to contain the fullest list of contributors, whom had given help to Customizer project since late 2011 and prior, if any.
-
-> The list comes here.
-
-***
-
-**MEMO :** The Customizer GUI from **master** branch has `About` tab, which contain list of contributors copied from old README in **gambas3** branch. Either to hard copy the list from this page or, just the link to this page (undecided).
-
-**TODO :** This page is assigned to myself, @clearkimura. List of contributors already compiled into draft, but might need to compile into spreadsheet instead.
+**You can view the full list of contributors in the master branch (link is not ready).**
