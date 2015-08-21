@@ -4,7 +4,7 @@
 > 
 > [Minimal dependencies](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies)
 > 
-> [Alternative releases](https://github.com/clearkimura/Customizer/wiki/Installation/_edit#alternative-releases)
+> [Previous releases](https://github.com/clearkimura/Customizer/wiki/Installation/_edit#previous-releases)
 > 
 > [Alternative methods](https://github.com/clearkimura/Customizer/wiki/Installation#alternative-methods)
 >
@@ -22,12 +22,12 @@ The only difference with optimal dependencies is, these packages `git dpkg-dev d
 sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm --no-install-recommends
 ```
 
-### Alternative releases
+### Previous releases
 
 Besides the latest release, you have option to install previous releases for testing and fallback experience. You can download from the following sources.
 
-* [View old releases on GitHub](https://github.com/clearkimura/Customizer/releases)
-* [View old releases on Dropbox](https://www.dropbox.com/sh/n84jfi30ar43rmj/AACZO-wZ908zIDuT_Ph08DmCa?dl=0)
+* [View previous releases on GitHub](https://github.com/clearkimura/Customizer/releases)
+* [View previous releases on Dropbox](https://www.dropbox.com/sh/n84jfi30ar43rmj/AACZO-wZ908zIDuT_Ph08DmCa?dl=0)
 
 ### Alternative methods
 
