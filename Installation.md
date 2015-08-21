@@ -4,7 +4,7 @@
 > 
 > [Minimal dependencies](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies)
 > 
-> [Previous releases](https://github.com/clearkimura/Customizer/wiki/Installation/_edit#previous-releases)
+> [Previous releases](https://github.com/clearkimura/Customizer/wiki/Installation#previous-releases)
 > 
 > [Alternative methods](https://github.com/clearkimura/Customizer/wiki/Installation#alternative-methods)
 >
