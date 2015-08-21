@@ -20,7 +20,7 @@ Customizer can do anything that is doable within the chroot environment. That in
 
 Remastering is not only using command line via Terminal, but also using graphical interface on Desktop via [Xephyr](http://en.wikipedia.org/wiki/Xephyr)--which lacked in [Ubuntu Customization Kit](http://sourceforge.net/projects/uck/).
 
-One important feature that other remastering tools lacking, is the option to continue from where the users had left earlier without starting all over again. Customizer has [this feature](https://github.com/clearkimura/Customizer/wiki/Features#other-features).
+One important feature that other remastering tools lacking, is the option to continue from where the users had left earlier without starting all over again--Customizer [features this](https://github.com/clearkimura/Customizer/wiki/Features#other-features).
 
 #### 2. Who will use Customizer?
 
