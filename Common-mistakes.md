@@ -1,8 +1,10 @@
 **Customizer failed to remaster? These may be the reasons.**
 
-* Working directory is located at a non-Linux/Unix compatible filesystem such as `vfat` and `fuseblk`, [causing extract ISO to fail](https://github.com/clearkimura/Customizer/issues/94#issuecomment-93238346). Use at least `ext3` filesystem, duh.
+* Your host machine either has insufficient memory or `swap` has been turned off for whatever reason (this is applicable to users with older machines).
 
 * Working directory has insufficient free space, causing Customizer not able to extract ISO or it will keep trying endlessly. Do work somehere with much free space.
+
+* Working directory is located at a non-Linux/Unix compatible filesystem such as `vfat` and `fuseblk`, [causing extract ISO to fail](https://github.com/clearkimura/Customizer/issues/94#issuecomment-93238346). Use at least `ext3` filesystem, duh.
 
 * Whenever kernel is updated and older one is removed, make sure `update-grub` command is run, [otherwise cannot login into Live CD](https://github.com/clearkimura/Customizer/issues/75#issuecomment-54748583).
 
