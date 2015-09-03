@@ -48,6 +48,8 @@ For now, we have only [GitHub Issues](https://github.com/clearkimura/Customizer/
 
 Blaming won't help and remastering isn't without problem. First of all, you should double-check your [working steps and environment](https://github.com/clearkimura/Customizer/wiki/First-guide).
 
+Also, you might want to ensure that you didn't do any [of these common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes). Be patient and persistent to ensure that you are doing things correctly.
+
 Then when asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
 ### Likely asked questions
