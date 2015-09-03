@@ -2,7 +2,7 @@
 
 > **Contents**
 > 
-> [Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#frequently-asked-questions)
+> [A. Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#frequently-asked-questions)
 > 
 > 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
@@ -10,11 +10,11 @@
 > 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
 > 5. [Customizer doesn't work for me, help!](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-help)
 > 
-> [Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#likely-asked-questions)
+> [B. Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#likely-asked-questions)
 > 
 > [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
 
-### Frequently asked questions
+### A. Frequently asked questions
 
 #### 1. What can Customizer do actually?
 
@@ -52,7 +52,12 @@ Also, you might want to ensure that you didn't do any [of these common mistakes]
 
 Then when asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
-### Likely asked questions
+### B. Likely asked questions
+
+#### 1. What are the minimum requirements?
+#### 2. What are compatible distros and releases?
+#### 3. How about distro with EFI support?
+> Just tentative questions, may be subject to changes
 
 ### Do you have other questions?
 
