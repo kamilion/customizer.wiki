@@ -2,13 +2,15 @@
 
 > **Contents**
 > 
-> [Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ/_edit#frequently-asked-questions)
+> [Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#frequently-asked-questions)
 > 
 > 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
 > 3. [Where to ask help for remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-where-to-ask-help-for-remastering)
 > 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
 > 5. [Customizer doesn't work for me, help!](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-help)
+> 
+> [Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#likely-asked-questions)
 > 
 > [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
 
@@ -47,6 +49,8 @@ For now, we have only [GitHub Issues](https://github.com/clearkimura/Customizer/
 Blaming won't help and remastering isn't without problem. First of all, you should double-check your [working steps and environment](https://github.com/clearkimura/Customizer/wiki/First-guide).
 
 Then when asking help, explain properly what didn't work for you and provide relevant details. Submit your issue by following [this guideline and steps](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+
+### Likely asked questions
 
 ### Do you have other questions?
 
