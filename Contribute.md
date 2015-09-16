@@ -59,4 +59,4 @@ The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-n
 
 #### 7. Anything else
 
-Send your enquiry and contact us at `clearkimura@gmail.com` and `xakepa10@gmail.com`.
+Send your enquiry by creating [new issue](https://github.com/clearkimura/Customizer/issues/new). Else, contact the [development team members in the list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors).
