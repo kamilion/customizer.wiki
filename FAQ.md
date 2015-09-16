@@ -2,7 +2,7 @@
 
 > **Contents**
 > 
-> [A. Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#frequently-asked-questions)
+> A. [Frequently asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#a-frequently-asked-questions)
 > 
 > 1. [What can Customizer do actually?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-can-customizer-do-actually)
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
@@ -10,7 +10,11 @@
 > 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
 > 5. [Customizer doesn't work for me, help!](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-help)
 > 
-> [B. Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#likely-asked-questions)
+> B. [Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#b-likely-asked-questions)
+> 
+> 1. [What are the minimum requirements?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-are-the-minimum-requirements)
+> 2. [What are compatible distros and releases?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-what-are-compatible-distros-and-releases)
+> 3. [How about distro with EFI support?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-how-about-distro-with-efi-support)
 > 
 > [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
 
