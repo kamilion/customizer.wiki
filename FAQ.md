@@ -43,9 +43,20 @@ Blaming won't help and remastering isn't without problem. Check your working ste
 ### B. Likely asked questions
 
 #### 1. What are the minimum requirements?
+
+The requirements for running and using Customizer as follows.
+* Intel Celeron 1.5 GHz or better
+* 512 MB RAM or more
+* free disk space is at least twice the size of ISO file to be remastered
+* UNIX and UNIX-like operating system ( Linux, BSD )
+
 #### 2. What are compatible distros and releases?
+
+Any Ubuntu-based, Live CD ISO images are [supported images](https://github.com/clearkimura/Customizer/wiki/Supported-images). The smallest supported image is Ubuntu Mini Remix. See [issue #76](https://github.com/clearkimura/Customizer/issues/76) to discuss about support for recent releases of Ubuntu ISO image.
+
 #### 3. How about distro with EFI support?
-> Just tentative questions, may be subject to changes
+
+Remastering ISO images with EFI support seems to be rarely discussed here. See [issue #99](https://github.com/clearkimura/Customizer/issues/99) for some clues.
 
 ### Do you have other questions?
 
