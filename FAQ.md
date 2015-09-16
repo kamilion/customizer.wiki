@@ -38,7 +38,7 @@ We had a forum, twice. First on Sourceforge.net (until late-2011) and later on F
 
 #### 5. Customizer doesn't work for me, help!
 
-Blaming won't help and remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes), if any. When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+Blaming won't help and remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and check any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes). When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
 ### B. Likely asked questions
 
