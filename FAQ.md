@@ -52,11 +52,11 @@ The requirements for running and using Customizer as follows.
 
 #### 2. What are compatible distros and releases?
 
-Any Ubuntu-based, Live CD ISO images are [supported images](https://github.com/clearkimura/Customizer/wiki/Supported-images). The smallest supported image is Ubuntu Mini Remix. See [issue #76](https://github.com/clearkimura/Customizer/issues/76) to discuss about support for recent releases of Ubuntu ISO image.
+Any Ubuntu-based, Live CD ISO images are [supported images](https://github.com/clearkimura/Customizer/wiki/Supported-images). The smallest supported image is Ubuntu Mini Remix. For known issues in recent releases of Ubuntu ISO image, see [issue #76](https://github.com/clearkimura/Customizer/issues/76).
 
 #### 3. How about distro with EFI support?
 
-Remastering ISO images with EFI support seems to be rarely discussed here. See [issue #99](https://github.com/clearkimura/Customizer/issues/99) for some clues.
+Remastering ISO images with EFI support seems to be rarely discussed here. The only clue we have is [issue #99](https://github.com/clearkimura/Customizer/issues/99).
 
 ### Do you have other questions?
 
