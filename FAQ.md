@@ -22,7 +22,7 @@
 
 #### 1. What can Customizer do actually?
 
-Customizer can do anything that is doable within the chroot environment; Adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. Remastering is possible from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
+Customizer can do anything that is doable within the chroot environment: adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. Remastering is possible from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
 
 #### 2. Who will use Customizer?
 
@@ -30,15 +30,15 @@ Customizer is for users who want to create Ubuntu-based remix for personal use. 
 
 #### 3. Where to ask help for remastering?
 
-Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/), [Unix & Linux Stack Exchange](http://unix.stackexchange.com/) and such. Users are advised read the [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) to get the basic idea.
+Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) and [Unix & Linux Stack Exchange](http://unix.stackexchange.com/).
 
 #### 4. There's no place for discussion, why?
 
-We had a forum, twice. First on Sourceforge.net (until late-2011), then organized by a contributor on Freeforums.org (early-2014). Not much activities, then had to be closed. Now we have only [GitHub Issues](https://github.com/clearkimura/Customizer/issues) for bug reports and questions related to Customizer. You can submit your suggestion for discussion place also.
+We had a forum, twice. First on Sourceforge.net (until late-2011), then organized by a contributor on Freeforums.org (early-2014). Not much activities, then had to be closed. Now we have only [GitHub Issues](https://github.com/clearkimura/Customizer/issues) for bug reports, questions and suggestions related to Customizer.
 
 #### 5. Customizer doesn't work for me, help!
 
-Blaming won't help and remastering isn't without problem. First of all, verify your [working steps and environment](https://github.com/clearkimura/Customizer/wiki/First-guide). Then look at [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes), if you made any. When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+Blaming won't help and remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes), if any. When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
 
 ### B. Likely asked questions
 
