@@ -34,7 +34,7 @@ Short answer is, nowhere. Because remastering is such a niche interest, the so-c
 
 #### 4. There's no place for discussion, why?
 
-We had a forum, twice. First on Sourceforge.net (until late-2011), then organized by a contributor on Freeforums.org (early-2014). Not much activities, then had to be closed. Now we have only [GitHub Issues](https://github.com/clearkimura/Customizer/issues) for bug reports, questions and suggestions related to Customizer.
+We had a forum, twice. First on Sourceforge.net (until late-2011) and later on Freeforums.org (early-2014) by a contributor. Not much activities, then closed. Nowadays, [GitHub Issues](https://github.com/clearkimura/Customizer/issues) handles bug reports, questions and suggestions related to Customizer.
 
 #### 5. Customizer doesn't work for me, help!
 
