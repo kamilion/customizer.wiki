@@ -4,4 +4,4 @@
 
 ![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-410-gui-trusty.png)
 
-**This project still has room for improvement. Would you like to [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute)?**
+**Use the sidebar menu on the right to navigate within Customizer Wiki.**
