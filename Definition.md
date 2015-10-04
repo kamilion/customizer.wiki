@@ -1,4 +1,4 @@
-**Preparing users to be knowledgeable: Don't call it 'distro'.**
+**Preparing users to be knowledgeable: Don't call it 'distro'. You are creating a remix and not distribution.**
 
 This may be the first concise reading [[1](#r1)] following release of the official guide [[2](#r2)], to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
 
@@ -26,11 +26,11 @@ Example spins: Fedora Security Spins, etc.
 
 **Conclusion**
 
-Users shall acknowledge that what Customizer creates is a 'remix' and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
-
 Literally, being a 'remix', users should give credits to the sourced works. Else, you are ripping off someone's work, as properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist). The credit is noteworthy, especially when the remix would be distributed to the public.
 
 Should you be doing all the hard works of developer--to compile the source code, do full rebranding of your own, troubleshoot and fixing bugs on your own and getting an official recognition--then, congrats: you can finally call your work as 'distro'.
+
+**TL;DR** What Customizer creates is a 'remix' and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
 
 ---
 **References**
