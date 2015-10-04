@@ -8,7 +8,7 @@
 
 #### 1. Help others in anyway
 
-If you have experienced using Customizer and want to help this project, consider leave useful comments in the [latest issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a [new issue](https://github.com/clearkimura/Customizer/issues/new) and give suggestions on how to help others.
+If you have experienced using Customizer and want to help this project, consider leave useful comments in the [latest issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a new issue to give suggestions on how to help others.
 
 #### 2. Report bugs and submit fixes
 
@@ -26,4 +26,4 @@ English [en] is the default language in Customizer. So far it has been translate
 
 ### How to join
 
-If you are interested to maintain Customizer, leave a comment under [this issue](https://github.com/clearkimura/Customizer/issues/70). For more information, contact the development team members [in the contributor list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors).
+If you are interested to maintain Customizer, leave a comment under [this issue #70](https://github.com/clearkimura/Customizer/issues/70). For more information, contact the development team members [in the contributor list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors).
