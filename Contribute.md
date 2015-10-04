@@ -1,23 +1,24 @@
-**Customizer, like any open source projects, lives by its contributors. If you are using Customizer, provide your [feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).**
+**Like any open source projects, Customizer lives by its contributors. If you are using Customizer, provide your [feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).**
 
 > **Contents**
 > 
 > Temporarily emptied for clean up
 
-#### 1. Support and helping users
+### How to help
 
-If you have been using Customizer or remastering Ubuntu-based ISO images, that's great! The easiest way for you to help is, to explain other users how you did that.
+#### 1. Help others in anyway
 
-This project lacking place for active discussion. We used to have a forum, twice, but went hiatus forever. Any [suggestion](https://github.com/clearkimura/Customizer/issues/new)?
+Many users are unfamiliar to the remastering process. If you have experienced using Customizer and want to help this project, consider leave useful comments in the [latest issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a [new issue](https://github.com/clearkimura/Customizer/issues/new) and give suggestions on how to help others.
 
-Should there be any discussion on Customizer elsewhere, we'd be happy to quote a link in the [archive](https://github.com/clearkimura/Customizer/wiki/Archive).
+> More howtos under here
 
-#### 2. Provide useful feedbacks
+### How to join
 
-For users whom already using Customizer to do remastering, your feedback is important to let others know what worked and didn't work.
+> Include notes to register on GitHub
+> 
+> Include brief descriptions and link to issue #70
 
-To submit your feedback, use the [feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform). Users can also view the feedback result from the link.
-
+****
 #### 3. Update resources and documentation
 
 This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated.
