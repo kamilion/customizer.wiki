@@ -14,6 +14,10 @@ If you have experienced using Customizer and want to help this project, consider
 
 To report bugs, create a new issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission). To submit fixes, first you need to [fork the repository](https://help.github.com/articles/fork-a-repo/) (usually **master** branch) and commit your fix there. Finally make a [pull request](https://help.github.com/articles/using-pull-requests/), which will be reviewed and merged upon confirmation.
 
+#### 3. Improve the Wiki
+
+This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. Notably, this project is lacking decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for user reference.
+
 > More howtos under here
 
 ### How to join
@@ -23,16 +27,6 @@ To report bugs, create a new issue by following [this guideline](https://github.
 > Include brief descriptions and link to issue #70
 
 ****
-#### 3. Update resources and documentation
-
-This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated.
-
-That is when this project needs someone to update the resources and documentation. The following are good places to start:
-
-* [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page: Write a short tutorial, explaining how to use Customizer, or create a screencast to demonstrate using Customizer
-
-* [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) page: Prepare a user guide for Customizer
-
 #### 4. Translation and localization (L10n)
 
 Customizer has been made available in these languages:
