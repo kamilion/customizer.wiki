@@ -1,4 +1,4 @@
-**Preparing users to be knowledgeable: Don't call it 'distro'. You are creating a remix and not distribution.**
+**Preparing users to be knowledgeable: Don't call it 'distro'. You are most likely creating a remix and not a distribution.**
 
 This may be the first concise reading [[1](#r1)] following release of the official guide [[2](#r2)], to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
 
