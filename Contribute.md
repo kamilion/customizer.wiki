@@ -8,7 +8,11 @@
 
 #### 1. Help others in anyway
 
-Many users are unfamiliar to the remastering process. If you have experienced using Customizer and want to help this project, consider leave useful comments in the [latest issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a [new issue](https://github.com/clearkimura/Customizer/issues/new) and give suggestions on how to help others.
+If you have experienced using Customizer and want to help this project, consider leave useful comments in the [latest issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a [new issue](https://github.com/clearkimura/Customizer/issues/new) and give suggestions on how to help others.
+
+#### 2. Report bugs and submit fixes
+
+To report bugs, create a new issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission). To submit fixes, first you need to [fork the repository](https://help.github.com/articles/fork-a-repo/) (usually **master** branch) and commit your fix there. Finally make a [pull request](https://help.github.com/articles/using-pull-requests/), which will be reviewed and merged upon confirmation.
 
 > More howtos under here
 
@@ -41,10 +45,6 @@ For users fluent with English and other languages, you can translate Customizer 
 * Include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
 * Create [fork](https://github.com/clearkimura/Customizer/fork) of the repository
 * Send the translation files itself to `xakepa10@gmail.com`
-
-#### 5. Reporting bugs and push fixes
-
-At times, you may enocunter bugs while using Customizer. If you do, then follow the [issue submission guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) before creating [an issue](https://github.com/clearkimura/Customizer/issues/new) to report.
 
 #### 6. Join the development team
 
