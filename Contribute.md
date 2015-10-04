@@ -16,7 +16,7 @@ To report bugs, create a new issue by following [this guideline](https://github.
 
 #### 3. Improve the Wiki
 
-This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. Notably, this project is lacking decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for user reference.
+This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. This project is missing decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for users. See also [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes).
 
 #### 4. Provide translations
 
@@ -26,17 +26,4 @@ English [en] is the default language in Customizer. So far it has been translate
 
 ### How to join
 
-> Include notes to register on GitHub
-> 
-> Include brief descriptions and link to issue #70
-
-****
-#### 6. Join the development team
-
-The development has moved on to 4.1 release, favoring Python over Gambas. Coding has not much changed since then, other than bug fixes.
-
-The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) page is a good place to get started.
-
-#### 7. Anything else
-
-Send your enquiry by creating [new issue](https://github.com/clearkimura/Customizer/issues/new). Else, contact the [development team members in the list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors).
+If you are interested to maintain Customizer, leave a comment under [this issue](https://github.com/clearkimura/Customizer/issues/70). For more information, contact the development team members [in the contributor list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors).
