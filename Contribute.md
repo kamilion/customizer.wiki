@@ -2,7 +2,14 @@
 
 > **Contents**
 > 
-> Temporarily emptied for clean up
+> [How to help](https://github.com/clearkimura/Customizer/wiki/Contribute#how-to-help)
+> 
+> 1. [Help others in anyway](https://github.com/clearkimura/Customizer/wiki/Contribute#1-help-others-in-anyway)
+> 2. [Report bugs and submit fixes](https://github.com/clearkimura/Customizer/wiki/Contribute#2-report-bugs-and-submit-fixes)
+> 3. [Improve the Wiki](https://github.com/clearkimura/Customizer/wiki/Contribute#3-improve-the-wiki)
+> 4. [Provide translations](https://github.com/clearkimura/Customizer/wiki/Contribute#4-provide-translations)
+> 
+> [How to join](https://github.com/clearkimura/Customizer/wiki/Contribute#how-to-join)
 
 ### How to help
 
