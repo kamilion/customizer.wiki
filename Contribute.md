@@ -1,14 +1,8 @@
-**Customizer always depends on your help and support.**
+**Customizer, like any open source projects, lives by its contributors. If you are using Customizer, provide your [feedback here](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).**
 
 > **Contents**
 > 
-> 1. [Support and helping users](https://github.com/clearkimura/Customizer/wiki/Contribute#1-support-and-helping-users)
-> 2. [Provide useful feedbacks](https://github.com/clearkimura/Customizer/wiki/Contribute#2-provide-useful-feedbacks)
-> 3. [Update resources and documentation](https://github.com/clearkimura/Customizer/wiki/Contribute#3-update-resources-and-documentation)
-> 4. [Translation and localization (L10n)](https://github.com/clearkimura/Customizer/wiki/Contribute#4-translation-and-localization-l10n)
-> 5. [Reporting bugs and push fixes](https://github.com/clearkimura/Customizer/wiki/Contribute#5-reporting-bugs-and-push-fixes)
-> 6. [Join the development team](https://github.com/clearkimura/Customizer/wiki/Contribute#6-join-the-development-team)
-> 7. [Anything else](https://github.com/clearkimura/Customizer/wiki/Contribute#7-anything-else)
+> Temporarily emptied for clean up
 
 #### 1. Support and helping users
 
