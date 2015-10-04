@@ -18,7 +18,11 @@ To report bugs, create a new issue by following [this guideline](https://github.
 
 This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. Notably, this project is lacking decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for user reference.
 
-> More howtos under here
+#### 4. Provide translations
+
+You can translate Customizer from English into your native language. You can either submit as [new issue](https://github.com/clearkimura/Customizer/issues/new) with the link to translation files, or fork the repository and make pull request, or send the translation files itself to `xakepa10@gmail.com`.
+
+So far, Customizer is available in these languages: English [en], Bulgarian [bg], Korean [ko].
 
 ### How to join
 
@@ -27,19 +31,6 @@ This project heavily relies on GitHub Wiki as main resource. While the Wiki may 
 > Include brief descriptions and link to issue #70
 
 ****
-#### 4. Translation and localization (L10n)
-
-Customizer has been made available in these languages:
-* English (default)
-* Bulgarian
-* Korean
-
-For users fluent with English and other languages, you can translate Customizer into your native language. You can submit your translation by either way:
-
-* Include the link to translation files and submit as [new issue](https://github.com/clearkimura/Customizer/issues/new)
-* Create [fork](https://github.com/clearkimura/Customizer/fork) of the repository
-* Send the translation files itself to `xakepa10@gmail.com`
-
 #### 6. Join the development team
 
 The development has moved on to 4.1 release, favoring Python over Gambas. Coding has not much changed since then, other than bug fixes.
