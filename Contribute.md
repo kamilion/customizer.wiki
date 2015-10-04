@@ -8,7 +8,7 @@
 
 #### 1. Help others in anyway
 
-If you have experienced using Customizer and want to help this project, consider leave useful comments in the [latest issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a new issue to give suggestions on how to help others.
+If you have experienced using Customizer and want to help this project, consider leaving useful comments for [any open issues](https://github.com/clearkimura/Customizer/issues) for everyone's reference. You can also create a new issue to give suggestions on how to help others.
 
 #### 2. Report bugs and submit fixes
 
@@ -16,7 +16,7 @@ To report bugs, create a new issue by following [this guideline](https://github.
 
 #### 3. Improve the Wiki
 
-This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. This project is missing decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for users. See also [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes).
+This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. This project is missing decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for users; The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) are similarly poor.
 
 #### 4. Provide translations
 
