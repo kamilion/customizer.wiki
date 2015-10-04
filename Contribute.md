@@ -22,7 +22,7 @@ This project heavily relies on GitHub Wiki as main resource. While the Wiki may 
 
 You can translate Customizer from English into your native language. You can either submit as [new issue](https://github.com/clearkimura/Customizer/issues/new) with the link to translation files, or fork the repository and make pull request, or send the translation files itself to `xakepa10@gmail.com`.
 
-Customizer default language is English [en] and has been translated into these languages: Bulgarian [bg], Korean [ko].
+English [en] is the default language in Customizer. So far it has been translated into these languages: Bulgarian [bg], Korean [ko].
 
 ### How to join
 
