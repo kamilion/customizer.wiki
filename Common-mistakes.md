@@ -8,6 +8,10 @@
 
 * Working directory is located at a non-Linux/Unix compatible filesystem such as `vfat` and `fuseblk`, [causing extract ISO to fail](https://github.com/clearkimura/Customizer/issues/94#issuecomment-93238346). Use at least `ext3` filesystem, duh.
 
+**You assumed it works virtually the same**
+
+* Installation medium is using dynamic allocation, causing [random failure when extracting image](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729). Use a fixed allocated medium instead.
+
 **You forgot to update**
 
 * Whenever kernel is updated and older one is removed, make sure `update-grub` command is run, [otherwise cannot login into Live CD](https://github.com/clearkimura/Customizer/issues/75#issuecomment-54748583).
