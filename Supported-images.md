@@ -1,4 +1,4 @@
-**Customizer reportedly works with these ISO images. In general, any Ubuntu-based ISO images could work. Recent Ubuntu releases [may have issues](https://github.com/clearkimura/Customizer/issues/76).**
+**Customizer reportedly works with these ISO images. In general, any Ubuntu-based Live CD/DVD images could work. Recent Ubuntu releases [may have issues](https://github.com/clearkimura/Customizer/issues/76).**
 
 #### Ubuntu and official flavours
 * Ubuntu &nbsp;&nbsp;&nbsp;<http://www.ubuntu.com/download/desktop>
@@ -26,6 +26,4 @@ For updating the daily builds, Ubuntu Community Help has explained on [their Wik
 
 For 12.10 and newer releases of Ubuntu ISO image, use at least Customizer 4.1. For 15.04 and newer releases, use the latest Customizer 4.1.1 (as commit 2a7864f). Other ISO images such as alternate, server and minimal are [different and unsupported](https://github.com/clearkimura/Customizer/wiki/Different-images).
 
-**Disclaimer**: This page doesn't include every ISO image that works with Customizer. Likewise, the Customizer Development Team doesn't always test every releases.
-
-For more general results, you may view the result from the [user feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform). Although, this depends on feedback from users themselves.
+This page doesn't include every ISO image that works with Customizer. Likewise, the Customizer Development Team doesn't always test every releases. For more general results, you may view the result from the [user feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).
