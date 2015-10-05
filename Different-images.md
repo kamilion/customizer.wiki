@@ -1,4 +1,4 @@
-**Besides Live CD/DVD images, other images are unsupported. These images are different and doesn't work with Customizer.**
+**Besides Live CD/DVD images, other images are unsupported. These images are different and don't work with Customizer.**
 
 **Minimal CD**
 
