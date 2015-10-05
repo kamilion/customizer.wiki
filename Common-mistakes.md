@@ -1,12 +1,10 @@
 **Remastering is not without problems. But are you really facing issues? You might have actually done these mistakes.**
 
-**You didn't prepare**
+**You assumed it works**
 
 * Your host machine either has insufficient memory or `swap` has been turned off for whatever reason (this is applicable to users with older machines).
 
 * Working directory has insufficient free space, causing Customizer not able to extract ISO or it will keep trying endlessly. Do work somehere with much free space.
-
-**You assumed it works**
 
 * Working directory is located at a non-Linux/Unix compatible filesystem such as `vfat` and `fuseblk`, [causing extract ISO to fail](https://github.com/clearkimura/Customizer/issues/94#issuecomment-93238346). Use at least `ext3` filesystem, duh.
 
