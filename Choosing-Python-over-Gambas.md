@@ -1,6 +1,6 @@
 **Early releases were using Bash scripts and Gambas 2, then ported to Gambas 3. However, the 4.x release has been rewritten in Python and PyQt.**
 
-Choosing **Python + Qt** over **Bash + Gambas** had the following advantages:
+Choosing Python and PyQt had the following advantages:
 
  1. No glue code: Python bindings for Qt (PyQt4) are used thus, calling sub-processes is avoided as much as possible with native exceptions handling that are used across backends and frontends.
 
