@@ -2,13 +2,11 @@
 * [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide)
 * [Questions and answers](https://github.com/clearkimura/Customizer/wiki/FAQ)
 
-##### Showcase
-* [Screenshots](https://github.com/clearkimura/Customizer/wiki/Screenshots)
-* [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials)
-
 ##### Documentation
-* [Developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes)
+* [Screenshots](https://github.com/clearkimura/Customizer/wiki/Screenshots)
 * [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals)
+* [Tutorials and howtos](https://github.com/clearkimura/Customizer/wiki/Tutorials)
+* [Developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes)
 
 ##### Community and support
 * [Contribute to this project](https://github.com/clearkimura/Customizer/wiki/Contribute)
