@@ -1,4 +1,4 @@
-**The 4.x release has been rewritten in Python for reasons.**
+**The 3.x release was developed using Gambas 2, then ported to Gambas 3. However, the 4.x release has been rewritten in Python.**
 
 Choosing **Python + Qt** over **Bash + Gambas** had the following advantages:
 
