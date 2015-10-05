@@ -19,4 +19,5 @@
 **You ignored the notes**
 
 * Known issues in [Ubuntu releases](https://wiki.ubuntu.com/Releases) that you are remastering. Check the release notes.
-   > Additionally, Ubuntu-based derivatives have their own issues and may inherit known issues in Ubuntu per se.
+
+* Additionally, Ubuntu-based derivatives have their own issues and may inherit known issues in Ubuntu per se.
