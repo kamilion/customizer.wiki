@@ -2,6 +2,8 @@
 
 > **Contents**
 > 
+> [List of advice](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#list-of-advice)
+> 
 > 1. [Don't install recommended packages](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#1-dont-install-recommended-packages)
 > 2. [Purge unnecessary locales](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#2-purge-unnecessary-locales)
 > 3. [Delete boot files before creating the filesystem.squashfs](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#3-delete-boot-files-before-creating-the-filesystemsquashfs)
@@ -10,6 +12,10 @@
 > 6. [Install and run BleachBit](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#6-install-and-run-bleachbit)
 > 7. [Install only native applications](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#7-install-only-native-applications)
 > 8. [Forget about 'eye candy'](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#8-forget-about-eye-candy)
+> 
+> [Beyond this list]()
+
+### List of advice
 
 #### 1. Don't install recommended packages
 
@@ -123,3 +129,7 @@ Eye candy is the pleasing feature that displays animations and effects. Notably,
 **PROS 8.** Saves some space and lower resource consumptions.
 
 **CONS 8.** Limited animation and effects on lightweight environments; No turning desktops and such.
+
+### Beyond this list
+
+Some text comes here.
