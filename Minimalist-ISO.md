@@ -67,7 +67,7 @@ Don't install the Xorg meta package. Instead, you can choose to install minimal 
 apt-get install xserver-xorg xinit
 ```
 
-This will reduce significant amount of disk space. However, some hardware may not function properly on your machine. If so, you will have to install necessary drivers that are needed for your machine.
+This will reduce significant amount of disk space. However, some hardware may not function properly on your machine. If so, install the necessary driver only.
 
 #### 5. Don't use full desktop environment
 
@@ -85,7 +85,7 @@ This will reduce significant amount of disk space. But if you are used to a full
 
 #### 6. Install and run BleachBit
 
-If you have enabled "universe" repository, install Bleachbit. It can delete locales like `localepurge`, but has more options to clean your system thoroughly, with selective options.
+If you have enabled "universe" repository, install Bleachbit. It can delete locales like `localepurge`, with more filters to clean thoroughly, with selective options.
 
 ```
 apt-get install bleachbit
