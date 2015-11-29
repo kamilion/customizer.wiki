@@ -13,7 +13,7 @@
 > 7. [Install only native applications](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#7-install-only-native-applications)
 > 8. [Forget about 'eye candy'](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#8-forget-about-eye-candy)
 > 
-> [Beyond this list]()
+> [Beyond this list](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO#beyond-this-list)
 
 ### List of advice
 
@@ -132,4 +132,4 @@ Eye candy is the pleasing feature that displays animations and effects. Notably,
 
 ### Beyond this list
 
-Some text comes here.
+While the listed advice are never exhausive, these are good places to start for most users. Ultimately, the key to creating minimalist ISO images is being selective.
