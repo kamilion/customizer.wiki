@@ -30,11 +30,7 @@ In Customizer GUI, select **Main** tab and click **Select ISO** button, then sel
 
 In Customizer GUI, select **Main** tab and edit the text fields by changing the name to another name of choice. Use only lowercase characters (a-z) for best compatibility.
 
-##### 2.1 Live user
-
 Click the text field under **Live user** to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
-
-##### 2.2 Hostname
 
 Click the text field under **Hostname** to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
@@ -42,27 +38,15 @@ Click the text field under **Hostname** to change the hostname for the Live CD s
 
 In Customizer GUI, select **Main** tab and click one button at a time to use the feature.
 
-##### 3.1 Edit sources
-
 Click on **Edit sources** button to open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
-
-##### 3.2 Terminal
 
 Click on **Terminal** button to open the chroot Terminal, which is automatically run as root. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
 
-##### 3.3 Archive
-
 Click on **Archive** button to run package manager found on ISO image, usually `synaptic`. Else, run `sudo customizer -p` in the host Terminal.
-
-##### 3.4 Desktop
 
 Click on **Desktop** button to run graphical Desktop in a X-nested session via Xephyr. Else, run `sudo customizer -x` in the host Terminal.
 
-##### 3.5 Install DEB
-
 Click on **Install DEB** button to open a selection dialog window to choose target Debian package `.deb` file. Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
-
-##### 3.6 Execute hook
 
 Click on **Execute hook** button to open a selection dialog window to choose target script, such as `.sh` file. Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
 
