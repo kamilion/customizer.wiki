@@ -97,12 +97,12 @@ This will reduce at least 20 MB or more amount of disk space. However, using Ble
 
 For example, you can install KDE applications in GNOME desktop environment. But this requires you to install KDE and Qt dependencies, which are usually not used by applications in GNOME. Hence, this also applies to other cases below:
 
-- Install only GTK applications in GNOME, Xfce, LXDE environment
+- Install only GTK+ applications in GNOME, Xfce, LXDE environment
 - Install only Qt applications in KDE environment
 - Avoid applications based on Java
 - Avoid applications based on Mono
 
-Unity is the default interface since Ubuntu 11.04 (Natty Narwhal). If you choose to install Unity as your desktop environment, you will most likely need both GTK and Qt dependencies. More recent Unity releases depend only on Qt.
+Unity is the default interface since Ubuntu 11.04 (Natty Narwhal). If you choose to install Unity as your desktop environment, you will most likely need both GTK+ and Qt dependencies. More recent Unity releases depend only on Qt.
 
 This will reduce at least 20 MB for removing Mono and more than 100 MB for removing Java. However, it can be difficult to give up popular but non-native applications.
 
