@@ -28,19 +28,19 @@ In Customizer GUI, select **Main** tab and click **Select ISO** button to open a
 
 #### 2. Configuration
 
-In Customizer GUI, select **Main** tab and edit the text fields by changing the name to another name of choice. Use only lowercased alphanumeric characters (a-z,0-9) for best compatibility.
+In Customizer GUI, select **Main** tab and edit the text fields by changing the name to another name of choice. Use only lowercase characters (a-z) for best compatibility.
 
 ##### 2.1 Live user
 
-In the text field under **Live user**, change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root and save the file.
+In the text field under **Live user**, change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root. Then, save and close the file.
 
 ##### 2.2 Hostname
 
-In the text field under **Hostname**, change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root and save the file.
+In the text field under **Hostname**, change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root. Then, save and close the file.
 
 #### 3. Customization
 
-In Customizer GUI, select **Main** tab and click one button at a time to use respective features.
+In Customizer GUI, select **Main** tab and click one button at a time to use the feature.
 
 ##### 3.1 Edit sources
 
@@ -68,7 +68,9 @@ Click on **Execute hook** button to open a selection dialog window to choose tar
 
 #### 4. Rebuild ISO
 
-In Customizer GUI, select **Main** tab and click **Rebuild ISO** button to rebuild existing work into a new ISO image, that will be created at `$WORKDIR`. Else, run `sudo customizer -r` in the host Terminal.
+In Customizer GUI, select **Main** tab and click **Rebuild ISO** button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
+
+The ISO image will be created at `$WORKDIR` as root. User can create a copy of the ISO image in other location for backups.
 
 #### 5. QEMU
 
@@ -76,7 +78,9 @@ In Customizer GUI, select **Main** tab and click **QEMU** button to test run the
 
 #### 6. Clean
 
-In Customizer GUI, select **Main** tab and click **Clean** button to delete existing work. This will *not* delete the new ISO image at `$WORKDIR`. Else, run `sudo customizer -t` in the host Terminal.
+In Customizer GUI, select **Main** tab and click **Clean** button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
+
+Anyway, this action will *not* delete the existing ISO image at `$WORKDIR`. User must delete the existing ISO image manually as root.
 
 ### B. Extra
 
