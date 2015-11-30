@@ -2,7 +2,7 @@
 
 > **Contents**
 >
-> A. [Main](https://github.com/clearkimura/Customizer/wiki/Features#a-extra)
+> A. [Main](https://github.com/clearkimura/Customizer/wiki/Features#a-main)
 > 
 > 1. [Select ISO](https://github.com/clearkimura/Customizer/wiki/Features#1-select-iso)
 > 2. [Configuration](https://github.com/clearkimura/Customizer/wiki/Features#2-configuration)
@@ -16,7 +16,7 @@
 > 1. [Browse FileSystem](https://github.com/clearkimura/Customizer/wiki/Features#1-browse-filesystem)
 > 2. [Browse ISO](https://github.com/clearkimura/Customizer/wiki/Features#2-browse-iso)
 > 
-> C. [Settings](https://github.com/clearkimura/Customizer/wiki/Features#c-extra)
+> C. [Settings](https://github.com/clearkimura/Customizer/wiki/Features#c-settings)
 > 
 > [Other features](https://github.com/clearkimura/Customizer/wiki/Features#other-features)
 
@@ -24,21 +24,19 @@
 
 #### 1. Select ISO
 
-In the `Main` tab of Customizer GUI, it is the left-most button at bottom. Click this button to select a supported ISO image file. Upon selection, Customizer will begin to extract.
-
-**Command-line method :** Edit line 19 in `/etc/customizer.conf` in a text editor as root, save and run `sudo customizer -e` in host Terminal.
+In Customizer GUI, select **Main** tab and click **Select ISO** button to open a selection dialog window. Select an ISO image file that is supported. Click on **Open** button, then Customizer will begin to extract the ISO image file. Else, edit line 19 in `/etc/customizer.conf` file using a text editor as root, save and run `sudo customizer -e` in host Terminal.
 
 #### 2. Configuration
 
-In Customizer GUI, select **Main** tab and edit text in prepared fields and changed to name of choice.
+In Customizer GUI, select **Main** tab and edit the text fields by changing the name to another name of choice. Use only lowercased alphanumeric characters (a-z,0-9) for best compatibility.
 
 ##### 2.1 Live user
 
-Edit the text field under **Live user** to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root and save the file.
+In the text field under **Live user**, change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root and save the file.
 
 ##### 2.2 Hostname
 
-Edit the text field under **Hostname** to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root and save the file.
+In the text field under **Hostname**, change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root and save the file.
 
 #### 3. Customization
 
