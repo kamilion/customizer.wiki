@@ -30,9 +30,9 @@ In Customizer GUI, select **Main** tab and click **Select ISO** button, then sel
 
 In Customizer GUI, select **Main** tab and edit the text fields by changing the name to another name of choice. Use only lowercase characters (a-z) for best compatibility.
 
-Click the text field under **Live user** to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
+Click in the text field under **Live user** to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
-Click the text field under **Hostname** to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
+Click in the text field under **Hostname** to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
 #### 3. Customization
 
@@ -86,4 +86,4 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 Even Customizer GUI is closed, any unfinished work will remain intact as long as the **Select ISO** or **Clean** button is *not* clicked. Customizer allows users to continue from last time the work has been left.
 
-The faster way to replace current ISO image is to use **Select ISO** button directly. This is equivalent to the the orderly steps "click **Clean**, wait, click **Select ISO**".
+The faster way to replace current ISO image is to use **Select ISO** button directly. This is equivalent to the the orderly steps "click **Clean** button, wait, click **Select ISO** button".
