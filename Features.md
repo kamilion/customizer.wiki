@@ -102,17 +102,22 @@ In the `Main` tab of Customizer GUI, it is the right-most button at bottom. Clic
 
 ### B. Extra
 
-In the `Extra` tab of Customizer GUI, it is the two buttons at top half. Click one button at a time to open `$WORKDIR/FileSystem` or `$WORKDIR/ISO` directory in a file manager.
-
 #### 1. Browse FileSystem
+
+In Customizer GUI, select **Extra** tab and click on **Browse FileSystem** button to open `$WORKDIR/FileSystem` in the file manager as root. Else, target directory can be accessed manually via host Terminal.
+
 #### 2. Browse ISO
 
+In Customizer GUI, select **Extra** tab and click on **Browse ISO** button to open `$WORKDIR/ISO` in the file manager as root. Else, target directory can be accessed manually via host Terminal.
+
 ### C. Settings
+
+In Customizer GUI, select **Settings** tab to view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
 
 The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Other features
 
-Even Customizer GUI is closed, any unfinished work will remain intact as long as the `Select ISO` or `Clean` button is *not* clicked. Customizer allows users to continue from last time the work has been left.
+Even Customizer GUI is closed, any unfinished work will remain intact as long as the **Select ISO** or **Clean** button is *not* clicked. Customizer allows users to continue from last time the work has been left.
 
-The faster way to replace current ISO image is to use `Select ISO` button directly. This is equivalent to the the orderly steps "click `Clean`, wait, click `Select ISO`".
+The faster way to replace current ISO image is to use **Select ISO** button directly. This is equivalent to the the orderly steps "click **Clean**, wait, click **Select ISO**".
