@@ -54,7 +54,7 @@ Click on **Execute hook** button to open a selection dialog window to choose tar
 
 In Customizer GUI, select **Main** tab and click **Rebuild ISO** button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
 
-The ISO image will be created at `$WORKDIR` as root. User can create a copy of the ISO image in other location for backups.
+Any existing ISO image will be removed before a new one is created. The ISO image will be created at `$WORKDIR` as root. User can create a copy of the ISO image in other location for backup purpose.
 
 #### 5. QEMU
 
@@ -64,7 +64,7 @@ In Customizer GUI, select **Main** tab and click **QEMU** button to test run the
 
 In Customizer GUI, select **Main** tab and click **Clean** button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
 
-Anyway, this action will *not* delete the existing ISO image at `$WORKDIR`. User must delete the existing ISO image manually as root.
+Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must delete the ISO image manually as root.
 
 ### B. Extra
 
