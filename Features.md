@@ -88,4 +88,4 @@ Even Customizer GUI is closed, any unfinished work will remain intact as long as
 
 The faster way to replace current ISO image is to use **Select ISO** button directly. This is equivalent to the the orderly steps "click **Clean** button, wait, click **Select ISO** button".
 
-While these features are sufficient, user may encounter some limitations while remastering (mainly due to chroot limitations). Workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
+While these features are sufficient, user may notice to some limitations while remastering (mainly due to chroot limitations). For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
