@@ -24,7 +24,7 @@
 
 #### 1. Select ISO
 
-In Customizer GUI, select **Main** tab and click **Select ISO** button to open a selection dialog window. Select an ISO image file that is supported. Click on **Open** button, then Customizer will begin to extract the ISO image file. Else, edit line 19 in `/etc/customizer.conf` file using a text editor as root, save and run `sudo customizer -e` in host Terminal.
+In Customizer GUI, select **Main** tab and click **Select ISO** button, then select an ISO image file that is supported. Click on **Open** button to extract the ISO image file and wait until Customizer GUI is ready. Else, edit line 19 in `/etc/customizer.conf` file using a text editor as root, save and close the file, then run `sudo customizer -e` in host Terminal.
 
 #### 2. Configuration
 
@@ -32,11 +32,11 @@ In Customizer GUI, select **Main** tab and edit the text fields by changing the 
 
 ##### 2.1 Live user
 
-In the text field under **Live user**, change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root. Then, save and close the file.
+Click the text field under **Live user** to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
 ##### 2.2 Hostname
 
-In the text field under **Hostname**, change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root. Then, save and close the file.
+Click the text field under **Hostname** to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
 #### 3. Customization
 
@@ -44,11 +44,11 @@ In Customizer GUI, select **Main** tab and click one button at a time to use the
 
 ##### 3.1 Edit sources
 
-Click on **Edit sources** button to open `$WORKDIR/FileSystem/etc/apt/sources.list` in a text editor as root. Else, target file can be accessed manually via host Terminal.
+Click on **Edit sources** button to open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
 
 ##### 3.2 Terminal
 
-Click on **Terminal** button to open the chroot Terminal. Else, run `sudo customizer -c` in the host Terminal.
+Click on **Terminal** button to open the chroot Terminal, which is automatically run as root. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
 
 ##### 3.3 Archive
 
@@ -60,11 +60,11 @@ Click on **Desktop** button to run graphical Desktop in a X-nested session via X
 
 ##### 3.5 Install DEB
 
-Click on **Install DEB** button to open a selection dialog window to choose target Debian package `.deb` file. Else, edit line 20 in `/etc/customizer.conf` file using a text editor, then run `sudo customizer -d` in the host Terminal.
+Click on **Install DEB** button to open a selection dialog window to choose target Debian package `.deb` file. Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
 
 ##### 3.6 Execute hook
 
-Click on **Execute hook** button to open a selection dialog window to choose target script, such as `.sh` file. Else, edit line 21 in `/etc/customizer.conf` file using a text editor, then run `sudo customizer -k` in the host Terminal.
+Click on **Execute hook** button to open a selection dialog window to choose target script, such as `.sh` file. Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
 
 #### 4. Rebuild ISO
 
@@ -86,11 +86,11 @@ Anyway, this action will *not* delete the existing ISO image at `$WORKDIR`. User
 
 #### 1. Browse FileSystem
 
-In Customizer GUI, select **Extra** tab and click on **Browse FileSystem** button to open `$WORKDIR/FileSystem` in the file manager as root. Else, target directory can be accessed manually via host Terminal.
+In Customizer GUI, select **Extra** tab and click on **Browse FileSystem** button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
 
 #### 2. Browse ISO
 
-In Customizer GUI, select **Extra** tab and click on **Browse ISO** button to open `$WORKDIR/ISO` in the file manager as root. Else, target directory can be accessed manually via host Terminal.
+In Customizer GUI, select **Extra** tab and click on **Browse ISO** button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
 
 ### C. Settings
 
