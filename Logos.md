@@ -1,17 +1,9 @@
-**The graphical representations for Customizer.**
+**The logotype or icon that represents Customizer. The PNG image was designed in 2011.**
 
 #### PNG image (140 x 140 pixels, 22 KB)
 
   ![](https://github.com/clearkimura/Customizer/blob/master/data/logo.png)
 
-#### SVG image 
+#### SVG image (None, 0 KB)
 
-Not available yet
-
-***
-
-**MEMO :** This page may be listed in [Developer notes page, under Historical reviews](https://github.com/clearkimura/Customizer/wiki/Developer-notes#historical-reviews) section (Undecided).
-
-**TODO :** Upload logo to Customizer repo itself`[*]` and showcase with credits; The logo may be reproduced in SVG image format for better scaling and image quality.
-
-`[*]` Shouldn't be uploaded to CustomizerMedia repo, which has been licensed as CC0, because logo is someone's work.
+  This SVG image shall be uploaded to the same directory as existing logo.
