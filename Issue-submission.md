@@ -10,11 +10,6 @@
 > 2. [Create a new issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission#2-create-a-new-issue)
 > 3. [Explain the issue](https://github.com/clearkimura/Customizer/wiki/Issue-submission#3-explain-the-issue)
 > 4. [Submit the issue and follow up](https://github.com/clearkimura/Customizer/wiki/Issue-submission#4-submit-the-issue-and-follow-up)
-> 
-> [For developers and contributors](https://github.com/clearkimura/Customizer/wiki/Issue-submission#for-developers-and-contributors)
-> 
-> 1. [Identify known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#1-identify-known-issues)
-> 2. [Documentation of known issues](https://github.com/clearkimura/Customizer/wiki/Issue-submission#2-documentation-of-known-issues)
 
 #### Good examples
 
@@ -62,49 +57,3 @@
 * Click on **Submit new issue** button.
 
 * Do follow up the issue you had submitted. The submitted issue may remain open or closed, depending on how much information is provided in step 3 above.
-
-***
-#### For developers and contributors
-
-##### 1. Identify known issues
-
-* The known issues refer to issues that have been discovered by users, developers or contributors and have been verified by Customizer Development Team and/or someone on behalf.
-
-* For any known issues, the following criteria applies:
-
-  1. The issue still affects latest release of Customizer at that time
-
-  2. The environment and/or factors that can reproduce the issue are well known
-
-  3. Based on criterion ii., Customizer Development Team and/or someone is able to reproduce the issue
-
-* When all three criteria above are satisfied, it can be filed as an official issue by applying the "Official" label to any existing issue that is open at the time of filing. Issues which are already closed because it became irrelevant can be ignored.
-
-* These known issues can be easily found by [the label itself](https://github.com/clearkimura/Customizer/labels/Official).
-
-##### 2. Documentation of known issues
-
-* In cases when the known issues would be included as part of documentation, the known issue may be numbered according to the standard format:
-
-   ````
-   ISSUE-YYYY-NNN (OPTIONAL TITLE)
-   ````
-
-  - YYYY is a four-digit year
-  - NNN is a three-digit issue number registered for that year, with leading zeros
-  - OPTIONAL TITLE is the short description for the issue, to be readable.
-
-* For example, there are six issues identified in 2011, so the known issue will be numbered as ISSUE-2011-001, ISSUE-2011-002... ISSUE-2011-006.
-
-* For each known issue, the following format may be applied:
- 
-  - **Issue name** (follow format as explained above)
-  - **Summary** (short description of issue)
-  - **Environment** (operating system, applications affected)
-  - **Description** (long description of issue, including steps to reproduce the issue)
-  - **Workaround** (temporal cure or clever tricks with limitations, but doesn't solve the issue; effective only at a time because issue can reoccur)
-  - **Solution** (permanent cure that prevents or solves the issue)
-
-* This section B. is part of standards which have been included in the official user guide since 2012. It is important to note that this section is used for documentation purpose (user guide or such) and *not* directly applicable to issues on GitHub `[*]`.
-
-   `[*]` Some earlier issues on GitHub dated February 2014 are following section A. format. This is because these issues had been moved from the official user guide "as it is" at that time. Example is [issue #55](https://github.com/clearkimura/Customizer/issues/55) which was filed as **ISSUE-2011-005**.
