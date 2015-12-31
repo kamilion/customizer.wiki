@@ -1,6 +1,18 @@
 **Impromptu notes and advice for developing Customizer. This page may be useful for the contributors to get started before looking into [known issues](https://github.com/clearkimura/Customizer/issues).**
 
-#### New section
+#### How to handle issues
+
+When someone has submitted an issue, it is advisable to check the following criteria:
+
+1. The issue still affects latest commit or release of Customizer at that time
+
+2. The environment and factors that causing the issue are well known
+
+3. Based on criterion 2., at least two users are able to reproduce the issue
+
+Any given issue must satisfy criterion 1., else should be ignored. Provided with sufficient information, the user who had submitted the issue and one or more users should confirm the issue.
+
+If the issue satisfies all three criteria above, apply the "[official](https://github.com/clearkimura/Customizer/labels/Official)" label.
 
 #### Historical reviews
 
