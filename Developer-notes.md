@@ -1,4 +1,4 @@
-**Impromptu notes and advice for developing Customizer. This page may be useful for the contributors to get started before looking into [known issues](https://github.com/clearkimura/Customizer/issues).**
+**Legacy: Impromptu notes by the Customizer development team. This page may be useful for the contributors to get started before looking into [known issues](https://github.com/clearkimura/Customizer/issues).**
 
 > **Contents**
 > 
