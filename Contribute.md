@@ -23,7 +23,7 @@ To report bugs, create a new issue by following [this guideline](https://github.
 
 #### 3. Improve the Wiki
 
-This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. This project is missing decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for users; The [developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes) are similarly poor.
+This project heavily relies on GitHub Wiki as main resource. While the Wiki may be relevant for now, eventually some resources will get outdated. This project is missing decent [tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) and [manuals](https://github.com/clearkimura/Customizer/wiki/Manuals) for users.
 
 #### 4. Provide translations
 
