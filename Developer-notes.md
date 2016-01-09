@@ -1,5 +1,13 @@
 **Impromptu notes and advice for developing Customizer. This page may be useful for the contributors to get started before looking into [known issues](https://github.com/clearkimura/Customizer/issues).**
 
+> **Contents**
+> 
+> [How to handle issues](https://github.com/clearkimura/Customizer/wiki/Developer-notes#how-to-handle-issues)
+> 
+> [How to detail issues](https://github.com/clearkimura/Customizer/wiki/Developer-notes#how-to-detail-issues)
+> 
+> [Historical reviews](https://github.com/clearkimura/Customizer/wiki/Developer-notes#historical-reviews)
+
 #### How to handle issues
 
 When someone has submitted an issue, it is advisable to check the following criteria:
