@@ -16,30 +16,16 @@ If the issue satisfies all three criteria above, apply the "[official](https://g
 
 #### How to detail issues
 
-For any given issue, it may be numbered according to the standard format:
-
-````
-ISSUE-YYYY-NNN (OPTIONAL TITLE)
-````
-
-- YYYY is a four-digit year
-- NNN is a three-digit issue number registered for that year, with leading zeros
-- OPTIONAL TITLE is the short description for the issue, to be readable.
-
-For example, there are six issues identified in 2011, so the known issue will be numbered as ISSUE-2011-001, ISSUE-2011-002... ISSUE-2011-006.
-
-The details may be written according to format below:
+For any given issue, the details may be written according to format below:
  
-- **Issue name** (follow format as explained above)
+- **Issue name** (the title of issue, may be renamed later)
 - **Summary** (short description of issue)
 - **Environment** (operating system, applications affected)
 - **Description** (long description of issue, including steps to reproduce the issue)
 - **Workaround** (temporal cure or clever tricks with limitations, but doesn't solve the issue; effective only at a time because issue can reoccur)
 - **Solution** (permanent cure that prevents or solves the issue)
 
-These are originally part of standards used in the official user guide since 2012. While this section had been used for documentation purpose, this may also be applicable to issues on GitHub.
-
-Some older issues on GitHub are following above standard, such as [issue #55](https://github.com/clearkimura/Customizer/issues/55) which was filed as **ISSUE-2011-005**. This is because these issues had been moved from the official user guide "as it is" at that time.
+These are originally part of standards used in the official user guide since 2012. Some old issues on GitHub were created "as it is" when moved from the official user guide i.e. [issue #55](https://github.com/clearkimura/Customizer/issues/55) that was filed as **ISSUE-2011-005**.
 
 #### Historical reviews
 
