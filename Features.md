@@ -24,7 +24,7 @@
 
 #### 1. Select ISO
 
-In Customizer GUI, select **Main** tab and click **Select ISO** button, then select an ISO image file that is supported. Click on **Open** button to extract the ISO image file and wait until Customizer GUI is ready. Else, edit line 19 in `/etc/customizer.conf` file using a text editor as root, save and close the file, then run `sudo customizer -e` in host Terminal.
+In Customizer GUI, select **Main** tab and click **Select ISO** button, then select an ISO image that is supported. Click on **Open** button to extract the image and wait until Customizer GUI is ready. Else, edit line 19 in `/etc/customizer.conf` file using a text editor as root, save and close the file, then run `sudo customizer -e` in host Terminal.
 
 #### 2. Configuration
 
@@ -46,15 +46,15 @@ Click on **Archive** button to run package manager found on ISO image, usually `
 
 Click on **Desktop** button to run graphical Desktop in a X-nested session via Xephyr. Else, run `sudo customizer -x` in the host Terminal.
 
-Click on **Install DEB** button to open a selection dialog window to choose target Debian package `.deb` file. Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
+Click on **Install DEB** button to open a selection dialog window to choose target package (`*.deb`). Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
 
-Click on **Execute hook** button to open a selection dialog window to choose target script, such as `.sh` file. Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
+Click on **Execute hook** button to open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
 
 #### 4. Rebuild ISO
 
 In Customizer GUI, select **Main** tab and click **Rebuild ISO** button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
 
-Any existing ISO image will be removed before a new one is created. The ISO image will be created at `$WORKDIR` as root. User can create a copy of the ISO image in other location for backup purpose.
+Any existing image will be removed before a new one is created. The image will be created at `$WORKDIR` as root. User can create a copy of the image in other location for backup purpose.
 
 #### 5. QEMU
 
@@ -64,7 +64,7 @@ In Customizer GUI, select **Main** tab and click **QEMU** button to test run the
 
 In Customizer GUI, select **Main** tab and click **Clean** button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
 
-Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must delete the ISO image manually as root.
+Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must delete the image manually as root.
 
 ### B. Extra
 
