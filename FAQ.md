@@ -1,4 +1,4 @@
-**This page may be updated from time to time. If you are looking for installation methods and supported host system and images, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
+**This page may be updated from time to time. If you are looking for place to get started, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
 
 > **Contents**
 > 
@@ -48,7 +48,7 @@ The requirements for running and using Customizer as follows.
 * Intel Celeron 1.5 GHz or better
 * 512 MB RAM or more
 * free disk space is at least twice the size of ISO file to be remastered
-* UNIX and UNIX-like operating system ( Linux, BSD )
+* UNIX and UNIX-like operating system (Linux, BSD), which are [supported host systems](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems)
 
 #### 2. What are compatible distros and releases?
 
