@@ -1,4 +1,10 @@
-**Customizer may look different, depending on Desktop Environment or Window Manager on host system. Below are mostly captured on XFCE.**
+**Customizer may look different, depending on Desktop Environment or Window Manager on host system. Below are mostly captured in Xfce Desktop Environment.**
+
+> **Contents**
+> 
+> [Customizer 4.1.0](https://github.com/clearkimura/Customizer/wiki/Screenshots#customizer-410)
+> 
+> [Customizer 3.2.3](https://github.com/clearkimura/Customizer/wiki/Screenshots#customizer-323)
 
 #### Customizer 4.1.0
 
