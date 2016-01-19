@@ -2,7 +2,7 @@
 
 #### User guide 4.x
 
-Not written yet. Drop your [suggestions here](https://github.com/clearkimura/Customizer/issues/95)
+Will not be written. See [issue #95](https://github.com/clearkimura/Customizer/issues/95).
 
 #### User guide 3.x
 
