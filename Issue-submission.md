@@ -30,8 +30,6 @@
 
 * If similar issues are nowhere found, then you should create a new issue.
 
-   ![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/issues-filter-new-labeled.png)
-
 ##### 2. Create a new issue
 
 * On the same page, there is a **New issue** button around top-right area.
@@ -44,9 +42,7 @@
 
 * Fill in the "Leave a comment" text area, which is the details of your issue including log output and steps to reproduce.
 
-   * To see the output log, you *must* run Customizer from Terminal. Example output log when running Customizer GUI from Terminal is shown below.
-
-   ![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-gui-log-sample.png)
+   * To see the output log, you *must* run Customizer from Terminal.
 
    * The output log from Terminal may be copied and pasted to somewhere like [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/), then provide the link to the pasted log.
 
