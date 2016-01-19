@@ -4,7 +4,7 @@
 
 * Run Customizer from Terminal to see output messages;
 
-* The output messages in Terminal may be copied and pasted to somewhere like [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/);
+* Copy the output messages in Terminal and pasted to [GitHub Gists](https://gist.github.com/) or [Pastebin](http://pastebin.com/);
 
 * Provide the link to the pasted log;
 
