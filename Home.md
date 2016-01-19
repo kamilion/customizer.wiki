@@ -1,6 +1,6 @@
 ### Welcome to the Customizer wiki!
 
-**Customizer is an advanced Live CD customization tool, now rewritten in Python. The latest release update can be seen in [this changelog](https://github.com/clearkimura/Customizer/blob/master/ChangeLog).**
+**Customizer is an advanced Live CD customization tool, now rewritten in Python. The "old stable" release update can be seen in [this changelog](https://raw.githubusercontent.com/clearkimura/Customizer/master/ChangeLog).**
 
 ![](https://www.dropbox.com/s/cs8bzea4u4jnyjw/410-gui.png?dl=1)
 
