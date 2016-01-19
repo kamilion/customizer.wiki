@@ -1,5 +1,13 @@
 **Learning materials for using Customizer and Linux remastering. If these are not useful, self-learning with trials and errors could be your best teacher.**
 
+> **Contents**
+> 
+> [Basic workflow using Customizer](https://github.com/clearkimura/Customizer/wiki/Tutorials#basic-workflow-using-customizer)
+> 
+> [Customizer 3.1 in action](https://github.com/clearkimura/Customizer/wiki/Tutorials#customizer-31-in-action)
+> 
+> [Generic help and hints](https://github.com/clearkimura/Customizer/wiki/Tutorials#generic-help-and-hints)
+
 #### Basic workflow using Customizer
 
 1. Download an [Ubuntu Image](http://cdimage.ubuntu.com/ubuntu/releases/).
