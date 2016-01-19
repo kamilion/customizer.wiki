@@ -2,16 +2,16 @@
 
 #### Customizer 4.1.0 (PyQT)
 
-![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-410-gui-trusty.png) 
+![](https://www.dropbox.com/s/cs8bzea4u4jnyjw/410-gui.png?dl=1) 
 
-![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-410-cli-trusty.png)
+![](https://www.dropbox.com/s/8dijacnzacgd0ts/410-cli.png?dl=1)
 
 #### Customizer 3.2.3 (Gambas3)
 
-![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-323-gui-precise.png)
+![](https://www.dropbox.com/s/aduog5hn4j8jyue/323-gui.png?dl=1)
 
-![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-323-cli-precise.png)
+![](https://www.dropbox.com/s/oiv81a8wqe0dn0y/323-cli.png?dl=1)
 
 #### Customizer 3.2.3 (Gambas2)
 
-![](https://github.com/clearkimura/CustomizerMedia/blob/master/PNG/customizer-323-oldgui-lucid.png)
+![](https://www.dropbox.com/s/zxwdxl7zugzcxii/323-gui-gb2.png?dl=1)
