@@ -2,7 +2,7 @@
 
 Branding is the process of giving an identity to a product [[1](#r1)] and promotion of the product [[2](#r2)], to create public awareness. When remastering Ubuntu-based ISO images for your personal or organization's internal use, rebranding is not needed at all. Period.
 
-On the other hand, rebranding can be a necessity when the remastered ISO image will be distributed [[3](#r3)][[4](#r4)]. If rebranding issue is not handled properly, this may turn into a legal issue. One such case is Ubuntu EEE (now known as "Easy Peasy") [[5](#r5)][[6](#r6)].
+On the other hand, rebranding can be a necessity when the remastered ISO image will be distributed [[3](#r3)][[4](#r4)]. If rebranding issue is not handled properly, this may turn into a legal issue. One such case is Ubuntu EEE (now known as "Easy Peasy") [[5](#r5)][[6](#r6)][[7](#r7)].
 
 **References**
 
@@ -14,10 +14,10 @@ On the other hand, rebranding can be a necessity when the remastered ISO image w
 
 <a name="r4">[4]</a> [The Ubuntu trademark policy](https://lwn.net/Articles/232003/) on LWN.net, posted April 26, 2007 by corbet. Older text that were quoted from [3], in 2007.
 
-<a name="r5">[5]</a> [Mail from Canonical](http://www.geteasypeasy.com/mail-from-canonical/).
+<a name="r5">[5]</a> [Mail from Canonical](http://www.geteasypeasy.com/mail-from-canonical/) on EasyPeasy.com, published on 10 September 2008.
 
-<a name="r6">[6]</a> [Rebranding Ubuntu Eee](http://www.geteasypeasy.com/update-re-branding-ubuntu-eee-2/).
+<a name="r6">[6]</a> [Rebranding Ubuntu Eee](http://www.geteasypeasy.com/update-re-branding-ubuntu-eee-2/) on EasyPeasy.com, published on 24 October 2008.
 
-<a name="r7">[7]</a> 
+<a name="r7">[7]</a> [Ubuntu Eee's new name!](http://www.geteasypeasy.com/ubuntu-eees-new-name/) on EasyPeasy.com, published on 15 December 2008.
 
 ...
