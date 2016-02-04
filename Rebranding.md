@@ -10,10 +10,13 @@ Rebranding is mostly undocumented and takes too much time that typical users sho
 
 So you want to do rebranding. Then, you should know where are "Ubuntu" and its branding within the ISO image and replace them [[10](#r10)]. But be careful, because rebranding can prevent you from updating the packages [[11](#r11)].
 
-The easiest thing to do is to edit `/etc/lsb-release` file for the remastered ISO image. To which extent this file will be modified however, depends on your intention [[12](#r12)].
+The easiest thing to do is to edit `/etc/lsb-release` file, while remastering the ISO image. To which extent to modify the file however, depends on your intention [[12](#r12)].
 
-So you want to skip rebranding. Good, you don't need it. Anyway, [what you create is a 'remix'](https://github.com/clearkimura/Customizer/wiki/Definition).
+So you want to skip rebranding. Anyway, [what you create is a 'remix'](https://github.com/clearkimura/Customizer/wiki/Definition).
 
+**TL;DR** Using remix for own use, skip rebranding. If the remix will be distributed, need rebranding.
+
+---
 **References**
 
 <a name="r1">[1]</a> Generic definition concluded from readings by [@clearkimura](https://github.com/clearkimura)
