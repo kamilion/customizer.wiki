@@ -40,17 +40,17 @@ Use only lowercase characters (a-z) for best compatibility.
 
 In «Main» tab, click one button at a time to use the feature.
 
-Click on «Edit sources» button to open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
+* «Edit sources» button will open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
 
-Click on «Terminal» button to open the chroot Terminal, which is automatically run as root. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
+* «Terminal» button will open the chroot Terminal. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
 
-Click on «Archive» button to run package manager found on ISO image, usually `synaptic`. Else, run `sudo customizer -p` in the host Terminal.
+* «Archive» button will run package manager found on ISO image, usually `synaptic`. Else, run `sudo customizer -p` in the host Terminal.
 
-Click on «Desktop» button to run graphical Desktop in a X-nested session via Xephyr. Else, run `sudo customizer -x` in the host Terminal.
+* «Desktop» button will run graphical Desktop in a X-nested session via Xephyr. Else, run `sudo customizer -x` in the host Terminal.
 
-Click on «Install DEB» button to open a selection dialog window to choose target package (`*.deb`). Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
+* «Install DEB» button will open a selection dialog window to choose target package (`*.deb`). Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
 
-Click on «Execute hook» button to open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
+* «Execute hook» button will open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
 
 #### 4. Rebuild ISO
 
