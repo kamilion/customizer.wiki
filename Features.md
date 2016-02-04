@@ -86,8 +86,8 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Other features
 
-Even Customizer GUI is closed, any unfinished work will remain unchanged as long as «Select ISO» or «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
+Even Customizer GUI is closed, existing work will remain unchanged as long as «Select ISO» or «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
 
-The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to the the orderly steps "click «Clean» button, wait, click «Select ISO» button".
+The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to the orderly steps "click «Clean» button, wait, click «Select ISO» button".
 
 User may notice at some limitations due to chroot limitations while remastering. For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
