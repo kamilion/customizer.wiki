@@ -1,6 +1,8 @@
 **Quick guide to branding Ubuntu-based ISO images. User will have to do this by themselves, since Customizer doesn't support full rebranding per se.**
 
-Branding is the process of giving an identity to a product [[1](#r1)] and promotion of the product [[2](#r2)], to create public awareness. When remastering Ubuntu-based ISO images for your personal or organization's internal use, rebranding is not needed at all. On the other hand, rebranding can be a necessity when the remastered ISO image will be distributed [[3](#r3)] to the public.
+Branding is the process of giving an identity to a product [[1](#r1)] and promotion of the product [[2](#r2)], to create public awareness. When remastering Ubuntu-based ISO images for your personal or organization's internal use, rebranding is not needed at all. Period.
+
+On the other hand, rebranding can be a necessity when the remastered ISO image will be distributed [[3](#r3)][[4](#r4)]. If rebranding issue is not handled properly, this may turn into a legal issue. One such case is Ubuntu EEE (now known as "Easy Peasy") [[5](#r5)][[6](#r6)].
 
 **References**
 
@@ -8,8 +10,14 @@ Branding is the process of giving an identity to a product [[1](#r1)] and promot
 
 <a name="r2">[2]</a> [branding](https://en.wiktionary.org/wiki/branding) definition from Wiktionary.org.
 
-<a name="r3">[3]</a> [Intellectual property rights policy](http://www.ubuntu.com/legal/terms-and-policies/intellectual-property-policy) on Ubuntu.com, published by Canonical Limited (Last visited on 4 Feb 2016).
+<a name="r3">[3]</a> [Intellectual property rights policy](http://www.ubuntu.com/legal/terms-and-policies/intellectual-property-policy) on Ubuntu.com, published by Canonical Limited. The policy was last updated on 15 July 2015 (Last visited on 4 Feb 2016).
 
-<a name="r4">[4]</a> [The Ubuntu trademark policy](https://lwn.net/Articles/232003/) on LWN.net, posted April 26, 2007 by corbet.
+<a name="r4">[4]</a> [The Ubuntu trademark policy](https://lwn.net/Articles/232003/) on LWN.net, posted April 26, 2007 by corbet. Older text that were quoted from [3], in 2007.
+
+<a name="r5">[5]</a> [Mail from Canonical](http://www.geteasypeasy.com/mail-from-canonical/).
+
+<a name="r6">[6]</a> [Rebranding Ubuntu Eee](http://www.geteasypeasy.com/update-re-branding-ubuntu-eee-2/).
+
+<a name="r7">[7]</a> 
 
 ...
