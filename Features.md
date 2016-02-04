@@ -54,13 +54,13 @@ In «Main» tab, click one button at a time to use the feature.
 
 #### 4. Rebuild ISO
 
-In «Main» tab and click «Rebuild ISO» button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
+In «Main» tab, click «Rebuild ISO» button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
 
-Any existing image will be removed before a new one is created. The image will be created at `$WORKDIR` as root. User can create a copy of the image in other location for backup purpose.
+Any existing image will be removed, before a new one is created. The image will be created at `$WORKDIR` as root. User can create a copy of the image in other location for backup purpose.
 
 #### 5. QEMU
 
-In «Main» tab and click «QEMU» button to test run the new ISO image in QEMU virtual machine. Else, run `sudo customizer -q` in the host Terminal.
+In «Main» tab, click «QEMU» button to test run the new ISO image in QEMU virtual machine. Else, run `sudo customizer -q` in the host Terminal.
 
 #### 6. Clean
 
@@ -72,22 +72,22 @@ Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must del
 
 #### 1. Browse FileSystem
 
-In «Extra» tab and click on «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
+In «Extra» tab, click on «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
 
 #### 2. Browse ISO
 
-In «Extra» tab and click on «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
+In «Extra» tab, click on «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
 
 ### C. Settings
 
-In «Settings» tab to view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
+In «Settings» tab, view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
 
 The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Other features
 
-Even Customizer GUI is closed, any unfinished work will remain unchanged as long as the «Select ISO» or «Clean» button is *not* clicked. The user can continue from last time the work has been left.
+Even Customizer GUI is closed, any unfinished work will remain unchanged as long as «Select ISO» or «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
 
 The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to the the orderly steps "click «Clean» button, wait, click «Select ISO» button".
 
-User may notice to some limitations while remastering (mainly due to chroot limitations). For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
+User may notice at some limitations due to chroot limitations while remastering. For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
