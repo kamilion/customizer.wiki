@@ -84,7 +84,7 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Other features
 
-Even Customizer GUI is closed, any unfinished work will remain intact as long as the «Select ISO» or «Clean» button is *not* clicked. This means, the user can continue from last time the work has been left.
+Even Customizer GUI is closed, any unfinished work will remain unchanged as long as the «Select ISO» or «Clean» button is *not* clicked. The user can continue from last time the work has been left.
 
 The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to the the orderly steps "click «Clean» button, wait, click «Select ISO» button".
 
