@@ -28,11 +28,11 @@ In «Main» tab, click «Select ISO» button, choose an ISO image and click «Op
 
 #### 2. Configuration
 
-In Customizer GUI, select **Main** tab and edit the text fields by changing the name to another name of choice. Use only lowercase characters (a-z) for best compatibility.
+In «Main» tab, edit the text fields by changing the name to another name of choice. Use only lowercase characters (a-z) for best compatibility.
 
-Click in the text field under **Live user** to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
+Edit the text field under "Live user" to change the username for the Live CD session. Else, edit line 5 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
-Click in the text field under **Hostname** to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
+Edit the text field under "Hostname" to change the hostname for the Live CD session. Else, edit line 7 in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
 
 #### 3. Customization
 
