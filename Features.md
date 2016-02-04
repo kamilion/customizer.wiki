@@ -24,7 +24,7 @@
 
 #### 1. Select ISO
 
-In «Main» tab, click «Select ISO» button, choose an ISO image and click «Open» button to extract the image. Else, edit line 19 in `/etc/customizer.conf` in a text editor as root, save and close the file, then run `sudo customizer -e` in host Terminal. This may take some time.
+In «Main» tab, click «Select ISO» button, choose an ISO image and click «Open» button to extract the image. Else, edit line 19 in `/etc/customizer.conf` in a text editor as root, save and close the file, then run `sudo customizer -e` in host Terminal. This may take a minute or more.
 
 #### 2. Configuration
 
@@ -84,8 +84,8 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Other features
 
-Even Customizer GUI is closed, any unfinished work will remain intact as long as the **Select ISO** or **Clean** button is *not* clicked. Customizer allows the user to continue from last time the work has been left.
+Even Customizer GUI is closed, any unfinished work will remain intact as long as the «Select ISO» or «Clean» button is *not* clicked. This means, the user can continue from last time the work has been left.
 
-The faster way to replace current ISO image is to use **Select ISO** button directly. This is equivalent to the the orderly steps "click **Clean** button, wait, click **Select ISO** button".
+The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to the the orderly steps "click «Clean» button, wait, click «Select ISO» button".
 
-While these features are sufficient, user may notice to some limitations while remastering (mainly due to chroot limitations). For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
+User may notice to some limitations while remastering (mainly due to chroot limitations). For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
