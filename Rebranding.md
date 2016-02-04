@@ -4,7 +4,7 @@ Branding is the process of giving an identity to a product [[1](#r1)] and promot
 
 On the other hand, rebranding can be a necessity when the remastered ISO image will be distributed [[3](#r3)][[4](#r4)]. If rebranding issue is not handled properly, this may turn into a legal issue. One such case is Ubuntu EEE (now known as "Easy Peasy") [[5](#r5)][[6](#r6)][[7](#r7)].
 
-Rebranding isn't easy and is a tedious process. While Ubuntu and its derivatives have established their own brand [[8](#r8)], their branding specifications were defined much earlier [[9](#r9)].
+Rebranding isn't easy and is a tedious process. While Ubuntu and its derivatives have established their own brand [[8](#r8)], their branding specifications were defined much earlier than that [[9](#r9)].
 
 **References**
 
