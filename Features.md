@@ -72,11 +72,11 @@ Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must del
 
 #### 1. Browse FileSystem
 
-In «Extra» tab, click on «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
+In «Extra» tab, click «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
 
 #### 2. Browse ISO
 
-In «Extra» tab, click on «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
+In «Extra» tab, click «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
 
 ### C. Settings
 
