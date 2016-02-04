@@ -38,33 +38,33 @@ Use only lowercase characters (a-z) for best compatibility.
 
 #### 3. Customization
 
-In Customizer GUI, select **Main** tab and click one button at a time to use the feature.
+In «Main» tab, click one button at a time to use the feature.
 
-Click on **Edit sources** button to open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
+Click on «Edit sources» button to open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
 
-Click on **Terminal** button to open the chroot Terminal, which is automatically run as root. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
+Click on «Terminal» button to open the chroot Terminal, which is automatically run as root. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
 
-Click on **Archive** button to run package manager found on ISO image, usually `synaptic`. Else, run `sudo customizer -p` in the host Terminal.
+Click on «Archive» button to run package manager found on ISO image, usually `synaptic`. Else, run `sudo customizer -p` in the host Terminal.
 
-Click on **Desktop** button to run graphical Desktop in a X-nested session via Xephyr. Else, run `sudo customizer -x` in the host Terminal.
+Click on «Desktop» button to run graphical Desktop in a X-nested session via Xephyr. Else, run `sudo customizer -x` in the host Terminal.
 
-Click on **Install DEB** button to open a selection dialog window to choose target package (`*.deb`). Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
+Click on «Install DEB» button to open a selection dialog window to choose target package (`*.deb`). Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
 
-Click on **Execute hook** button to open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
+Click on «Execute hook» button to open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
 
 #### 4. Rebuild ISO
 
-In Customizer GUI, select **Main** tab and click **Rebuild ISO** button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
+In «Main» tab and click «Rebuild ISO» button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
 
 Any existing image will be removed before a new one is created. The image will be created at `$WORKDIR` as root. User can create a copy of the image in other location for backup purpose.
 
 #### 5. QEMU
 
-In Customizer GUI, select **Main** tab and click **QEMU** button to test run the new ISO image in QEMU virtual machine. Else, run `sudo customizer -q` in the host Terminal.
+In «Main» tab and click «QEMU» button to test run the new ISO image in QEMU virtual machine. Else, run `sudo customizer -q` in the host Terminal.
 
 #### 6. Clean
 
-In Customizer GUI, select **Main** tab and click **Clean** button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
+In «Main» tab and click «Clean» button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
 
 Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must delete the image manually as root.
 
@@ -72,15 +72,15 @@ Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must del
 
 #### 1. Browse FileSystem
 
-In Customizer GUI, select **Extra** tab and click on **Browse FileSystem** button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
+In «Extra» tab and click on «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
 
 #### 2. Browse ISO
 
-In Customizer GUI, select **Extra** tab and click on **Browse ISO** button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
+In «Extra» tab and click on «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
 
 ### C. Settings
 
-In Customizer GUI, select **Settings** tab to view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
+In «Settings» tab to view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
 
 The working directory `$WORKDIR` refers to `/home` directory by default.
 
