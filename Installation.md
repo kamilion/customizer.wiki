@@ -1,4 +1,4 @@
-**These are alternative methods to install Customizer.**
+**The [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) recommends method that will always work for standard host systems. Else, use these alternative methods to install Customizer.**
 
 > **Contents**
 > 
@@ -31,7 +31,7 @@ Besides the latest release, you have option to install previous releases for tes
 
 ### Alternative methods
 
-The [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) recommends to install via `dpkg`.  If that somehow didn't work, or you want to work *without* package manager support and such, then use other methods below.
+The recommended way is to install via `dpkg`. To install *without* package manager support and such, use other methods below. Method 3 and 4 will install legacy releases, which are unsupported.
 
 #### 1. Install via `make install`
 
