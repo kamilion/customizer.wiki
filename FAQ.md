@@ -61,7 +61,7 @@ Remastering ISO images with EFI support seems to be rarely discussed here. The o
 
 #### 4. Does 'old stable' still work?
 
-Yes. The 'old stable' release works well with 14.04 release and shall remain relevant, as long as Python 2.7 series are available. Eventually, Customizer from [the forked repo](https://github.com/kamilion/customizer) will have better support for newer releases of Ubuntu.
+Yes. The 'old stable' release works well with 14.04 release and shall remain relevant, [as long as Python 2.7 series](http://legacy.python.org/dev/peps/pep-0394/#abstract) or [Python 2 on Ubuntu](https://wiki.ubuntu.com/Python) are available. Eventually, Customizer from [the forked repo](https://github.com/kamilion/customizer) will have better support for newer releases of Ubuntu.
 
 ### Do you have other questions?
 
