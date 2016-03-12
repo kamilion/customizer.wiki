@@ -30,7 +30,7 @@ Customizer is for users who want to create Ubuntu-based remix for personal use. 
 
 #### 3. Where to ask help for remastering?
 
-Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) and [Unix & Linux Stack Exchange](http://unix.stackexchange.com/).
+Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) or [Unix & Linux Stack Exchange](http://unix.stackexchange.com/). Note: Don't do cross-posting.
 
 #### 4. There's no place for discussion, why?
 
@@ -57,6 +57,10 @@ Any Ubuntu-based, Live CD ISO images are [supported images](https://github.com/c
 #### 3. How about distro with EFI support?
 
 Remastering ISO images with EFI support seems to be rarely discussed here. The only clue we have is [issue #99](https://github.com/clearkimura/Customizer/issues/99).
+
+#### 4. Does 'old stable' still work?
+
+Yes. The 'old stable' release had been tested well with 14.04 release. As January 2016, the development now takes place at [this forked repo](https://github.com/kamilion/customizer). Eventually, Customizer from the forked repo will have better support for newer releases of Ubuntu.
 
 ### Do you have other questions?
 
