@@ -1,4 +1,4 @@
-**The [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) recommends method that will always work for standard host systems. Else, use these alternative methods to install Customizer.**
+**The [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) recommends method that will always work for standard host systems. Else, there are alternative methods to install Customizer.**
 
 > **Contents**
 > 
@@ -16,7 +16,7 @@
 
 ### Minimal dependencies
 
-The only difference with optimal dependencies is, these packages `git dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools` were removed from below.
+When installing minimal dependencies, user may want to install via `make install`. Unlike optimal dependencies, these packages `git dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools` will not be installed.
 
 ```
 sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm --no-install-recommends
@@ -31,7 +31,7 @@ Besides the latest release, you have option to install previous releases for tes
 
 ### Alternative methods
 
-The recommended way is to install via `dpkg`. To install *without* package manager support and such, use other methods below. Method 3 and 4 will install legacy releases, which are unsupported.
+The recommended way is to install via `dpkg`. To install *without* package manager support, use method 1 or 2. Else method 3 and 4 will install legacy releases, which are unsupported.
 
 #### 1. Install via `make install`
 
