@@ -1,5 +1,7 @@
 **Project mentions**
 
+2015.05.12 -- Customizer is mentioned by [TeamZissou](https://en.wikipedia.org/wiki/User:TeamZissou) in the article "[List of remastering software](https://en.wikipedia.org/wiki/List_of_remastering_software)" on Wikipedia English.
+
 2014.12.04 -- Customizer is suggested in [an answer by labnut](http://askubuntu.com/a/556703/37165) on askubuntu.com, following "great success to make a customised boot flash drive"
 
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com, notably starting points for remastering Ubuntu
