@@ -15,6 +15,7 @@
 > 1. [What are the minimum requirements?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-are-the-minimum-requirements)
 > 2. [What are compatible distros and releases?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-what-are-compatible-distros-and-releases)
 > 3. [How about distro with EFI support?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-how-about-distro-with-efi-support)
+> 4. [Does 'old stable' still work?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work)
 > 
 > [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
 
