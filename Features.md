@@ -34,7 +34,7 @@ In «Main» tab, edit the text fields by changing the name to another name of ch
 
 * Hostname: the hostname for the Live CD session (line 7)
 
-Use only lowercase characters (a-z) for best compatibility.
+Avoid spaces. Use only lowercase characters (a-z) for best compatibility.
 
 #### 3. Customization
 
@@ -62,9 +62,13 @@ Any existing image will be removed, before a new one is created. The image will 
 
 In «Main» tab, click «QEMU» button to test run the new ISO image in QEMU virtual machine. Else, run `sudo customizer -q` in the host Terminal.
 
+This action will run QEMU using virtual memory that is specified in «Settings» tab of Customizer. KVM is enabled automatically if the host machine supports virtualization.
+
+QEMU will run mostly using default parameters, which is expected to always work. However, this also means QEMU might not be optimized for running a "decent" environment.
+
 #### 6. Clean
 
-In «Main» tab and click «Clean» button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
+In «Main» tab, click «Clean» button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
 
 Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must delete the image manually as root.
 
@@ -86,8 +90,8 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ### Other features
 
-Even Customizer GUI is closed, existing work will remain unchanged as long as «Select ISO» or «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
+Even Customizer GUI is closed, existing work will remain unchanged as long as «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
 
-The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to the orderly steps "click «Clean» button, wait, click «Select ISO» button".
+The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to these order of steps: click «Clean» button, wait, click «Select ISO» button.
 
 User may notice at some limitations due to chroot limitations while remastering. For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
