@@ -22,6 +22,8 @@
 
 ### A. Main
 
+![](https://www.dropbox.com/s/50gw5qporckrezo/c411-gui-a.png?dl=1)
+
 #### 1. Select ISO
 
 In «Main» tab, click «Select ISO» button, choose an ISO image and click «Open» button to extract the image. Else, edit line 19 in `/etc/customizer.conf` in a text editor as root, save and close the file, then run `sudo customizer -e` in host Terminal. This may take a minute or more.
@@ -74,6 +76,8 @@ Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must del
 
 ### B. Extra
 
+![](https://www.dropbox.com/s/i2vbhubdxy8cp14/c411-gui-b.png?dl=1)
+
 #### 1. Browse FileSystem
 
 In «Extra» tab, click «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
@@ -84,9 +88,15 @@ In «Extra» tab, click «Browse ISO» button to open `ISO` directory in the fil
 
 ### C. Settings
 
+![](https://www.dropbox.com/s/umua9mcfcnoz5s8/c411-gui-c.png?dl=1)
+
 In «Settings» tab, view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
 
+![](https://www.dropbox.com/s/6001z6aaf62bwqt/c411-nano-conf.png?dl=1)
+
 The working directory `$WORKDIR` refers to `/home` directory by default.
+
+![](https://www.dropbox.com/s/7dvk1wd5fzdqbub/c411-gui-workdir.png?dl=1)
 
 ### Other features
 
