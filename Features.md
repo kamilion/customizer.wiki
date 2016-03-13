@@ -46,7 +46,7 @@ Avoid spaces. Use only lowercase characters (a-z) for best compatibility.
 
 In «Main» tab, click one button at a time to use the feature.
 
-* «Edit sources» button will open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
+* «Edit sources» button will open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
 
 * «Terminal» button will open the chroot Terminal. Else, run `sudo customizer -c` in the host Terminal.
 
@@ -87,7 +87,7 @@ The «QEMU» button will be enabled, after a new ISO image has been created by �
 
 In «Main» tab, click «Clean» button to delete existing work. Else, run `sudo customizer -t` in the host Terminal.
 
-Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must delete the image manually as root.
+Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must manually delete the image as root.
 
 ### B. Extra
 
@@ -95,11 +95,11 @@ Anyway, this action will *not* delete the ISO image at `$WORKDIR`. User must del
 
 #### 1. Browse FileSystem
 
-In «Extra» tab, click «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/FileSystem` via host Terminal.
+In «Extra» tab, click «Browse FileSystem» button to open `FileSystem` directory in the file manager as root. Else, target directory can be accessed at `$WORKDIR/FileSystem` via host Terminal.
 
 #### 2. Browse ISO
 
-In «Extra» tab, click «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed manually at `$WORKDIR/ISO` via host Terminal.
+In «Extra» tab, click «Browse ISO» button to open `ISO` directory in the file manager as root. Else, target directory can be accessed at `$WORKDIR/ISO` via host Terminal.
 
 ### C. Settings
 
