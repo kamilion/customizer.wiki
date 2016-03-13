@@ -54,6 +54,8 @@ In «Main» tab, click one button at a time to use the feature.
 
 * «Execute hook» button will open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
 
+The «Archive» button will be enabled if package manager is installed. Similarly, «Desktop» button will be enabled if at least one X environment is installed.
+
 #### 4. Rebuild ISO
 
 In «Main» tab, click «Rebuild ISO» button to rebuild existing work into a new ISO image. Else, run `sudo customizer -r` in the host Terminal.
@@ -67,6 +69,8 @@ In «Main» tab, click «QEMU» button to test run the new ISO image in QEMU vir
 This action will run QEMU using virtual memory that is specified in «Settings» tab of Customizer. KVM is enabled automatically if the host machine supports virtualization.
 
 QEMU will run mostly using default parameters, which is expected to always work. However, this also means QEMU might not be optimized for running a "decent" environment.
+
+The «QEMU» button will be enabled, after a new ISO image has been created by «Rebuild ISO».
 
 #### 6. Clean
 
@@ -90,7 +94,7 @@ In «Extra» tab, click «Browse ISO» button to open `ISO` directory in the fil
 
 ![](https://www.dropbox.com/s/umua9mcfcnoz5s8/c411-gui-c.png?dl=1)
 
-In «Settings» tab, view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file.
+In «Settings» tab, view or change the settings for the work directory, locales, X-nest resolution, QEMU RAM (in MB) and SquashFS compression format. Any changes made will be saved in `/etc/customizer.conf` file. Else, edit using a text editor from the host system.
 
 ![](https://www.dropbox.com/s/6001z6aaf62bwqt/c411-nano-conf.png?dl=1)
 
