@@ -48,7 +48,7 @@ In «Main» tab, click one button at a time to use the feature.
 
 * «Edit sources» button will open `sources.list` file in a text editor as root. When making changes, the file must be saved then closed. Else, target file can be accessed manually at `$WORKDIR/FileSystem/etc/apt/sources.list` via host Terminal.
 
-* «Terminal» button will open the chroot Terminal. Else, run `sudo customizer -c` in the host Terminal. In fact, running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system.
+* «Terminal» button will open the chroot Terminal. Else, run `sudo customizer -c` in the host Terminal.
 
 * «Archive» button will run package manager found on ISO image, usually `synaptic`. Else, run `sudo customizer -p` in the host Terminal.
 
@@ -57,6 +57,13 @@ In «Main» tab, click one button at a time to use the feature.
 * «Install DEB» button will open a selection dialog window to choose target package (`*.deb`). Else, edit line 20 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -d` in the host Terminal.
 
 * «Execute hook» button will open a selection dialog window to choose target script (`*.sh` or such). Else, edit line 21 in `/etc/customizer.conf` file using a text editor, save and close the file, then run `sudo customizer -k` in the host Terminal.
+
+Running `apt-get update` in the chroot Terminal will update database in the remix and *not* the host system. When running chroot Terminal, user will see `:/#` instead of `:~$` in command prompt.
+
+    * Chrooting...
+      => Checking
+      => Chrooting
+    root@hostname:/# 
 
 The «Archive» button will be enabled if package manager is installed. Similarly, «Desktop» button will be enabled if at least one X environment is installed.
 
