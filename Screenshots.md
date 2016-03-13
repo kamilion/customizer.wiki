@@ -1,4 +1,4 @@
-**Customizer may look different, depending on Desktop Environment or Window Manager on host system. Below are mostly captured in Xfce Desktop Environment.**
+**Customizer may look different, depending on desktop environment of the host system. Below are mostly captured in Xfce. More screenshots in [features](https://github.com/clearkimura/Customizer/wiki/Features).**
 
 > **Contents**
 > 
