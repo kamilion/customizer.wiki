@@ -30,11 +30,15 @@ In «Main» tab, click «Select ISO» button, choose an ISO image and click «Op
 
 #### 2. Configuration
 
-In «Main» tab, edit the text fields by changing the name to another name of choice. Else, edit the corresponding lines in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
+In «Main» tab, edit the text fields by changing the name to another name of choice.
 
 * Live user: the username for the Live CD session (line 5)
 
 * Hostname: the hostname for the Live CD session (line 7)
+
+Else, edit the corresponding lines in `$WORKDIR/FileSystem/etc/casper.conf` file using a text editor as root, then save and close the file.
+
+![](https://www.dropbox.com/s/wbrojfm1tjg4yhl/c411-nano-casper.png?dl=1)
 
 Avoid spaces. Use only lowercase characters (a-z) for best compatibility.
 
