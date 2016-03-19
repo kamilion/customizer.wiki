@@ -1,21 +1,8 @@
 **Probably the most concisely written guide for Customizer.**
 
-> **Contents**
-> 
-> [Introduction](https://github.com/clearkimura/Customizer/wiki/First-guide#introduction)
-> 
-> [Three things to know](https://github.com/clearkimura/Customizer/wiki/First-guide#three-things-to-know)
-> 
-> 1. [How remastering works in Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#1-how-remastering-works-in-customizer)
-> 2. [How to install Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#2-how-to-install-customizer)
-> 3. [How to run and configure Customizer](https://github.com/clearkimura/Customizer/wiki/First-guide#3-how-to-run-and-configure-customizer)
-> 
-> [Ready for remastering?](https://github.com/clearkimura/Customizer/wiki/First-guide#ready-for-remastering)
-
 ### Introduction
 
 Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any supported ISO images with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
-
 
 ### Three things to know
 
@@ -77,8 +64,6 @@ sudo customizer-gui
 Alternatively, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice.
 
 For basic configuration, look in the **Settings** tab in Customizer GUI. Or, edit `/etc/customizer.conf` file in a text editor.
-
-For additional option, edit `/usr/share/customizer/exclude.list` file. When user rebuilds ISO, Customizer will delete the files according to this listing.
 
 ### Ready for remastering?
 
