@@ -24,7 +24,7 @@
 > 2. [Continue from last time](https://github.com/clearkimura/Customizer/wiki/Features#2-continue-from-last-time)
 > 3. [Select ISO faster](https://github.com/clearkimura/Customizer/wiki/Features#3-select-iso-faster)
 > 
-> E. [Limitations](https://github.com/clearkimura/Customizer/wiki/Features#4-limitations)
+> E. [Limitations](https://github.com/clearkimura/Customizer/wiki/Features#e-limitations)
 
 ### A. Main
 
@@ -79,6 +79,8 @@ In «Main» tab, click «Rebuild ISO» button to rebuild existing work into a ne
 
 Any existing image will be removed, before a new one is created. The image will be created at `$WORKDIR` as root. User can create a copy of the image in other location for backup purpose.
 
+Prior to rebuilding a new ISO image, user has additional option to exclude files ([See D.1.](https://github.com/clearkimura/Customizer/wiki/Features#1-exclude-files)).
+
 #### 5. QEMU
 
 In «Main» tab, click «QEMU» button to test run the new ISO image in QEMU virtual machine. Else, run `sudo customizer -q` in the host Terminal.
@@ -125,6 +127,8 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 For additional option, edit `/usr/share/customizer/exclude.list` file. When user rebuilds ISO, Customizer will delete the files according to this listing.
 
+![](https://www.dropbox.com/s/16em12vw2abovhi/c411-nano-exclude.png?dl=1)
+
 #### 2. Continue from last time
 
 Even Customizer GUI is closed, existing work will remain unchanged as long as «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
@@ -135,4 +139,6 @@ The faster way to replace current ISO image is to use «Select ISO» button dire
 
 ### E. Limitations
 
-User may notice at some limitations due to chroot limitations while remastering. For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
+Rebuilding a new ISO image must be less than 4 GB size, due to [limitation of ISO 9660 file system](https://en.wikipedia.org/wiki/ISO_9660#The_2.2F4_GiB_file_size_limit). Following this, it is the limitation of the compressed file `filesystem.squashfs` itself.
+
+Also, user may notice at some limitations due to chroot limitations while remastering. For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
