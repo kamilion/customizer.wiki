@@ -135,7 +135,7 @@ Even Customizer GUI is closed, existing work will remain unchanged as long as «
 
 #### 3. Select ISO faster
 
-The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to these order of steps: click «Clean» button, wait, click «Select ISO» button.
+The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to this order of steps: click «Clean» button, wait, click «Select ISO» button.
 
 ### E. Limitations
 
