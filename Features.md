@@ -18,7 +18,13 @@
 > 
 > C. [Settings](https://github.com/clearkimura/Customizer/wiki/Features#c-settings)
 > 
-> [Other features](https://github.com/clearkimura/Customizer/wiki/Features#other-features)
+> D. [Hidden features](https://github.com/clearkimura/Customizer/wiki/Features#d-hidden-features)
+> 
+> 1. [Exclude files](https://github.com/clearkimura/Customizer/wiki/Features#1-exclude-files)
+> 2. [Continue from last time](https://github.com/clearkimura/Customizer/wiki/Features#2-continue-from-last-time)
+> 3. [Select ISO faster](https://github.com/clearkimura/Customizer/wiki/Features#3-select-iso-faster)
+> 
+> E. [Limitations](https://github.com/clearkimura/Customizer/wiki/Features#4-limitations)
 
 ### A. Main
 
@@ -113,10 +119,20 @@ The working directory `$WORKDIR` refers to `/home` directory by default.
 
 ![](https://www.dropbox.com/s/7dvk1wd5fzdqbub/c411-gui-workdir.png?dl=1)
 
-### Other features
+### D. Hidden features
+
+#### 1. Exclude files
+
+For additional option, edit `/usr/share/customizer/exclude.list` file. When user rebuilds ISO, Customizer will delete the files according to this listing.
+
+#### 2. Continue from last time
 
 Even Customizer GUI is closed, existing work will remain unchanged as long as «Clean» button is *not* clicked. The user can continue from last time immediately at next run.
 
+#### 3. Select ISO faster
+
 The faster way to replace current ISO image is to use «Select ISO» button directly. This is equivalent to these order of steps: click «Clean» button, wait, click «Select ISO» button.
+
+### E. Limitations
 
 User may notice at some limitations due to chroot limitations while remastering. For such cases, workarounds and howtos may be found in [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
