@@ -19,7 +19,10 @@
 Following minimal dependencies, user may want install Customizer via `make install`. Unlike optimal dependencies, `git dpkg-dev debhelper qt4-dev-tools qt4-linguist-tools` and Python meta packages will not be installed.
 
 ```
-sudo apt-get install build-essential fakeroot make binutils gcc g++ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm --no-install-recommends
+sudo apt-get install build-essential fakeroot make binutils gcc g++ \
+ python2.7 python2.7-dev python-qt4 pyqt4-dev-tools squashfs-tools \
+ xorriso x11-xserver-utils xserver-xephyr qemu-kvm \
+ --no-install-recommends
 ```
 
 ### Previous releases
