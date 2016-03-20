@@ -1,4 +1,4 @@
-**User will be guided to prepare, install and run Customizer. Read the instructions carefully before following. It's concise and short enough already.**
+**User will be guided to prepare, install and run Customizer. Read the instructions carefully before following. It's concise and short enough already. If in doubt, read [FAQ](https://github.com/clearkimura/Customizer/wiki/FAQ).**
 
 #### 1. What to prepare
 
