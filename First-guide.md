@@ -4,14 +4,16 @@ This secondary paragraph to explain, "What user will expect and achieve by follo
 
 #### 1. What to prepare
 
-Before installing and running Customizer, user is advised to prepare the following.
+Before installing and running Customizer, user must prepare the following.
 
 * able to use command line i.e. [`apt-get`](http://linux.die.net/man/8/apt-get), [`dpkg`](http://linux.die.net/man/1/dpkg) and Bash shell built-in commands
 * a computer with [the minimum requirements](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-are-the-minimum-requirements)
 * a host system running Ubuntu or [any supported host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems)
 * a Live CD of Ubuntu or [any supported ISO image](https://github.com/clearkimura/Customizer/wiki/Supported-images)
 
-User is also advised to use the **same release and architecture** of both host system and Live CD, but *not* necessarily be the same operating system. For example, user can run Xubuntu 14.04 32-bit host system and remaster Ubuntu Mini Remix 14.04 32-bit ISO image.
+**IMPORTANT** Use the **same release and architecture** of both host system and Live CD, but *not* necessarily be the same operating system.
+
+For example, a user can run Xubuntu 14.04 32-bit host system to remaster Ubuntu Mini Remix 14.04 32-bit ISO image. Using same release (14.04) and same architecture (32-bit).
 
 #### 2. How to install
 
