@@ -49,3 +49,5 @@ sudo customizer-gui
 To run CLI, replace `customizer-gui` with `customizer -h` instead.
 
 Else, run GUI from application menu or application launcher of choice. Recent releases of Ubuntu use `pkexec` to run graphical applications, since `gksu` has been deprecated.
+
+To learn how to configure and use Customizer, see [Features](https://github.com/clearkimura/Customizer/wiki/Features).
