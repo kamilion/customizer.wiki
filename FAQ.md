@@ -23,11 +23,11 @@
 
 #### 1. What can Customizer do actually?
 
-Customizer can do anything that is doable within the chroot environment: adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. Remastering is possible from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
+Customizer can do anything that is doable within the [chroot environment](https://help.ubuntu.com/community/DebootstrapChroot): adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. Remastering is possible from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
 
 #### 2. Who will use Customizer?
 
-Customizer is for users who want to create Ubuntu-based remix for personal use. To create a distribution, [branding](https://github.com/clearkimura/Customizer/wiki/Rebranding) shall be removed by themselves. Even to whom just want to experiment in building a remix, Customizer will make things easier.
+Customizer is for users who want to create Ubuntu-based remix for personal use. To create a distribution, [branding](https://github.com/clearkimura/Customizer/wiki/Rebranding) shall be removed by themselves. Even to whom just want to experiment in building a remix, Customizer will make things easier than [doing from scratch](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch).
 
 #### 3. Where to ask help for remastering?
 
