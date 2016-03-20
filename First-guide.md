@@ -17,7 +17,7 @@ For example, a user can run Xubuntu 14.04 32-bit host system to remaster Ubuntu 
 
 #### 2. How to install
 
-First, install the optimal dependencies:
+First, install the optimal dependencies.
 
 ```
 sudo apt-get install git build-essential fakeroot make binutils g++ \
@@ -27,7 +27,7 @@ sudo apt-get install git build-essential fakeroot make binutils g++ \
  --no-install-recommends
 ```
 
-Then, download the latest release from **master** branch and install:
+Then, download the latest release from **master** branch and install it.
 
 ```
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
@@ -42,22 +42,12 @@ Installing via `dpkg` will allow user to easily remove Customizer by running `su
 
 #### 3. How to run
 
-Run the command-line interface (CLI) from Terminal:
-
-```
-sudo customizer -h
-```
-
-Run the graphical user interface (GUI) from Terminal:
+The graphical user interface (GUI) provides most features and convenience. The command-line interface (CLI) provides minimal features and accepts one option at a time *without* arguments.
 
 ```
 sudo customizer-gui
 ```
 
-Alternatively, you can also run the graphical user interface (GUI) from application menu or application launcher of your choice.
+**NOTE** For command-line interface, replace `customizer-gui` with `customizer -h`
 
-For basic configuration, look in the **Settings** tab in Customizer GUI. Or, edit `/etc/customizer.conf` file in a text editor.
-
-### Ready for remastering?
-
-For basic workflow using Customizer and generic help, visit [Tutorials](https://github.com/clearkimura/Customizer/wiki/Tutorials) page.
+Else, run GUI from application menu or application launcher of choice. Recent releases of Ubuntu use `pkexec` to run graphical applications, since `gksu` has been deprecated.
