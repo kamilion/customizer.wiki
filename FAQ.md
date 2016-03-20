@@ -1,4 +1,4 @@
-**This page may be updated from time to time. If you are looking for place to get started, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide).**
+**This page may be updated from time to time. If you are looking for place to get started, refer to the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide). Else, continue reading to learn more.**
 
 > **Contents**
 > 
