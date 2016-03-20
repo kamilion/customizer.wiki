@@ -48,6 +48,6 @@ The graphical user interface (GUI) provides most features and convenience. The c
 sudo customizer-gui
 ```
 
-**NOTE** To run CLI, replace `customizer-gui` with `customizer -h` instead.
+To run CLI, replace `customizer-gui` with `customizer -h` instead.
 
 Else, run GUI from application menu or application launcher of choice. Recent releases of Ubuntu use `pkexec` to run graphical applications, since `gksu` has been deprecated.
