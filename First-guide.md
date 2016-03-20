@@ -1,6 +1,4 @@
-**Probably the most concisely written guide for Customizer (revision in progress)**
-
-This secondary paragraph to explain, "What user will expect and achieve by following this guide?"
+**User will be guided to prepare, install and run Customizer. Read the instructions carefully before following. It's concise and short enough already.**
 
 #### 1. What to prepare
 
