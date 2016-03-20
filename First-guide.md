@@ -17,9 +17,7 @@ For example, a user can run Xubuntu 14.04 32-bit host system to remaster Ubuntu 
 
 #### 2. How to install
 
-The following method will install the latest release from **master** branch, for host systems with dpkg support. For other releases and methods, see [Installation](https://github.com/clearkimura/Customizer/wiki/Installation) page.
-
-First, install optimal dependencies:
+First, install the optimal dependencies:
 
 ```
 sudo apt-get install git build-essential fakeroot make binutils g++ \
@@ -29,7 +27,7 @@ sudo apt-get install git build-essential fakeroot make binutils g++ \
  --no-install-recommends
 ```
 
-Second, download and install the latest release:
+Then, download the latest release from **master** branch and install:
 
 ```
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
@@ -40,7 +38,7 @@ cd
 sudo dpkg -i *.deb
 ```
 
-The installation is now complete. Later if you wish to remove Customizer, run `sudo dpkg -r customizer` from Terminal.
+Installing via `dpkg` will allow user to easily remove Customizer by running `sudo dpkg -r customizer` in Terminal. For other releases and methods, refer to [Installation](https://github.com/clearkimura/Customizer/wiki/Installation).
 
 #### 3. How to run
 
