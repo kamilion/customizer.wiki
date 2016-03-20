@@ -1,25 +1,8 @@
-**Probably the most concisely written guide for Customizer.**
-
-### Introduction
-
-Customizer creates an Ubuntu-based [remix](https://github.com/clearkimura/Customizer/wiki/Definition) using any supported ISO images with absence of [full rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) support.
-
-### Three things to know
+**Probably the most concisely written guide for Customizer (revision in progress)**
 
 #### 1. How remastering works in Customizer
 
-Customizer makes remastering easier than these [instructions](https://help.ubuntu.com/community/LiveCDCustomizationFromScratch) and [manual chroot](https://help.ubuntu.com/community/DebootstrapChroot). Still, users should know at least [`apt-get`](http://linux.die.net/man/8/apt-get) and some command-line tools.
-
-The general workflow:
-
-1. User installs and runs Customizer on a [supported host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems).
-2. User selects a [supported ISO image](https://github.com/clearkimura/Customizer/wiki/Supported-images); Customizer extracts to the working directory.
-3. After extract, Customizer checks features available on the ISO image.
-4. User can do customization using [these features](https://github.com/clearkimura/Customizer/wiki/Features).
-5. User rebuilds ISO, which Customizer compresses into a new ISO image.
-6. User can test run this new ISO image in QEMU or any virtual machine.
-
-Customizer is a convenient tool for remastering needs. On the contrary, the remastering process itself (step 4) depends on users' initiatives.
+Customizer makes remastering easier than these instructions and manual chroot. Still, users should know at least [`apt-get`](http://linux.die.net/man/8/apt-get) and some command-line tools.
 
 #### 2. How to install Customizer
 
