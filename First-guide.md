@@ -38,7 +38,7 @@ cd
 sudo dpkg -i *.deb
 ```
 
-Installing via `dpkg` will allow user to easily remove Customizer by running `sudo dpkg -r customizer` in Terminal. For other releases and methods, refer to [Installation](https://github.com/clearkimura/Customizer/wiki/Installation).
+Installing via `dpkg` will make removing the program easier, by running `sudo dpkg -r customizer` in Terminal. For other releases and methods, refer to [Installation](https://github.com/clearkimura/Customizer/wiki/Installation).
 
 #### 3. How to run
 
@@ -48,6 +48,6 @@ The graphical user interface (GUI) provides most features and convenience. The c
 sudo customizer-gui
 ```
 
-**NOTE** For command-line interface, replace `customizer-gui` with `customizer -h`
+**NOTE** To run CLI, replace `customizer-gui` with `customizer -h` instead.
 
 Else, run GUI from application menu or application launcher of choice. Recent releases of Ubuntu use `pkexec` to run graphical applications, since `gksu` has been deprecated.
