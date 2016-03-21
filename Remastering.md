@@ -2,6 +2,8 @@
 
 **Introduction to remastering software: Customizer is an advanced Live CD customization and remastering tool for building an Ubuntu-based remix.**
 
+Remastering is...[[1](#r1)]
+
 > Some contents from "First guide" will be moved to here.
 
 The general workflow:
@@ -14,5 +16,11 @@ The general workflow:
 6. User can test run this new ISO image in QEMU or any virtual machine.
 
 Customizer is a convenient tool for remastering needs. On the contrary, the remastering process itself (step 4) depends on users' initiatives.
+
+
+---
+**References**
+
+<a name="r1">[1]</a> [Software remastering](https://en.wikipedia.org/wiki/Software_remastering) on Wikipedia, the free encyclopedia.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
