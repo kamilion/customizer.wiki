@@ -1,3 +1,5 @@
+###### **Featured articles on this Wiki:** **↓ Definition** · [Rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) · [Remastering](https://github.com/clearkimura/Customizer/wiki/Remastering)
+
 **Preparing users to be knowledgeable: Don't call it 'distro'. You are most likely creating a remix and not a distribution.**
 
 This may be the first concise reading [[1](#r1)] following release of the official guide [[2](#r2)], to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
@@ -48,3 +50,5 @@ Should you be doing all the hard works of developer--to compile the source code,
 <a name="r6">[6]</a> [Creating a Spin](https://fedoraproject.org/wiki/Spins_Process#Creating_a_Spin), explained under Spins Process on Fedora Project Wiki.
 
 <a name="r7">[7]</a> [List of Fedora remixes](http://fedoraproject.org/wiki/List_of_Fedora_remixes), explained on Fedora Project Wiki.
+
+[**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Definition#featured-articles-on-this-wiki--definition--rebranding--remastering)
