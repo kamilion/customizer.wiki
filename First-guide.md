@@ -5,7 +5,6 @@
 Before installing and running Customizer, user must prepare the following.
 
 * able to use command line i.e. [`apt-get`](http://linux.die.net/man/8/apt-get), [`dpkg`](http://linux.die.net/man/1/dpkg) and Bash shell built-in commands
-* a computer with [the minimum requirements](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-are-the-minimum-requirements)
 * a host system running Ubuntu or [any supported host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems)
 * a Live CD of Ubuntu or [any supported ISO image](https://github.com/clearkimura/Customizer/wiki/Supported-images)
 
