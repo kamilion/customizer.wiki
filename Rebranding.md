@@ -1,3 +1,5 @@
+###### **Featured articles on this Wiki:** [Definition](https://github.com/clearkimura/Customizer/wiki/Definition) · **↓ Rebranding** · [Remastering](https://github.com/clearkimura/Customizer/wiki/Remastering)
+
 **Quick guide to branding Ubuntu-based ISO images. User will have to do this by themselves, since Customizer doesn't support full rebranding per se.**
 
 Branding is the process of giving an identity to a product [[1](#r1)] and promotion of the product [[2](#r2)], to create public awareness. When remastering Ubuntu-based ISO images for your personal or organization's internal use, rebranding is not needed at all.
@@ -48,3 +50,5 @@ So you want to skip rebranding. Anyway, [what you create is a 'remix'](https://g
 <a name="r11">[11]</a> [Why does my Linux version name read Linaro instead of Xubuntu and how can I fix it?](http://askubuntu.com/q/321161) on Ask Ubuntu, asked Jul 17 '13 at 15:14.
 
 <a name="r12">[12]</a> [Custom Distro Trademark usage](http://askubuntu.com/q/682140) on Ask Ubuntu, asked Oct 6 '15 at 12:51.
+
+[**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Rebranding#featured-articles-on-this-wiki-definition---rebranding--remastering)
