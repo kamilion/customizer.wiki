@@ -44,7 +44,7 @@ Remastering isn't without problem. Check your working steps in the [first guide]
 
 #### 6. First guide doesn't work for me, why?
 
-The guide is valid for 'old stable' from **master branch** on 14.04 release, which is [supported until April 2019](https://lists.ubuntu.com/archives/ubuntu-announce/2014-April/000182.html). In some cases, user may need to install [non-meta packages](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies) or even [modify `Makefile`](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems#host-system-compatibility) for non-Ubuntu systems. See also [entry B.4](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work).
+The guide is valid for 'old stable' from master branch on 14.04 release, which is [supported until April 2019](https://lists.ubuntu.com/archives/ubuntu-announce/2014-April/000182.html). In some cases, user may need to install [non-meta packages](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies) or even [modify `Makefile`](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems#host-system-compatibility) for non-Ubuntu systems. See also [entry B.4](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work).
 
 ### B. Likely asked questions
 
