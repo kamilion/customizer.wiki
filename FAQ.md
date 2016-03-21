@@ -40,7 +40,7 @@ We had a forum, twice. First on Sourceforge.net (until late-2011) and later on F
 
 #### 5. Customizer doesn't work for me, why?
 
-Remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and check any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes). When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+Remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and check any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes). When asking help, follow [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission) and create a [new issue](https://github.com/clearkimura/Customizer/issues/new).
 
 #### 6. First guide doesn't work for me, why?
 
