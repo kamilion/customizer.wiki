@@ -8,7 +8,8 @@
 > 2. [Who will use Customizer?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-who-will-use-customizer)
 > 3. [Where to ask help for remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-where-to-ask-help-for-remastering)
 > 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
-> 5. [Customizer doesn't work for me, help!](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-help)
+> 5. [Customizer doesn't work for me, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-why)
+> 6. [First guide doesn't work for me, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#6-first-guide-doesnt-work-for-me-why)
 > 
 > B. [Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#b-likely-asked-questions)
 > 
@@ -37,9 +38,11 @@ Short answer is, nowhere. Because remastering is such a niche interest, the so-c
 
 We had a forum, twice. First on Sourceforge.net (until late-2011) and later on Freeforums.org (early-2014) by a contributor. Not much activities, then closed. Nowadays, [GitHub Issues](https://github.com/clearkimura/Customizer/issues) handles bug reports, questions and suggestions related to Customizer.
 
-#### 5. Customizer doesn't work for me, help!
+#### 5. Customizer doesn't work for me, why?
 
-Blaming won't help and remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and check any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes). When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+Remastering isn't without problem. Check your working steps in the [first guide](https://github.com/clearkimura/Customizer/wiki/First-guide) and check any [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes). When asking help, explain with relevant details and submit issue by following [this guideline](https://github.com/clearkimura/Customizer/wiki/Issue-submission).
+
+#### 6. First guide doesn't work for me, why?
 
 ### B. Likely asked questions
 
