@@ -1,4 +1,4 @@
-###### **Featured articles on this Wiki:** [Definition](https://github.com/clearkimura/Customizer/wiki/Definition) · [Rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) · **Remastering**
+###### **Featured articles on this Wiki:** [Definition](https://github.com/clearkimura/Customizer/wiki/Definition) · [Rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) · **↓ Remastering**
 
 **Introduction to remastering software: Customizer is an advanced Live CD customization and remastering tool for building an Ubuntu-based remix.**
 
