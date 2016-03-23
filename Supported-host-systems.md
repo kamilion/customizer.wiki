@@ -1,4 +1,4 @@
-**Customizer works on these host systems. In general, Customizer supports host system running any UNIX and UNIX-like (Linux, BSD) operating system.**
+**Customizer works on these host systems. In general, Customizer supports host system running any Unix and Unix-like operating systems (Linux, BSD).**
 
 #### Tested host system
 
