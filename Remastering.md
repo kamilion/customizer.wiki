@@ -2,9 +2,11 @@
 
 **Introduction to remastering software: Customizer is an advanced Live CD customization and remastering tool for building an Ubuntu-based remix.**
 
-Remastering is...[[1](#r1)]
+Remastering means to create a new version from the original version [[1](#r1)][[2](#r2)]. In software development, this refers to recreating system software that includes applications and customizations while sharing the same codebase of the original [[3](#r3)].
 
-> Some contents from "First guide" will be moved to here.
+Looking at the development of various Linux distributions, a well known fact is that Debian was remastered to create Knoppix (2000) and Ubuntu (2004). The latter was also remastered to create Linux Mint (2006).
+
+[...]
 
 The general workflow:
 
@@ -21,6 +23,10 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 ---
 **References**
 
-<a name="r1">[1]</a> [Software remastering](https://en.wikipedia.org/wiki/Software_remastering) on Wikipedia, the free encyclopedia.
+<a name="r1">[1]</a> [remastering](https://en.wiktionary.org/wiki/remastering) on Wiktionary, a Wiki-based Open Content dictionary.
+
+<a name="r2">[2]</a> [remaster](http://www.pcmag.com/encyclopedia/term/59582/remaster) Definition from PC Magazine Encyclopedia.
+
+<a name="r3">[3]</a> [Software remastering](https://en.wikipedia.org/wiki/Software_remastering) on Wikipedia, the free encyclopedia.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
