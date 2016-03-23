@@ -4,7 +4,7 @@
 
 Remastering means to create a new version from the original [[1](#r1)][[2](#r2)]. In software development, this refers to recreating system software that includes applications and customizations while sharing the same codebase of the original [[3](#r3)].
 
-Debian is one of the five distributions that changed Linux [[4](#r4)]. A well known fact is that Debian was remastered to create Knoppix (2000) and Ubuntu (2004). The latter was also remastered to create Linux Mint (2006).
+Debian is one of the five distributions that changed Linux [[4](#r4)]. Debian has been remastered to create many Linux distributions, including Knoppix (2000) and Ubuntu (2004). The latter was also remastered to create Linux Mint (2006).
 
 [...]
 
