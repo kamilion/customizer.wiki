@@ -24,7 +24,7 @@
 
 #### 1. What can Customizer do actually?
 
-Customizer can do anything that is doable within the [chroot environment](https://help.ubuntu.com/community/DebootstrapChroot): adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. Remastering is possible from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
+Customizer can do anything that is doable within the [chroot environment](https://help.ubuntu.com/community/DebootstrapChroot): adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. It is possible to do from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
 
 #### 2. Who will use Customizer?
 
@@ -32,11 +32,11 @@ Customizer is for users who want to create Ubuntu-based remix for personal use. 
 
 #### 3. Where to ask help for remastering?
 
-Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) or [Unix & Linux Stack Exchange](http://unix.stackexchange.com/). Note: Don't do cross-posting.
+Short answer is, nowhere. Because [remastering](https://github.com/clearkimura/Customizer/wiki/Remastering) is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) or [Unix & Linux Stack Exchange](http://unix.stackexchange.com/). Note: Don't do cross-posting.
 
 #### 4. There's no place for discussion, why?
 
-We had a forum, twice. First on Sourceforge.net (until late-2011) and later on Freeforums.org (early-2014) by a contributor. Not much activities, then closed. Nowadays, [GitHub Issues](https://github.com/clearkimura/Customizer/issues) handles bug reports, questions and suggestions related to Customizer.
+We had a forum, twice: Sourceforge.net until late-2011 and Freeforums.org until early-2014. The latter was organized by a contributor. Not much activities, then closed. Nowadays, [GitHub Issues](https://github.com/clearkimura/Customizer/issues) handles bug reports, questions and suggestions related to Customizer.
 
 #### 5. Customizer doesn't work for me, why?
 
@@ -54,7 +54,7 @@ The requirements for running and using Customizer as follows.
 * Intel Celeron 1.5 GHz or better
 * 512 MB RAM or more
 * free disk space is at least twice the size of ISO file to be remastered
-* UNIX and UNIX-like operating system (Linux, BSD), which are [supported host systems](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems)
+* [Unix and Unix-like](http://superuser.com/q/48751) operating systems, which are [supported host systems](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems)
 
 #### 2. What are compatible distros and releases?
 
