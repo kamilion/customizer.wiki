@@ -49,6 +49,6 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 
 <a name="r8">[8]</a> [Customizing FAQ](http://knoppix.net/wiki/Customizing_FAQ) on Knoppix Documentation Wiki.
 
-<a name="r9">[9]</a> [Ubuntu Customization Kit](https://launchpad.net/uck] on Launchpad.net, registered 2006-05-31.
+<a name="r9">[9]</a> [Ubuntu Customization Kit](https://launchpad.net/uck) on Launchpad.net, registered 2006-05-31.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
