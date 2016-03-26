@@ -1,12 +1,14 @@
 ###### **Featured articles on this Wiki:** [Definition](https://github.com/clearkimura/Customizer/wiki/Definition) · [Rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) · **↓ Remastering**
 
-**Introduction to remastering software: Customizer is an advanced Live CD customization and remastering tool for building an Ubuntu-based remix.**
+**Introduction to remastering and remastering software. Meet Customizer, the advanced Live CD customization and remastering tool for building an Ubuntu-based remix.**
 
 Remastering means to create a new version from the original [[1](#r1)][[2](#r2)]. In software development, this refers to recreating system software that includes applications and customizations while sharing the same codebase of the original [[3](#r3)].
 
 Debian is one of the five distributions that changed Linux [[4](#r4)]. Debian has been remastered to create many Linux distributions, including Knoppix (2000) and Ubuntu (2004). The latter was also remastered to create Linux Mint (2006).
 
 Klaus Knopper, the creator of Knoppix, is said to have made remastering popular [[3](#r3)][[5](#r5)] among users of GNU/Linux software. Knoppix was remastered as early as 2003 [[6](#r6)] to create Damn Small Linux, which had its first release in 2005 [[7](#r7)].
+
+**The most difficult option**
 
 Knoppix has three options of customization (the easiest from top) [[8](#r8)]:
 
@@ -20,9 +22,11 @@ With UCK, adding language support can be fully done via graphical user interface
 
 Besides UCK, other notable remastering tools available for Ubuntu are Remastersys [[13](#r13)] and Novo Builder [[15](#r15)][[16](#r16)]. While these tools have been working well, either one always lack something that user needs. Following these, Novo Builder was forked to create Customizer [[17](#r17)].
 
+**Remastering made easier**
+
 Customizer takes a different approach to do remastering, by extracting the content of ISO image and splits into `/FileSystem` and `/ISO` directories. As a result, user can modify the files at anytime, rebuild, test, modify and test again.
 
-The general workflow:
+The general workflow is described below.
 
 1. User runs Customizer and selects a supported ISO image;
 2. The contents are extracted in the working directory;
@@ -31,7 +35,11 @@ The general workflow:
 5. When ready, user rebuild into a new ISO image;
 6. User test run the new ISO image in QEMU or any virtual machine.
 
-[...]
+For a simple customization i.e. installing an additional package, it can be fully done via graphical user interface and takes just few clicks to remaster the ISO image from start to finish. The minimal interface makes easier for user to navigate and almost intuitive.
+
+For advanced customizations, user should use the chroot Terminal or the hook to automate the process. It takes just a single click to open the chroot Terminal. This is much easier than the command line method, which requires a single line of command (via UCK) or multiple steps (via chroot) [[18](#r18)].
+
+
 
 ---
 **References**
@@ -69,5 +77,7 @@ The general workflow:
 <a name="r16">[16]</a> [make your own Custom LiveCD/distro easily Using Novo Builder](http://www.omgubuntu.co.uk/2010/06/make-your-own-custom-livecddistro-easily-using-novo-builder), the earliest review on OMG! Ubuntu! dated June 27, 2010.
 
 <a name="r17">[17]</a> [Customizer User Guide 3.x](https://github.com/clearkimura/Customizer/wiki/Manuals#user-guide-3x), see page 12-13.
+
+<a name="r18">[18]</a> [DebootstrapChroot](https://help.ubuntu.com/community/DebootstrapChroot) on Community Help Wiki.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
