@@ -30,12 +30,12 @@ The general workflow is described below.
 
 1. User runs Customizer and selects a supported ISO image;
 2. The contents are extracted in the working directory;
-3. Customizer enables some features based on the selected ISO image;
-4. User customize from package manager (if available), chroot Terminal or hook;
-5. When ready, user rebuild into a new ISO image;
-6. User test run the new ISO image in QEMU or any virtual machine.
+3. Customizer enables its features based on the selected ISO image;
+4. User can customize from package manager (if available), chroot Terminal or hook;
+5. User can rebuild a new ISO image at anytime;
+6. User can test the new ISO image in QEMU or any virtual machine.
 
-For a simple customization i.e. installing an additional package, it can be fully done via graphical user interface and takes just few clicks to remaster the ISO image from start to finish. The minimal interface makes easier for user to navigate and almost intuitive.
+For a simple customization i.e. installing an additional package, it can be fully done via graphical user interface and takes just few clicks to remaster the ISO image from start to finish. The minimal interface makes simple for user to navigate and almost intuitive.
 
 For advanced customizations, use the chroot Terminal or the hook to automate the process. It takes just a single click to open the chroot Terminal. This is much easier than command line method, which requires a single line of command (via UCK) or multiple steps (via chroot) [[18](#r18)].
 
