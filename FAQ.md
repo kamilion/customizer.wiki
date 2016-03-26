@@ -16,7 +16,7 @@
 > 1. [What are the minimum requirements?](https://github.com/clearkimura/Customizer/wiki/FAQ#1-what-are-the-minimum-requirements)
 > 2. [What are compatible distros and releases?](https://github.com/clearkimura/Customizer/wiki/FAQ#2-what-are-compatible-distros-and-releases)
 > 3. [How about distro with EFI support?](https://github.com/clearkimura/Customizer/wiki/FAQ#3-how-about-distro-with-efi-support)
-> 4. [Does 'old stable' still work?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work)
+> 4. [Does "old stable" still work?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work)
 > 
 > [Do you have other questions?](https://github.com/clearkimura/Customizer/wiki/FAQ#do-you-have-other-questions)
 
@@ -64,9 +64,9 @@ Any Ubuntu-based, Live CD ISO images are [supported images](https://github.com/c
 
 Remastering ISO images with EFI support seems to be rarely discussed here. The only clue we have is [issue #99](https://github.com/clearkimura/Customizer/issues/99).
 
-#### 4. Does 'old stable' still work?
+#### 4. Does "old stable" still work?
 
-Yes. The 'old stable' release works well with 14.04 release and shall remain relevant, [as long as Python 2.7 series](http://legacy.python.org/dev/peps/pep-0394/#abstract) or [Python 2 on Ubuntu](https://wiki.ubuntu.com/Python) are available. Eventually, Customizer from [the forked repo](https://github.com/kamilion/customizer) will have better support for newer releases of Ubuntu.
+Yes. The "old stable" release works well with 14.04 release and shall remain relevant, [as long as Python 2.7 series](http://legacy.python.org/dev/peps/pep-0394/#abstract) or [Python 2 on Ubuntu](https://wiki.ubuntu.com/Python) are available. Eventually, Customizer from [the forked repo](https://github.com/kamilion/customizer) will have better support for newer releases of Ubuntu.
 
 ### Do you have other questions?
 
