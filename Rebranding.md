@@ -20,7 +20,7 @@ So you want to do rebranding. Then, you should know where are "Ubuntu" and its b
 
 The easiest thing to do is to edit `/etc/lsb-release` file, while remastering the ISO image. To which extent to modify the file however, depends on your intention [[12](#r12)].
 
-So you want to skip rebranding. Anyway, [what you create is a 'remix'](https://github.com/clearkimura/Customizer/wiki/Definition).
+So you want to skip rebranding. Anyway, what you create is a 'remix'.
 
 **TL;DR** Using remix for own use, skip rebranding. If the remix will be distributed, need rebranding.
 
