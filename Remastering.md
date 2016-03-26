@@ -24,7 +24,7 @@ Besides UCK, other notable remastering tools available for Ubuntu are Remastersy
 
 **Remastering made easier**
 
-Customizer takes a different approach to do remastering, by extracting the content of ISO image and splits into `/FileSystem` and `/ISO` directories. As a result, user can modify the files at anytime, rebuild, test, modify and test again.
+Customizer takes a different approach to do remastering, by extracting the content of ISO image and splits into `/FileSystem` and `/ISO` directories. As a result, user can modify the files at anytime, rebuild, test, modify and test again [[17](#r17)].
 
 The general workflow is described below.
 
