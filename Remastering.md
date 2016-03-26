@@ -37,9 +37,9 @@ The general workflow is described below.
 
 For a simple customization i.e. installing an additional package, it can be fully done via graphical user interface and takes just few clicks to remaster the ISO image from start to finish. The minimal interface makes easier for user to navigate and almost intuitive.
 
-For advanced customizations, user should use the chroot Terminal or the hook to automate the process. It takes just a single click to open the chroot Terminal. This is much easier than the command line method, which requires a single line of command (via UCK) or multiple steps (via chroot) [[18](#r18)].
+For advanced customizations, use the chroot Terminal or the hook to automate the process. It takes just a single click to open the chroot Terminal. This is much easier than command line method, which requires a single line of command (via UCK) or multiple steps (via chroot) [[18](#r18)].
 
-
+**TL;DR** Remastering is the most difficult option for customization. Customizer makes things easier for the users to create an Ubuntu-based remix.
 
 ---
 **References**
