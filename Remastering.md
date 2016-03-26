@@ -20,19 +20,18 @@ With UCK, adding language support can be fully done via graphical user interface
 
 Besides UCK, other notable remastering tools available for Ubuntu are Remastersys [[13](#r13)] and Novo Builder [[15](#r15)][[16](#r16)]. While these tools have been working well, either one always lack something that user needs. Following these, Novo Builder was forked to create Customizer [[17](#r17)].
 
-[...]
+Customizer takes a different approach to do remastering, by extracting the content of ISO image and splits into `/FileSystem` and `/ISO` directories. As a result, user can modify the files at anytime, rebuild, test, modify and test again.
 
 The general workflow:
 
-1. User installs and runs Customizer on a [supported host system](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems).
-2. User selects a [supported ISO image](https://github.com/clearkimura/Customizer/wiki/Supported-images); Customizer extracts to the working directory.
-3. After extract, Customizer checks features available on the ISO image.
-4. User can do customization using [these features](https://github.com/clearkimura/Customizer/wiki/Features).
-5. User rebuilds ISO, which Customizer compresses into a new ISO image.
-6. User can test run this new ISO image in QEMU or any virtual machine.
+1. User runs Customizer and selects a supported ISO image;
+2. The contents are extracted in the working directory;
+3. Customizer enables some features based on the selected ISO image;
+4. User customize from package manager (if available), chroot Terminal or hook;
+5. When ready, user rebuild into a new ISO image;
+6. User test run the new ISO image in QEMU or any virtual machine.
 
-Customizer is a convenient tool for remastering needs. On the contrary, the remastering process itself (step 4) depends on users' initiatives.
-
+[...]
 
 ---
 **References**
