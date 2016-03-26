@@ -14,7 +14,9 @@ Knoppix has three options of customization (the easiest from top) [[8](#r8)]:
 2. Install default image to external read/write media, with persistent memory and option 1;
 3. Create new compressed image by remastering Knoppix itself
 
-Following above, remastering is listed as third option and is the most difficult option. For typical users who are unfamiliar with chroot method, remastering seems to be a bad option. That was until Ubuntu Customization Kit debuted in 2006 [[9](#r9)].
+Following above, remastering is listed as third option and is the most difficult option. For typical users who are unfamiliar with chroot method, remastering seems to be a bad option. That was until Ubuntu Customization Kit (UCK) debuted in 2006 [[9](#r9)][[10](#r10)].
+
+With UCK, adding language support can be fully done via graphical user interface [[11](#r11)]. However, when remastering using the alternate CD [[12](#r12)] or Ubuntu Mini Remix ISO image [[13](#r13)], users are required to use `uck-remaster-*` scripts i.e. command line method.
 
 [...]
 
@@ -50,5 +52,13 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 <a name="r8">[8]</a> [Customizing FAQ](http://knoppix.net/wiki/Customizing_FAQ) on Knoppix Documentation Wiki.
 
 <a name="r9">[9]</a> [Ubuntu Customization Kit](https://launchpad.net/uck) on Launchpad.net, registered 2006-05-31.
+
+<a name="r10">[10]</a> [Linux Experiment : Ubuntu Customization Kit](https://ardhian.wordpress.com/2006/07/18/linux-experiment-ubuntu-customization-kit/), the oldest review with screenshots of UCK 1.1, dated 2006-07-18 (lang:id).
+
+<a name="r11">[11]</a> [Building Customized Ubuntu Live-CDs With UCK On Ubuntu 9.04](https://www.howtoforge.com/building-customized-ubuntu-live-cds-with-uck-on-ubuntu-9.04), step by step to change the language of the Live-CD to German, on Howtoforge Linux Tutorials site.
+
+<a name="r12">[12]</a> [Remastering an “Ubuntu alternate” ISO with Ubuntu Customization Kit – the complete guide](http://fabrizioballiano.net/2007/11/27/remastering-an-ubuntu-alternate-iso-with-ubuntu-customization-kit-the-complete-guide/), posted by Fabrizio Balliano, on November 27, 2007.
+
+<a name="r13">[13]</a> [FAQ #1221](https://answers.launchpad.net/uck/+faq/1221), about "uck-gui and Ubuntu Mini Remix" created on Launchpad.net, dated 2010-07-28.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
