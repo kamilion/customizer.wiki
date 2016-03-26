@@ -18,6 +18,8 @@ Following above, remastering is listed as third option and is the most difficult
 
 With UCK, adding language support can be fully done via graphical user interface [[11](#r11)]. However, when remastering using the alternate CD [[12](#r12)] or Ubuntu Mini Remix ISO image [[13](#r13)], users are required to use `uck-remaster-*` scripts i.e. command line method.
 
+Besides UCK, other notable remastering tools available for Ubuntu are Remastersys [[13](#r13)] and Novo Builder [[15](#r15)][[16](#r16)]. While these tools have been working well, either one always lack something that user needs. Following these, Novo Builder was forked to create Customizer [[17](#r17)].
+
 [...]
 
 The general workflow:
@@ -59,6 +61,14 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 
 <a name="r12">[12]</a> [Remastering an “Ubuntu alternate” ISO with Ubuntu Customization Kit – the complete guide](http://fabrizioballiano.net/2007/11/27/remastering-an-ubuntu-alternate-iso-with-ubuntu-customization-kit-the-complete-guide/), posted by Fabrizio Balliano, on November 27, 2007.
 
-<a name="r13">[13]</a> [FAQ #1221](https://answers.launchpad.net/uck/+faq/1221), which questions about "uck-gui and Ubuntu Mini Remix" on Launchpad.net, dated 2010-07-28.
+<a name="r13">[13]</a> [FAQ #1221](https://answers.launchpad.net/uck/+faq/1221), "uck-gui and Ubuntu Mini Remix" on Launchpad.net, dated 2010-07-28.
+
+<a name="r14">[14]</a> [Remastersys Backup](https://web.archive.org/web/20100816180525/http://www.remastersys.com/), the legacy homepage via Internet Archive Wayback Machine, dated 2010-08-16.
+
+<a name="r15">[15]</a> [Novo Builder](http://www.cyvoc.net/novoweb/), the official homepage since 2010.
+
+<a name="r16">[16]</a> [make your own Custom LiveCD/distro easily Using Novo Builder](http://www.omgubuntu.co.uk/2010/06/make-your-own-custom-livecddistro-easily-using-novo-builder), the earliest review on OMG! Ubuntu! dated June 27, 2010.
+
+<a name="r17">[17]</a> [Customizer User Guide 3.x](https://github.com/clearkimura/Customizer/wiki/Manuals#user-guide-3x), see page 12-13.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
