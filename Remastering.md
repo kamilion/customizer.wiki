@@ -55,10 +55,10 @@ Customizer is a convenient tool for remastering needs. On the contrary, the rema
 
 <a name="r10">[10]</a> [Linux Experiment : Ubuntu Customization Kit](https://ardhian.wordpress.com/2006/07/18/linux-experiment-ubuntu-customization-kit/), the oldest review with screenshots of UCK 1.1, dated 2006-07-18 (lang:id).
 
-<a name="r11">[11]</a> [Building Customized Ubuntu Live-CDs With UCK On Ubuntu 9.04](https://www.howtoforge.com/building-customized-ubuntu-live-cds-with-uck-on-ubuntu-9.04), step by step to change the language of the Live-CD to German, on Howtoforge Linux Tutorials site.
+<a name="r11">[11]</a> [Building Customized Ubuntu Live-CDs With UCK On Ubuntu 9.04](https://www.howtoforge.com/building-customized-ubuntu-live-cds-with-uck-on-ubuntu-9.04), the step by step to change the language of the Live-CD to German, on Howtoforge Linux Tutorials site.
 
 <a name="r12">[12]</a> [Remastering an “Ubuntu alternate” ISO with Ubuntu Customization Kit – the complete guide](http://fabrizioballiano.net/2007/11/27/remastering-an-ubuntu-alternate-iso-with-ubuntu-customization-kit-the-complete-guide/), posted by Fabrizio Balliano, on November 27, 2007.
 
-<a name="r13">[13]</a> [FAQ #1221](https://answers.launchpad.net/uck/+faq/1221), about "uck-gui and Ubuntu Mini Remix" created on Launchpad.net, dated 2010-07-28.
+<a name="r13">[13]</a> [FAQ #1221](https://answers.launchpad.net/uck/+faq/1221), which questions about "uck-gui and Ubuntu Mini Remix" on Launchpad.net, dated 2010-07-28.
 
 [**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
