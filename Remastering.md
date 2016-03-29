@@ -80,4 +80,4 @@ For advanced customizations, use the chroot Terminal or the hook to automate the
 
 <a name="r18">[18]</a> [DebootstrapChroot](https://help.ubuntu.com/community/DebootstrapChroot) on Community Help Wiki.
 
-[**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding--remastering)
+[**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Remastering#featured-articles-on-this-wiki-definition--rebranding---remastering)
