@@ -6,9 +6,11 @@
 
 2014.06.13 -- Customizer is mentioned by [Nickolai Leschov](http://askubuntu.com/questions/483002/where-do-i-start-to-create-my-own-ubuntu-derivative) on askubuntu.com
 
-2014.06.10 -- [VinhDucanh at Linux Mint forum](http://forums.linuxmint.com/viewtopic.php?t=167514&p=861038#p873391) quoted that Customizer is being used by a Linux Mint remix called [Flawless Server](http://flawless-server.com/). Can be traced back to late-2013 using base image of Linux Mint 15 MATE AMD64 (based on Ubuntu 13.04) via Internet Archive Wayback Machine.
+2014.06.10 -- Customizer is mentioned by [VinhDucanh](http://forums.linuxmint.com/viewtopic.php?t=167514&p=861038#p873391) at Linux Mint forum
 
-2014.01.17 -- Customizer 3.2.3 is listed [mentioned here](http://micslinuxexp.wix.com/hreikin#!customizer/cffg) with [walkthrough guide](http://hreikin.wordpress.com/2014/01/17/how-to-create-your-own-os-using-customizer/) by hreikin
+> The user quoted that Customizer is being used by a Linux Mint remix called [Flawless Server](http://flawless-server.com/). Can be traced back to late-2013 using base image of Linux Mint 15 MATE AMD64 (based on Ubuntu 13.04) via Internet Archive Wayback Machine.
+
+2014.01.17 -- Customizer 3.2.3 is mentioned in [this page](http://micslinuxexp.wix.com/hreikin#!customizer/cffg) and [walkthrough guide by hreikin](http://hreikin.wordpress.com/2014/01/17/how-to-create-your-own-os-using-customizer/)
 
 2013.09.27 -- Customizer 3.2.3 review by [resacandra](http://marisharingilmu.wordpress.com/2013/09/27/customizer-panduan-remaster-ubuntu-dengan-customizer/) (lang:id)
 
