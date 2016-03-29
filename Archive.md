@@ -16,7 +16,7 @@
 
 2012.06.08 -- Customizer 3.2.2 review by [amrinz](http://www.berugak.com/komputer/linux/remastering-ubuntu-dengan-customizer.html) (lang:id)
 
-2012.04.17 -- Customizer is mentioned in one of [eHow.com](http://www.ehow.com/info_12080100_ubuntu-mini-remix.html) articles, suggested via [askubuntu.com](http://askubuntu.com/questions/141762/customizing-ubuntu-mini-remix)
+2012.04.17 -- Customizer is mentioned in [this article on eHow.com](http://www.ehow.com/info_12080100_ubuntu-mini-remix.html), suggested via [askubuntu.com](http://askubuntu.com/questions/141762/customizing-ubuntu-mini-remix)
 
 2012.01.01 -- Customizer 3.1.1 review by [WAHYU AGUNG](http://www.linuk.web.id/2012/01/customize-ubuntu-based-livecd-dengan.html) (lang:id)
 
@@ -28,7 +28,7 @@
 
 > Featured article, "Ubuntu Remastering: Make your own Ubuntu with Customizer"
 
-2011.09.28 -- Customizer 3.0.4/3.0.5 reviewed by [Michal Glowienka](http://netbit73.blogspot.com/2011/09/customizer-304-aktualizacja.html) on Ubuntu Launchpad (lang:pl)
+2011.09.28 -- Customizer 3.0.4/3.0.5 reviewed by [Michal Glowienka](http://netbit73.blogspot.com/2011/09/customizer-304-aktualizacja.html) (lang:pl)
 
 2011.08.21 -- Customizer is suggested by [Saptarshi Ghosh](https://answers.launchpad.net/ubuntu/+source/software-center/+question/168651) on Ubuntu Launchpad
 
