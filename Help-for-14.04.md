@@ -2,7 +2,7 @@
 
 **Ubuntu Mini Remix 14.04**
 
-* The 14.04 32-bit ISO has broken features of `integrity-check` and `memtest`. These features [can be fixed](https://github.com/clearkimura/Customizer/issues/76#issuecomment-56266140).
+* The `integrity-check` and `memtest` are broken by default, but [can be fixed](https://github.com/clearkimura/Customizer/issues/76#issuecomment-56266140).
 
 **Ubuntu 14.04 and generics**
 
