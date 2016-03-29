@@ -1,12 +1,4 @@
-**Legacy: Impromptu notes by the Customizer development team. This page may be useful for the contributors to get started before looking into [known issues](https://github.com/clearkimura/Customizer/issues).**
-
-> **Contents**
-> 
-> [How to handle issues](https://github.com/clearkimura/Customizer/wiki/Developer-notes#how-to-handle-issues)
-> 
-> [How to detail issues](https://github.com/clearkimura/Customizer/wiki/Developer-notes#how-to-detail-issues)
-> 
-> [Historical reviews](https://github.com/clearkimura/Customizer/wiki/Developer-notes#historical-reviews)
+**Customizer legacy documentation. This page may be useful for the contributors to get started, when looking into [known issues](https://github.com/clearkimura/Customizer/issues) or looking at [historical reviews at below](https://github.com/clearkimura/Customizer/wiki/Developer-notes#historical-reviews).**
 
 #### How to handle issues
 
@@ -37,7 +29,7 @@ These are originally part of standards used in the official user guide since 201
 
 #### Historical reviews
 
-You should read this column to learn things done in the past and avoid errs in the future.
+You should read this column to learn things done in the past and avoid errs in the future. The listing below is incomplete, given that this page was created impromptu.
 
 * Choosing Python over Gambas, with [advantages have been explained](https://github.com/clearkimura/Customizer/wiki/Choosing-Python-over-Gambas).
 
