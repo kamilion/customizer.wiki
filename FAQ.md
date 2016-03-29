@@ -10,6 +10,7 @@
 > 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
 > 5. [Customizer doesn't work for me, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-why)
 > 6. [First guide doesn't work for me, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#6-first-guide-doesnt-work-for-me-why)
+> 7. Can you help me do remastering?
 > 
 > B. [Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#b-likely-asked-questions)
 > 
@@ -24,7 +25,7 @@
 
 #### 1. What can Customizer do actually?
 
-Customizer can do anything that is doable within the [chroot environment](https://help.ubuntu.com/community/DebootstrapChroot): adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. It is possible to do from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features](https://github.com/clearkimura/Customizer/wiki/Features).
+Customizer can do anything that is doable within the [chroot environment](https://help.ubuntu.com/community/DebootstrapChroot) i.e. adding [your own kernel] (https://help.ubuntu.com/community/Kernel/Compile), install packages, et cetera. It is possible to do from command line via Terminal and graphical interface via [Xephyr](http://en.wikipedia.org/wiki/Xephyr). See also [summary of features and limitations](https://github.com/clearkimura/Customizer/wiki/Features).
 
 #### 2. Who will use Customizer?
 
@@ -45,6 +46,8 @@ Remastering isn't without problem. Check your working steps in the [first guide]
 #### 6. First guide doesn't work for me, why?
 
 The guide works for ['old stable' from master branch](https://github.com/clearkimura/Customizer), which has been tested on [12.04](https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes) and [14.04](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) releases. In other cases, user may need to install [non-meta packages](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies) or even [modify `Makefile`](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems#host-system-compatibility) for non-Ubuntu systems. See also [entry B.4](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work).
+
+#### 7. Can you help me do remastering?
 
 ### B. Likely asked questions
 
