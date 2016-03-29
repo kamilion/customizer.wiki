@@ -1,3 +1,5 @@
+###### **Quick navigation on this Wiki:** **[Revision history](https://github.com/clearkimura/Customizer/wiki/_history)** · **[All pages](https://github.com/clearkimura/Customizer/wiki/_pages)**
+
 **Project mentions**
 
 2015.05.12 -- Customizer is mentioned by [TeamZissou](https://en.wikipedia.org/wiki/User:TeamZissou) in [this article on Wikipedia English](https://en.wikipedia.org/wiki/List_of_remastering_software).
@@ -41,3 +43,5 @@
 2011.10.24 -- Customizer 1.8.4 review with legacy screenshot by [roberto Ferramosca](http://www.lffl.org/2010/11/u-customizer-creare-la-nostra-ubuntu.html) (lang:it)
 
 2010.10.15 -- Earliest mention of Customizer is found under [this thread](http://ubuntuforums.org/showthread.php?t=1597825) on Ubuntu Forums
+
+[**Back to top ↑**](https://github.com/clearkimura/Customizer/wiki/Archive#quick-navigation-on-this-wiki-revision-history--all-pages)
