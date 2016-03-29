@@ -1,13 +1,5 @@
 **Learning materials for using Customizer and Linux remastering. If these are not useful, self-learning with trials and errors could be your best teacher.**
 
-> **Contents**
-> 
-> [Basic workflow using Customizer](https://github.com/clearkimura/Customizer/wiki/Tutorials#basic-workflow-using-customizer)
-> 
-> [Customizer 3.1 in action](https://github.com/clearkimura/Customizer/wiki/Tutorials#customizer-31-in-action)
-> 
-> [Generic help and hints](https://github.com/clearkimura/Customizer/wiki/Tutorials#generic-help-and-hints)
-
 #### Basic workflow using Customizer
 
 1. Download an [Ubuntu Image](http://cdimage.ubuntu.com/ubuntu/releases/).
@@ -27,7 +19,9 @@ Warning: When using **Startup Disk Creator**, note that newer releases of Ubuntu
 * How to create a [minimalist ISO](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO).
 * Some [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes) when remastering.
 * [Help for 14.04 releases](https://github.com/clearkimura/Customizer/wiki/Help-for-14.04).
-* Without using `Install DEB` feature in Customizer, a Debian package could still be installed [by using `gdebi` this way](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400).
-* The newline in `/etc/casper.conf` [has a workaround](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205). Valid for 3.2 releases.
+* Without using «Install DEB» feature, a Debian package could be installed [by using `gdebi`](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400).
+* The newline in `/etc/casper.conf` [has a workaround](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205) `!`.
 * Working on two remix projects at same time [with virtual machine or dual monitor](https://github.com/clearkimura/Customizer/issues/38#issuecomment-30726752).
-* Changes made in Xephyr session will be copied to the "default" home directory in `$WORKDIR/etc/skel` [has been demystified](https://github.com/clearkimura/Customizer/issues/33#issuecomment-25294296). Valid for 3.2 releases.
+* Changes made in Xephyr will be copied to `$WORKDIR/etc/skel` [has been demystified](https://github.com/clearkimura/Customizer/issues/33#issuecomment-25294296) `!`.
+
+Note: `!` 3.2 releases only
