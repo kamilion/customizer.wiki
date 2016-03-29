@@ -1,14 +1,14 @@
 ###### **Featured articles on this Wiki:** **↓ Definition** · [Rebranding](https://github.com/clearkimura/Customizer/wiki/Rebranding) · [Remastering](https://github.com/clearkimura/Customizer/wiki/Remastering)
 
-**Preparing users to be knowledgeable: Don't call it 'distro'. You are most likely creating a remix and not a distribution.**
+**An essential reading for users to be knowledgeable. Don't call it distro or distribution. You are most likely creating a remix and so does Customizer.**
 
 This may be the first concise reading [[1](#r1)] following release of the official guide [[2](#r2)], to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
 
-For any work that user had modified and rebuilded into a new ISO image file, the term 'distro' or 'distribution' is a misnomer, because branding or artworks were not removed from the source. Therefore, users should know when to call 'distro' and otherwise 'remix'.
+For any work that user had modified and rebuilded into a new ISO image file, the term 'distro' or 'distribution' is a misnomer, because branding or artworks were not removed from the source. Therefore, users should know when to call distro or otherwise 'remix'.
 
 **What is distro**
 
-The word 'distro' is synonymous to "Linux distribution". This simply refers to any Linux Operating System that includes complete set of packages--the kernel, utilities and application programs--and fully functional environment for end users [[3](#r3)][[4](#r4)].
+The word 'distro' is synonymous to "Linux distribution". This simply refers to any Linux operating system that includes complete set of packages--the kernel, utilities and application programs--and fully functional environment for end users [[3](#r3)][[4](#r4)].
 
 This means, end users wouldn't have to compile the source code by themselves to run a program (whose hard works are done by developers and volunteers). This makes distro as the easiest way to test and run a Linux operating system.
 
@@ -28,16 +28,16 @@ Example spins: Fedora Security Spins, etc.
 
 **Conclusion**
 
-Literally, being a 'remix', users should give credits to the sourced works. Else, you are ripping off someone's work, as properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist). The credit is noteworthy, especially when the remix would be distributed to the public.
+Literally, being a remix, users should give credits to the sourced works. Else, you are ripping off someone's work, as properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist). The credit is noteworthy, especially when the remix would be distributed to the public.
 
 Should you be doing all the hard works of developer--to compile the source code, do full rebranding of your own, troubleshoot and fixing bugs on your own and getting an official recognition--then, congrats: you can finally call your work as 'distro'.
 
-**TL;DR** What Customizer creates is a 'remix' and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
+**TL;DR** What Customizer creates is a remix and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
 
 ---
 **References**
 
-<a name="r1">[1]</a> deliberately written by [@clearkimura](https://github.com/clearkimura), after googling hours on the Web to look for a proper 'remix' definition that relates to Linux software (whose 'remix' definition for artistic works is similar but not defined in software perspective).
+<a name="r1">[1]</a> concluded by [@clearkimura](https://github.com/clearkimura), after googling hours on the Web to look for a proper definition ('remix' is defined for artistic works, but not specifically for software).
 
 <a name="r2">[2]</a> back then, [@fluxer](https://github.com/fluxer) had reminded not to promote "own distro" thing.
 
