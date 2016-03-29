@@ -4,7 +4,7 @@
 
 This may be the first concise reading [[1](#r1)] following release of the official guide [[2](#r2)], to explain why users shouldn't call their custom Linux system a 'distro'. The "how to create your own distro" is infamously quoted on the Web and unfortunately incorrect.
 
-For any work that user had modified and rebuilded into a new ISO image file, the term 'distro' or 'distribution' is a misnomer, because branding or artworks were not removed from the source. Therefore, users should know when to call distro or otherwise 'remix'.
+For any work that user had modified and rebuilded into a new ISO image file, the term 'distro' or 'distribution' is a misnomer, because branding or artworks were not removed from the source. Therefore, users should know when to call it distro or otherwise 'remix'.
 
 **What is distro**
 
@@ -18,7 +18,7 @@ Example distro: Ubuntu, Linux Mint, Debian, etc.
 
 What isn't distro actually called 'remix'. When someone builds another system based on existing Linux operating system, this is no longer be called distro but has become a remix.
 
-In other case, when a new system is being developed with existing repositories containing packages and developed without permission [[5](#r5)], this is also likely called remix. You may create a remix without asking, as [most OSS licenses allow so](http://choosealicense.com/licenses/).
+In other case, when a new system is being developed with existing repositories containing packages and developed without permission [[5](#r5)], this is also likely called remix. You may create a remix without asking, as [most OSS licenses allow to do so](http://choosealicense.com/licenses/).
 
 When a remix complies to some guidelines prepared by particular community or organization, it is called '[spins](http://spins.fedoraproject.org/)'--coined by [Fedora SIG](https://fedoraproject.org/wiki/Spins_SIG?rd=SIGs/Spins). It is still called remix when spins is prior to submission [[6](#r6)] or remained not affiliated with the project [[7](#r7)].
 
@@ -30,7 +30,7 @@ Example spins: Fedora Security Spins, etc.
 
 Literally, being a remix, users should give credits to the sourced works. Else, you are ripping off someone's work, as properly described in [this book by Austin Kleon](http://en.wikipedia.org/wiki/Steal_Like_an_Artist). The credit is noteworthy, especially when the remix would be distributed to the public.
 
-Should you be doing all the hard works of developer--to compile the source code, do full rebranding of your own, troubleshoot and fixing bugs on your own and getting an official recognition--then, congrats: you can finally call your work as 'distro'.
+Should you be doing all the hard works of developer--to compile the source code, do full rebranding of your own, troubleshoot and fixing bugs on your own and getting an official recognition--then, you can finally call your work as 'distro'.
 
 **TL;DR** What Customizer creates is a remix and not distribution. Even not mentioned elsewhere, users shall keep in mind that [almost everything is a remix](http://en.wikipedia.org/wiki/Remix_culture).
 
