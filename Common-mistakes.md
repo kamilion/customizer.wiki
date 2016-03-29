@@ -1,5 +1,15 @@
 **Remastering is not without problems. But are you really facing issues? You might have actually done these mistakes.**
 
+**You didn't read the first guide**
+
+* You failed to install the dependencies, while running a non-Ubuntu host system. Ubuntu and its official flavours shares common packages whilst other distro may not.
+
+* You attempt to remaster a 32-bit ISO image on 64-bit host system, and vice versa. This is similar to running an ARM release on x86 hardware, which wouldn't work.
+
+* You attempt to remaster a newer release of ISO image on older release of host system, and vice versa. This may work at your own risk, but not advisable.
+
+* You attempt to remaster the alternate, mini and server ISO images, which are unsupported.
+
 **You assumed it works**
 
 * Your host machine either has insufficient memory or `swap` has been turned off for whatever reason (this is applicable to users with older machines).
