@@ -10,7 +10,7 @@
 > 4. [There's no place for discussion, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#4-theres-no-place-for-discussion-why)
 > 5. [Customizer doesn't work for me, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#5-customizer-doesnt-work-for-me-why)
 > 6. [First guide doesn't work for me, why?](https://github.com/clearkimura/Customizer/wiki/FAQ#6-first-guide-doesnt-work-for-me-why)
-> 7. Can you help me do remastering?
+> 7. [Can you help me do remastering?](https://github.com/clearkimura/Customizer/wiki/FAQ#7-can-you-help-me-do-remastering)
 > 
 > B. [Likely asked questions](https://github.com/clearkimura/Customizer/wiki/FAQ#b-likely-asked-questions)
 > 
@@ -33,7 +33,7 @@ Customizer is for users who want to create Ubuntu-based remix for personal use. 
 
 #### 3. Where to ask help for remastering?
 
-Short answer is, nowhere. Because [remastering](https://github.com/clearkimura/Customizer/wiki/Remastering) is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) or [Unix & Linux Stack Exchange](http://unix.stackexchange.com/). Note: Don't do cross-posting.
+Short answer is, nowhere. Because remastering is such a niche interest, the so-called "help" is often found as outdated Wiki pages or single post on some blogs. Try asking at [Ubuntu Forums](http://ubuntuforums.org/index.php), [Ask Ubuntu](http://askubuntu.com/) or [Unix & Linux Stack Exchange](http://unix.stackexchange.com/). Note: Don't do cross-posting.
 
 #### 4. There's no place for discussion, why?
 
@@ -48,6 +48,8 @@ Remastering isn't without problem. Check your working steps in the [first guide]
 The guide works for ['old stable' from master branch](https://github.com/clearkimura/Customizer), which has been tested on [12.04](https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes) and [14.04](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) releases. In other cases, user may need to install [non-meta packages](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies) or even [modify `Makefile`](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems#host-system-compatibility) for non-Ubuntu systems. See also [entry B.4](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work).
 
 #### 7. Can you help me do remastering?
+
+While [remastering](https://github.com/clearkimura/Customizer/wiki/Remastering) is easier than [Linux From Scratch](http://www.linuxfromscratch.org/), it is still the most difficult option of customization. Depending on what you intend to achieve, remastering might not be for you. This is a demanding question, so you might not find any help without much reading.
 
 ### B. Likely asked questions
 
