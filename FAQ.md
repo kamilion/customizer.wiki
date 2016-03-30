@@ -45,7 +45,7 @@ Remastering isn't without problem. Check your working steps in the [first guide]
 
 #### 6. First guide doesn't work for me, why?
 
-The guide works for ['old stable' from master branch](https://github.com/clearkimura/Customizer), which has been tested on [12.04](https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes) and [14.04](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) releases. In other cases, user may need to install [non-meta packages](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies) or even [modify `Makefile`](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems#host-system-compatibility) for non-Ubuntu systems. See also [entry B.4](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work).
+The guide works for ["old stable" from master branch](https://github.com/clearkimura/Customizer), which has been tested on [12.04](https://wiki.ubuntu.com/PrecisePangolin/ReleaseNotes) and [14.04](https://wiki.ubuntu.com/TrustyTahr/ReleaseNotes) releases. In other cases, user may need to install [non-meta packages](https://github.com/clearkimura/Customizer/wiki/Installation#minimal-dependencies) or even [modify `Makefile`](https://github.com/clearkimura/Customizer/wiki/Supported-host-systems#host-system-compatibility) for non-Ubuntu systems. See also [entry B.4](https://github.com/clearkimura/Customizer/wiki/FAQ#4-does-old-stable-still-work).
 
 #### 7. Can you help me do remastering?
 
@@ -75,4 +75,4 @@ Yes. The "old stable" release works well with 14.04 release and shall remain rel
 
 ### Do you have other questions?
 
-If you have questions that doesn't appear on this FAQ page, you can submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new). Or, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
+If you have questions that doesn't appear on this FAQ page, you can either submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new) or contact the development team members [in the contributors list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors). Else, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
