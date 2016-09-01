@@ -1,4 +1,4 @@
-**Like any open source projects, Customizer lives by its contributors. If you have experienced using Customizer, you are encouraged to [submit feedback](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform).**
+**Like any open source projects, Customizer lives by its contributors. For experienced users, you can leave a comment in user feedback results (see sidebar).**
 
 > **Contents**
 > 
