@@ -16,6 +16,6 @@
 
 #### Host system compatibility
 
-For non-Ubuntu system such as Debian (Wheezy, but not Jessie), the [`Makefile`](https://github.com/clearkimura/Customizer/blob/master/Makefile) may need to be edited before creating DEB package. Notably line 10 `PYTHON = python2` may be changed to `PYTHON = python` to be compatible for older packages of Python 2.
+For non-Ubuntu system such as Debian ([Wheezy](https://packages.debian.org/wheezy/all/python-dev/filelist), but not [Jessie](https://packages.debian.org/jessie/i386/python-dev/filelist)), the [`Makefile`](https://github.com/clearkimura/Customizer/blob/master/Makefile) may need to be edited before creating DEB package. Notably line 10 `PYTHON = python2` may be changed to `PYTHON = python` to be compatible for running `python-config` command.
 
 The listed systems on this page are solely tested by Customizer Development Team and doesn't include every host system that works with Customizer. For more general results, refer to user feedback results (see sidebar).
