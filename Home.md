@@ -2,7 +2,7 @@
 
 **Customizer is an advanced Live CD customization tool, now rewritten in Python.**
 
-**As January 2016, Customizer has been forked and is now being maintained at https://github.com/kamilion/customizer. For more details, see [issue #70](https://github.com/clearkimura/Customizer/issues/70). The existing repository is now considered as "old stable".**
+**Latest release of "old stable" is [4.1.3](../../releases/tag/4.1.3). Development status in [readme](../../blob/master/README.md).**
 
 ![](https://www.dropbox.com/s/cs8bzea4u4jnyjw/410-gui.png?dl=1)
 
