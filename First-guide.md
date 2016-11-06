@@ -18,10 +18,10 @@ Open a Terminal and install the optimal dependencies.
 
 ```
 sudo apt-get install git build-essential fakeroot make binutils g++ \
- python python-dev python-qt4 pyqt4-dev-tools squashfs-tools \
- xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev \
- debhelper qt4-dev-tools qt4-linguist-tools \
- --no-install-recommends
+python python-dev python-qt4 pyqt4-dev-tools squashfs-tools \
+xorriso x11-xserver-utils xserver-xephyr qemu-kvm dpkg-dev \
+debhelper qt4-dev-tools qt4-linguist-tools \
+--no-install-recommends
 ```
 
 Then, download the latest release from **master** branch and install it.
@@ -29,10 +29,8 @@ Then, download the latest release from **master** branch and install it.
 ```
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
 tar zxvf master.tar.gz
-cd Customizer-master
-make deb
-cd
-sudo dpkg -i *.deb
+cd Customizer-master && make deb
+cd && sudo dpkg --install customizer*.deb
 ```
 
 Installing via `dpkg` will make removing the program easier, by running `sudo dpkg -r customizer` in Terminal. For other releases and methods, refer to [Installation](https://github.com/clearkimura/Customizer/wiki/Installation).
