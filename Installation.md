@@ -10,7 +10,7 @@
 >
 > 1. [Install via `make install`](https://github.com/clearkimura/Customizer/wiki/Installation#1-install-via-make-install)
 > 2. [Install via `git`](https://github.com/clearkimura/Customizer/wiki/Installation#2-install-via-git)
-> 3. [Install using script (3.2 release only)](https://github.com/clearkimura/Customizer/wiki/Installation#3-install-using-script-32-release-only)
+> 3. [Install using script](https://github.com/clearkimura/Customizer/wiki/Installation#3-install-using-script)
 > 4. [Install from PPA (3.2 release only)](https://github.com/clearkimura/Customizer/wiki/Installation#4-install-from-ppa-32-release-only)
 > 
 
@@ -60,15 +60,16 @@ sudo make install
 
 **IMPORTANT** If installation fails, run the last three lines of `sudo [...]` commands in `make install` method. More details refer to [issue #85](https://github.com/clearkimura/Customizer/issues/85).
 
-#### 3. Install using script (3.2 release only)
+#### 3. Install using script
 
 When using this method, the script will install the dependencies for you.
 
 ```
-wget https://dl.dropboxusercontent.com/u/54183088/install.sh
-chmod +x install.sh
-sudo ./install.sh -b gambas3 -i
+wget https://raw.githubusercontent.com/clearkimura/Customizer/master/INSTALL
+chmod +x INSTALL && ./INSTALL
 ```
+
+**IMPORTANT** This script is compatible for "old stable" only. The script is made available *after* 4.1.3 was released (commit 956bd13).
 
 #### 4. Install from PPA (3.2 release only)
 
