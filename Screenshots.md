@@ -10,6 +10,4 @@
 
 ![](https://www.dropbox.com/s/aduog5hn4j8jyue/323-gui.png?dl=1)
 
-![](https://www.dropbox.com/s/oiv81a8wqe0dn0y/323-cli.png?dl=1)
-
 ![](https://www.dropbox.com/s/zxwdxl7zugzcxii/323-gui-gb2.png?dl=1)
