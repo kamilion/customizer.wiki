@@ -75,4 +75,4 @@ Yes. The "old stable" release works well with 14.04 release and shall remain rel
 
 ### Do you have other questions?
 
-If you have questions that doesn't appear on this FAQ page, you can either submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new) or contact the development team members [in the contributors list](https://raw.githubusercontent.com/clearkimura/Customizer/master/Contributors). Else, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
+If you have questions that doesn't appear on this FAQ page, you can either submit your question as [a new issue](https://github.com/clearkimura/Customizer/issues/new). Else, find out how you can [contribute](https://github.com/clearkimura/Customizer/wiki/Contribute).
