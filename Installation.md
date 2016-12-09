@@ -34,7 +34,7 @@ Besides the latest release, you have option to install previous releases for tes
 
 ### Alternative methods
 
-The recommended way is to install via `dpkg`. To install *without* package manager support, use method 1 or 2. Else method 3 and 4 may be subject to availability as noted.
+The recommended way is to install via `dpkg`. To install *without* package manager support, use method 1 or 2. Else method 3 and 4 are subject to changes and availability as noted.
 
 #### 1. Install via `make install`
 
