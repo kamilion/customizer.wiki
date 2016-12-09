@@ -9,10 +9,13 @@
 * Entropy GNU/Linux `32-bit` `64-bit`
 * Debian 7.9 Xfce (Wheezy) `32-bit`
 
-#### Tested guest system
+#### Tested host system in VM
 
-* Xubuntu 12.04 (Precise) `32-bit` [installed on a fixed-allocated VDI](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729) using [Oracle VM VirtualBox](https://www.virtualbox.org/) 4.3 `32-bit`
-* Ubuntu Mini Remix 14.04 (Trusty) `32-bit` with minimal X, Xfce and LightDM, installed on a fixed-allocated VDI using Oracle VM VirtualBox 5.0 `32-bit`
+* Xubuntu 12.04 (Precise) `32-bit` in Oracle VM VirtualBox 4.3 `32-bit`
+* Kubuntu 12.04 (Precise) `32-bit` in Oracle VM VirtualBox 4.3 `32-bit`
+* Ubuntu Mini Remix 14.04 (Trusty) `32-bit` with minimal X, Xfce and LightDM, in Oracle VM VirtualBox 5.0 `32-bit`
+
+These host systems have been [installed on a fixed-allocated VDI](https://github.com/clearkimura/Customizer/issues/29#issuecomment-30635729) in [Oracle VM VirtualBox](https://www.virtualbox.org/).
 
 #### Host system compatibility
 
