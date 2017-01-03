@@ -1,11 +1,9 @@
 ##### Getting started
 * [First guide](./../wiki/First-guide)
 * [Questions and answers](./../wiki/FAQ)
-
-##### Featured articles
-* [Definition](./../wiki/Definition)
-* [Rebranding](./../wiki/Rebranding)
-* [Remastering](./../wiki/Remastering)
+* feat. [Definition](./../wiki/Definition)
+* feat. [Rebranding](./../wiki/Rebranding)
+* feat. [Remastering](./../wiki/Remastering)
 
 ##### Documentation
 * [Common mistakes](./../wiki/Common-mistakes)
