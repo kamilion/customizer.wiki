@@ -17,8 +17,6 @@ Warning: When using **Startup Disk Creator**, note that newer releases of Ubuntu
 #### Generic help and hints
 
 * How to create a [minimalist ISO](https://github.com/clearkimura/Customizer/wiki/Minimalist-ISO).
-* Some [common mistakes](https://github.com/clearkimura/Customizer/wiki/Common-mistakes) when remastering.
-* [Help for 14.04 releases](https://github.com/clearkimura/Customizer/wiki/Help-for-14.04).
 * Without using «Install DEB» feature, a Debian package could be installed [by using `gdebi`](https://github.com/clearkimura/Customizer/issues/47#issuecomment-33342400).
 * The newline in `/etc/casper.conf` [has a workaround](https://github.com/clearkimura/Customizer/issues/45#issuecomment-33285205) `!`.
 * Working on two remix projects at same time [with virtual machine or dual monitor](https://github.com/clearkimura/Customizer/issues/38#issuecomment-30726752).
