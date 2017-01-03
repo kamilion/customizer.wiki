@@ -17,7 +17,7 @@ Relative links from Wiki
 
 [`./..`](./..) ............. same as above
 
-[`../../`](../../) ......... Fail for Wiki, target issue or repository; "Preview" gives false result
+[`../../`](../../) ......... Fail for Wiki and target issue, but OK for repository; "Preview" gives false result
 
 [`/../../`](/../../) ....... Fail
 
