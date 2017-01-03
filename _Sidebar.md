@@ -1,15 +1,15 @@
 ##### Getting started
-* [First guide](https://github.com/clearkimura/Customizer/wiki/First-guide)
-* [Questions and answers](https://github.com/clearkimura/Customizer/wiki/FAQ)
+* [First guide](./../wiki/First-guide)
+* [Questions and answers](./../wiki/FAQ)
 
 ##### Documentation
-* [Screenshots](https://github.com/clearkimura/Customizer/wiki/Screenshots)
-* [Manuals](https://github.com/clearkimura/Customizer/wiki/Manuals)
-* [Tutorials and howtos](https://github.com/clearkimura/Customizer/wiki/Tutorials)
-* [Developer notes](https://github.com/clearkimura/Customizer/wiki/Developer-notes)
+* [Screenshots](./../wiki/Screenshots)
+* [Manuals](./../wiki/Manuals)
+* [Tutorials and howtos](./../wiki/Tutorials)
+* [Developer notes](./../wiki/Developer-notes)
 
 ##### Community and support
-* [Contribute to this project](https://github.com/clearkimura/Customizer/wiki/Contribute)
-* [User feedback results](https://github.com/clearkimura/Customizer/issues/118)
+* [Contribute to this project](./../wiki/Contribute)
+* [User feedback results](./../issues/118)
 
-##### See also [archive](https://github.com/clearkimura/Customizer/wiki/Archive)
+##### See also [archive](./../wiki/Archive)
