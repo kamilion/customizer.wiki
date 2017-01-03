@@ -17,21 +17,21 @@ Relative links from Wiki
 
 [`./..`](./..) ............. same as above
 
-[`../../`](../../) ......... OK for Wiki, target issue or repository
+[`../../`](../../) ......... Fail for Wiki, target issue or repository; "Preview" gives false result
 
 [`/../../`](/../../) ....... Fail
 
 Links to other pages from Wiki
 
-[`../../wiki/FAQ`](../../wiki/FAQ) ........... links to https://github.com/clearkimura/Customizer/wiki/FAQ
+[`./../FAQ`](./../FAQ) ........... links to https://github.com/clearkimura/Customizer/wiki/FAQ
 
-[`../../issues`](../../issues) ........... links to https://github.com/clearkimura/Customizer/issues
+[`./../issues`](./../issues) ........... links to https://github.com/clearkimura/Customizer/issues
 
-[`../../issues/126`](../../issues/126) ... links to https://github.com/clearkimura/Customizer/issues/126
+[`./../issues/126`](./../issues/126) ... links to https://github.com/clearkimura/Customizer/issues/126
 
-[`../../milestones`](../../milestones) ... links to https://github.com/clearkimura/Customizer/milestones
+[`./../milestones`](./../milestones) ... links to https://github.com/clearkimura/Customizer/milestones
 
-[`../../pulse`](../../pulse) ............. links to https://github.com/clearkimura/Customizer/pulse
+[`./../pulse`](./../pulse) ............. links to https://github.com/clearkimura/Customizer/pulse
 
 [`../../blob/master/CONTRIBUTING.md`](../../blob/master/CONTRIBUTING.md) ... links to CONTRIBUTING.md
 
