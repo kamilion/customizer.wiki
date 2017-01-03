@@ -8,6 +8,7 @@
 ##### Documentation
 * [Common mistakes](./../wiki/Common-mistakes)
 * [Common issues](./../wiki/Common-issues)
+* [Features](./../wiki/Features)
 * [Screenshots](./../wiki/Screenshots)
 * [Tutorials and howtos](./../wiki/Tutorials)
 
