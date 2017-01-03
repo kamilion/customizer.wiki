@@ -6,11 +6,11 @@
 * feat. [Remastering](./../wiki/Remastering)
 
 ##### Documentation
-* [Common mistakes](./../wiki/Common-mistakes)
-* [Common issues](./../wiki/Common-issues)
 * [Features](./../wiki/Features)
 * [Screenshots](./../wiki/Screenshots)
 * [Tutorials and howtos](./../wiki/Tutorials)
+* esp. [Common mistakes](./../wiki/Common-mistakes)
+* esp. [Common issues](./../wiki/Common-issues)
 
 ##### Community and support
 * [Contribute to this project](./../wiki/Contribute)
