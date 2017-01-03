@@ -1,4 +1,4 @@
-**Closed issues are hardly revisited. Here, one may discover list of closed issues in one-line text with relative link to those issues.**
+**Closed issues are hardly revisited. Here, one may discover list of closed issues with brief description and relative link to those issues.**
 
 
 **Upgrade fails with libpam-systemd**
