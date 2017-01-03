@@ -11,9 +11,7 @@
 * [Common mistakes](./../wiki/Common-mistakes)
 * [Common issues](./../wiki/Common-issues)
 * [Screenshots](./../wiki/Screenshots)
-* [Manuals](./../wiki/Manuals)
 * [Tutorials and howtos](./../wiki/Tutorials)
-* [Developer notes](./../wiki/Developer-notes)
 
 ##### Community and support
 * [Contribute to this project](./../wiki/Contribute)
