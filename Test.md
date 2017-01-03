@@ -7,7 +7,7 @@ Test markdown or supported syntax in this page.
 
 Relative links from Wiki
 
-[`.`](.) ................... OK, links to current page itself on Wiki
+[`.`](.) ................... OK, links to https://github.com/clearkimura/Customizer/wiki, but "Preview" will show link to current page itself on Wiki
 
 [`./`](./) ................. same as above
 
