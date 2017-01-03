@@ -28,4 +28,4 @@ Similar issue in other projects:
 
 > To be selected from [closed issues]
 
-[closed issues]: ./../issues?page=2&q=is%3Aissue+is%3Aclosed
+[closed issues]: ./../issues?q=is%3Aissue+is%3Aclosed
