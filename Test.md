@@ -23,7 +23,9 @@ Relative links from Wiki
 
 Links to other pages from Wiki
 
-[`./../FAQ`](./../FAQ) ........... links to https://github.com/clearkimura/Customizer/wiki/FAQ
+[`./../wiki`](./../wiki) ............... links to https://github.com/clearkimura/Customizer/wiki
+
+[`./../wiki/FAQ`](./../wiki/FAQ) ....... links to https://github.com/clearkimura/Customizer/wiki/FAQ
 
 [`./../issues`](./../issues) ........... links to https://github.com/clearkimura/Customizer/issues
 
