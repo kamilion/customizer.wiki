@@ -7,22 +7,23 @@ Test markdown or supported syntax in this page.
 
 Relative links from Wiki
 
-[`./../`](./../) ........... OK, relative link to https://github.com/clearkimura/Customizer
+[`./../`](./../) ........... OK, links to https://github.com/clearkimura/Customizer
 
 [`./..`](./..) ............. OK, same as above
 
-[`../../`](../../) ......... Fail
+[`../../`](../../) ......... Fail for Wiki, but OK for linking to repository
 
 [`/../../`](/../../) ....... Fail
 
 Links to other pages from Wiki
 
-[`./../issues`](./../issues) ........... relative link to https://github.com/clearkimura/Customizer/issues
+[`./../issues`](./../issues) ........... links to https://github.com/clearkimura/Customizer/issues
 
-[`./../milestones`](./../milestones) ... relative link to https://github.com/clearkimura/Customizer/milestones
+[`./../milestones`](./../milestones) ... links to https://github.com/clearkimura/Customizer/milestones
 
-[`./../pulse`](./../pulse) ............. relative link to https://github.com/clearkimura/Customizer/pulse
+[`./../pulse`](./../pulse) ............. links to https://github.com/clearkimura/Customizer/pulse
 
+[`../../blob/master/CONTRIBUTING.md`](../../blob/master/CONTRIBUTING.md) ... links to CONTRIBUTING.md
 
 Syntax highlighting
 
