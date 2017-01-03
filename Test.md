@@ -17,7 +17,7 @@ Relative links from Wiki
 
 [`./..`](./..) ............. same as above
 
-[`../../`](../../) ......... Fail for Wiki and target issue, but OK for repository; "Preview" gives false result
+[`../../`](../../) ......... Fail; "Preview" gives false result
 
 [`/../../`](/../../) ....... Fail
 
@@ -35,7 +35,7 @@ Links to other pages from Wiki
 
 [`./../pulse`](./../pulse) ............. links to https://github.com/clearkimura/Customizer/pulse
 
-[`../../blob/master/CONTRIBUTING.md`](../../blob/master/CONTRIBUTING.md) ... links to CONTRIBUTING.md
+[`./../blob/master/CONTRIBUTING.md`](./../blob/master/CONTRIBUTING.md) ... links to CONTRIBUTING.md
 
 Syntax highlighting
 
