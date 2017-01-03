@@ -1,5 +1,15 @@
 **Closed issues are hardly revisited. Here, one may discover list of closed issues in one-line text with relative link to those issues.**
 
+**Broken features in Ubuntu Mini Remix**
+
+> For recent releases of Ubuntu Mini Remix (notably 14.04 and newer), there are two known features on Live CD that doesn't work by default: memtest and integrity-check.
+
+Solution:
+- Refer to [this issue comment 56266140](./../issues/76#issuecomment-56266140)
+
+Known platform with this issue:
+- Ubuntu Mini Remix 14.04, via [#76](./../issues/76)
+
 **QT_X11_NO_MITSHM is not set**
 
     * Read Configuration file: /etc/customizer.conf
