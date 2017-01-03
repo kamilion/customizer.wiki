@@ -17,17 +17,21 @@ Relative links from Wiki
 
 [`./..`](./..) ............. same as above
 
-[`../../`](../../) ......... Fail for Wiki, but OK for linking to repository
+[`../../`](../../) ......... OK for Wiki, target issue or repository
 
 [`/../../`](/../../) ....... Fail
 
 Links to other pages from Wiki
 
-[`./../issues`](./../issues) ........... links to https://github.com/clearkimura/Customizer/issues
+[`../../wiki/FAQ`](../../wiki/FAQ) ........... links to https://github.com/clearkimura/Customizer/wiki/FAQ
 
-[`./../milestones`](./../milestones) ... links to https://github.com/clearkimura/Customizer/milestones
+[`../../issues`](../../issues) ........... links to https://github.com/clearkimura/Customizer/issues
 
-[`./../pulse`](./../pulse) ............. links to https://github.com/clearkimura/Customizer/pulse
+[`../../issues/126`](../../issues/126) ... links to https://github.com/clearkimura/Customizer/issues/126
+
+[`../../milestones`](../../milestones) ... links to https://github.com/clearkimura/Customizer/milestones
+
+[`../../pulse`](../../pulse) ............. links to https://github.com/clearkimura/Customizer/pulse
 
 [`../../blob/master/CONTRIBUTING.md`](../../blob/master/CONTRIBUTING.md) ... links to CONTRIBUTING.md
 
