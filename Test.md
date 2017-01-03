@@ -7,9 +7,15 @@ Test markdown or supported syntax in this page.
 
 Relative links from Wiki
 
+[`.`](.) ................... OK, links to current page itself on Wiki
+
+[`./`](./) ................. same as above
+
+[`./.`](./.) ............... same as above
+
 [`./../`](./../) ........... OK, links to https://github.com/clearkimura/Customizer
 
-[`./..`](./..) ............. OK, same as above
+[`./..`](./..) ............. same as above
 
 [`../../`](../../) ......... Fail for Wiki, but OK for linking to repository
 
