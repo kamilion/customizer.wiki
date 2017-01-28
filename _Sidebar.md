@@ -1,5 +1,4 @@
 ##### Getting started
-<<<<<<< HEAD
 * [First guide](./../wiki/First-guide)
 * [Questions and answers](./../wiki/FAQ)
 * feat. [Definition](./../wiki/Definition)
@@ -34,4 +33,3 @@
 * [User feedback form](https://docs.google.com/forms/d/1ZKASLAHtW6QN3p9w-I-yEaaEUSl5fr6UOuHsMts8omc/viewform)
 
 ##### See also [archive](https://github.com/kamilion/Customizer/wiki/Archive)
->>>>>>> 4effb35c0989d8757c5295ae915f02c27f37e9d7
