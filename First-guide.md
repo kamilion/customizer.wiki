@@ -29,7 +29,7 @@ Then, download the latest release from **master** branch and install it.
 ```
 wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
 tar zxvf master.tar.gz
-cd Customizer-master && make deb
+cd customizer-master && make deb
 cd && sudo dpkg --install customizer*.deb
 ```
 
