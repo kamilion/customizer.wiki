@@ -11,8 +11,8 @@ Warning: When using **Startup Disk Creator**, note that newer releases of Ubuntu
 
 #### Customizer 3.1 in action
 
-* [Download HD video](http://dl.dropbox.com/u/54183088/out-4.ogv) (14:05 mins, 1280x1024 pixels, Theora, 103.5 MB)
-* [Download SD video](http://dl.dropbox.com/u/54183088/out-4.mpg) (14:01 mins, 640x514 pixels, MPEG1, 64.9 MB)
+* [Download HD video](http://dl.dropbox.com/u/54183088/out-4.ogv) (14:05 mins, 1280x1024 pixels, Theora, 103.5 MB) *** DEAD LINK AS OF March 2019 ***
+* [Download SD video](http://dl.dropbox.com/u/54183088/out-4.mpg) (14:01 mins, 640x514 pixels, MPEG1, 64.9 MB) *** DEAD LINK AS OF March 2019 ***
 
 #### Generic help and hints
 
