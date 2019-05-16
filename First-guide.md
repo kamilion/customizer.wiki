@@ -24,6 +24,17 @@ debhelper qt4-dev-tools qt4-linguist-tools isolinux \
 --no-install-recommends
 ```
 
+For Ubuntu 19.04, install the following optimal dependencies instead.
+
+```
+sudo apt-get install qt5-default qt5-qmake git build-essential \
+fakeroot make binutils g++ python python-dev pyqt5-dev-tools \
+squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm \
+dpkg-dev debhelper isolinux \
+--no-install-recommends
+```
+
+
 Then, download the latest release from **master** branch and install it.
 
 ```
