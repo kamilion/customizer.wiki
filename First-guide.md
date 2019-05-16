@@ -30,7 +30,7 @@ For Ubuntu 19.04, install the following optimal dependencies instead.
 sudo apt-get install qt5-default qt5-qmake git build-essential \
 fakeroot make binutils g++ python python-dev pyqt5-dev-tools \
 squashfs-tools xorriso x11-xserver-utils xserver-xephyr qemu-kvm \
-dpkg-dev debhelper isolinux \
+dpkg-dev debhelper isolinux python3-dev qttools5-dev-tools \
 --no-install-recommends
 ```
 
