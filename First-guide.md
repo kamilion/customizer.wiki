@@ -14,7 +14,7 @@ For example, a user can run Xubuntu 14.04 32-bit host system to remaster Ubuntu 
 
 #### 2. How to install
 
-Open a Terminal and install the optimal dependencies.
+For older OS versions, install the following optimal dependencies.
 
 ```
 sudo apt-get install git build-essential fakeroot make binutils g++ \
@@ -24,7 +24,7 @@ debhelper qt4-dev-tools qt4-linguist-tools isolinux \
 --no-install-recommends
 ```
 
-For Ubuntu 19.04, install the following optimal dependencies instead.
+For Ubuntu 18.04 and 19.04, install the following optimal dependencies instead.
 
 ```
 sudo apt-get install qt5-default qt5-qmake git build-essential \
@@ -38,9 +38,10 @@ dpkg-dev debhelper isolinux python3-dev qttools5-dev-tools \
 Then, download the latest release from **master** branch and install it.
 
 ```
-wget https://github.com/clearkimura/Customizer/archive/master.tar.gz
+wget https://github.com/kamilion/Customizer/archive/master.tar.gz
 tar zxvf master.tar.gz
 cd customizer-master && make deb
+sudo apt install --fix-broken
 cd .. && sudo dpkg --install customizer*.deb
 ```
 
